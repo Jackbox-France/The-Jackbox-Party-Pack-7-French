@@ -1,0 +1,39 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de l'Horreur",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de l'Horreur",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Je ne sais pas pour vous, mais moi, je viens de me faire pipi dessus.",
+   "n": "ResponseText"
+  }
+ ]
+}

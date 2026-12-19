@@ -1,0 +1,39 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion d'Être Ignoré Par Ses Collègues En Public",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "d'Être Ignoré Par Ses Collègues En Public",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Oh, salut, je ne t'avais pas vu.",
+   "n": "ResponseText"
+  }
+ ]
+}

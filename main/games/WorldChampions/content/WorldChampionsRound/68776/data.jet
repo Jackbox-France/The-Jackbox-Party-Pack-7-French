@@ -1,0 +1,39 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion des Enterrements de Vie de Jeune Fille ",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "des Enterrements de Vie de Jeune Fille",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Tout le monde remonte dans le bus de la fête !",
+   "n": "ResponseText"
+  }
+ ]
+}

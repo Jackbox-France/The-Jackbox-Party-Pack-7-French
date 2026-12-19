@@ -1,0 +1,39 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de Toujours Arriver 5 Minutes En Retard",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de Toujours Arriver 5 Minutes En Retard",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Ils sont toujours pile à l'heure pour être en retard.",
+   "n": "ResponseText"
+  }
+ ]
+}

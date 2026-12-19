@@ -1,0 +1,39 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion pour Faire Vomir les Gens",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "pour Faire Vomir les Gens",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Ça, c'est un vrai panier à trois points dans la catégorie vomi.",
+   "n": "ResponseText"
+  }
+ ]
+}

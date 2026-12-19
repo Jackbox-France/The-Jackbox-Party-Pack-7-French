@@ -1,0 +1,39 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasContestAudio"
+  },
+  {
+   "t": "A",
+   "v": "contest",
+   "n": "ContestAudio"
+  },
+  {
+   "t": "S",
+   "v": "Le Champion de La Découverte Ils Étaient Beaux En Fait",
+   "n": "ContestText"
+  },
+  {
+   "t": "S",
+   "v": "de La Découverte Ils Étaient Beaux En Fait",
+   "n": "GameText"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasResponseAudio"
+  },
+  {
+   "t": "A",
+   "v": "response",
+   "n": "ResponseAudio"
+  },
+  {
+   "t": "S",
+   "v": "Il fallait juste voir ta vraie nature.",
+   "n": "ResponseText"
+  }
+ ]
+}
