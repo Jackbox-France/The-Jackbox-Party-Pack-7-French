@@ -2278,8 +2278,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion des Châlets",
-      "gameText": "des Châlets",
+      "contest": "Le Champion des Chalets",
+      "gameText": "des Chalets",
       "id": "76010",
       "includesPlayerName": false,
       "linkedPrompts": [
