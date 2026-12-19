@@ -3,85 +3,85 @@
         {
             "id": "ACTLIKE",
             "category": "ACTIVITY",
-            "name": "Act Like You've Been There Drama School",
+            "name": "Cours de théâtre Fais Comme Si de Rien",
             "locationId": "NM"
         },
         {
             "id": "BASS_INSTINC",
             "category": "ACTIVITY",
-            "name": "Bass Instincts Guitar Lessons",
+            "name": "Cours de guitare Basse Instinct",
             "locationId": "EE"
         },
         {
             "id": "BRASSY_BREND",
             "category": "ACTIVITY",
-            "name": "Brassy Brenda's Trumpet Lessons",
+            "name": "Cours de trompette de Brenda la Cuivrée",
             "locationId": "EJ"
         },
         {
             "id": "CANDOKENDU",
             "category": "ACTIVITY",
-            "name": "Can-Do Kendo",
+            "name": "Kendo Toujours",
             "locationId": "WO"
         },
         {
             "id": "CERAMIC",
             "category": "ACTIVITY",
-            "name": "Ceramic Panic",
+            "name": "Céramique Panique",
             "locationId": "EU"
         },
         {
             "id": "CHOIRBEWARE",
             "category": "ACTIVITY",
-            "name": "Choir Beware Singing Lessons",
+            "name": "Cours de chant Gare au Chœur",
             "locationId": "NJ"
         },
         {
             "id": "CLOVERTONS_R",
             "category": "ACTIVITY",
-            "name": "Cloverton's Rec Center",
+            "name": "Centre de loisirs de Cloverton",
             "locationId": "NQ"
         },
         {
             "id": "DONNA_CHAFFI",
             "category": "ACTIVITY",
-            "name": "Donna Chaffington's Dance Studio",
+            "name": "Studio de danse de Donna Chaffington",
             "locationId": "WG"
         },
         {
             "id": "FERGUSONS_DI",
             "category": "ACTIVITY",
-            "name": "Ferguson's Discount Piano Lessons",
+            "name": "Cours de piano au rabais de Ferguson",
             "locationId": "NV"
         },
         {
             "id": "LITTLE_LORD_",
             "category": "ACTIVITY",
-            "name": "Little Lord Little League Fields",
+            "name": "Terrains de baseball Petit Lord",
             "locationId": "LD"
         },
         {
             "id": "YAKKITY",
             "category": "ACTIVITY",
-            "name": "Yakkity Kayak Whitewater Rafting",
+            "name": "Rafting Kayak Blabla",
             "locationId": "NW"
         },
         {
             "id": "ASTERROTH",
             "category": "AIRPORT",
-            "name": "Aster Roth International Airport",
+            "name": "Aéroport international d'Aster Roth",
             "locationId": "NX"
         },
         {
             "id": "BESHAVE_YOUR",
             "category": "BARBER",
-            "name": "Beshave Yourself",
+            "name": "Rase-toi Bien",
             "locationId": "EA"
         },
         {
             "id": "SALON_AND_HA",
             "category": "BARBER",
-            "name": "Salon And Hair-Well",
+            "name": "Salon Coiffe et Coffre",
             "locationId": "BH"
         },
         {
@@ -111,139 +111,139 @@
         {
             "id": "BOB_ROBSON’S",
             "category": "CAR",
-            "name": "Bob Robson’s Single-Use Autos",
+            "name": "Voitures jetables de Bob Robson",
             "locationId": "BA"
         },
         {
             "id": "GEARS_N_BEER",
             "category": "CAR",
-            "name": "Gears N Beers Autoshop and Brewery",
+            "name": "Garage-brasserie Pignons et Pressions",
             "locationId": "WJ"
         },
         {
             "id": "HEAPIN’_HEAP",
             "category": "CAR",
-            "name": "Heapin’ Heaps o’ Heaps",
+            "name": "Des Tas et des Tas de Tas",
             "locationId": "EP"
         },
         {
             "id": "LIGHTLY_STOL",
             "category": "CAR",
-            "name": "Lightly Stolen Cars",
+            "name": "Voitures Légèrement Volées",
             "locationId": "NF"
         },
         {
             "id": "MID-LIFE_CRI",
             "category": "CAR",
-            "name": "Mid-life Crisis Sports Cars",
+            "name": "Sportives de la Crise de la Quarantaine",
             "locationId": "WO"
         },
         {
             "id": "ROB_CAMITTI’",
             "category": "CAR",
-            "name": "Rob Camitti’s Superfluous Cars",
+            "name": "Voitures Superflues de Rob Camitti",
             "locationId": "NI"
         },
         {
             "id": "SREDNESTATIS",
             "category": "CAR",
-            "name": "Srednestatisticheskiy Sedans",
+            "name": "Berlines Srednestatisticheskiy",
             "locationId": "WH"
         },
         {
             "id": "THE_CAR_SIDE",
             "category": "CAR",
-            "name": "The Car Side",
+            "name": "Le Côté Auto",
             "locationId": "EY"
         },
         {
             "id": "TIPSYTUNE",
             "category": "CAR",
-            "name": "Tipsy Tune's Unsteady Autos",
+            "name": "Voitures Bancales de Tipsy Tune",
             "locationId": "GC"
         },
         {
             "id": "VANCE_VANVAN",
             "category": "CAR",
-            "name": "Vance VanVan’s Van Lot",
+            "name": "Les Vans de Vance VanVan",
             "locationId": "LB"
         },
         {
             "id": "E.ROY_FINLEY",
             "category": "DENTIST",
-            "name": "E.Roy Finley, DDS",
+            "name": "E. Roy Finley, dentiste",
             "locationId": "ET"
         },
         {
             "id": "JANET_BORGLE",
             "category": "DENTIST",
-            "name": "Janet Borgleman, DDS",
+            "name": "Janet Borgleman, dentiste",
             "locationId": "EC"
         },
         {
             "id": "JIM_JAMES_JO",
             "category": "DENTIST",
-            "name": "Jim James Jonatheux, DDS",
+            "name": "Jim James Jonatheux, dentiste",
             "locationId": "EM"
         },
         {
             "id": "KEVIN_PULLMA",
             "category": "DENTIST",
-            "name": "Kevin Pullman, DDS",
+            "name": "Kevin Pullman, dentiste",
             "locationId": "BB"
         },
         {
             "id": "VIVIAN_STICK",
             "category": "DENTIST",
-            "name": "Vivian Stickler, DDS",
+            "name": "Vivian Stickler, dentiste",
             "locationId": "LD"
         },
         {
             "id": "ALL-IS-FROST",
             "category": "DESSERT",
-            "name": "All-Is-Frost Ice Cream",
+            "name": "Glacier Tout Givré",
             "locationId": "CB"
         },
         {
             "id": "CAKED_N_LOAD",
             "category": "DESSERT",
-            "name": "Caked n' Loaded",
+            "name": "Gâteaux et Gâtés",
             "locationId": "ET"
         },
         {
             "id": "OLD_BONES_CR",
             "category": "DESSERT",
-            "name": "Old Bones Creamery",
+            "name": "Crèmerie des Vieux Os",
             "locationId": "NA"
         },
         {
             "id": "DOCAJAY",
             "category": "DOCTOR",
-            "name": "Ajay Gilderoy, MD",
+            "name": "Dr Ajay Gilderoy, médecin",
             "locationId": "GC"
         },
         {
             "id": "DOCCORKY",
             "category": "DOCTOR",
-            "name": "Corky Zigzag, MD",
+            "name": "Dr Corky Zigzag, médecin",
             "locationId": "NF"
         },
         {
             "id": "DOCFRANK",
             "category": "DOCTOR",
-            "name": "Frank Spongeman, MD",
+            "name": "Dr Frank Spongeman, médecin",
             "locationId": "N0"
         },
         {
             "id": "DOCZHANG",
             "category": "DOCTOR",
-            "name": "Zhang Pérez, MD",
+            "name": "Dr Zhang Pérez, médecin",
             "locationId": "BA"
         },
         {
             "id": "CIRQUE_DU_SQ",
             "category": "ENTERTAINMENT",
-            "name": "Cirque du Squirrel",
+            "name": "Cirque de l'Écureuil",
             "locationId": "LM"
         },
         {
@@ -255,241 +255,241 @@
         {
             "id": "MIND_YOUR_OW",
             "category": "ENTERTAINMENT",
-            "name": "Mind Your Own Beeswax Candlemaking Studio",
+            "name": "Atelier de bougies Occupe-toi de Ta Cire",
             "locationId": "EO"
         },
         {
             "id": "PAY-BY-THE-M",
             "category": "ENTERTAINMENT",
-            "name": "Pay-By-The-Minute Roller Coasters",
+            "name": "Montagnes russes payées à la minute",
             "locationId": "AF"
         },
         {
             "id": "THE_LAFF_STO",
             "category": "ENTERTAINMENT",
-            "name": "The Laff Stockade",
+            "name": "La Prison du Rire",
             "locationId": "LK"
         },
         {
             "id": "THREE_MINUTE",
             "category": "ENTERTAINMENT",
-            "name": "Three Minute Escape Rooms",
+            "name": "Escape Games en Trois Minutes",
             "locationId": "LF"
         },
         {
             "id": "ANTENNA_RIPP",
             "category": "ERRAND",
-            "name": "Antenna Rippers Car Wash",
+            "name": "Station de lavage Arrache-Antenne",
             "locationId": "EV"
         },
         {
             "id": "CASH_4_GOLD_",
             "category": "ERRAND",
-            "name": "Cash 4 Gold 4 Seeds 4 Less",
+            "name": "Cash 4 Or 4 Graines 4 Moins",
             "locationId": "NH"
         },
         {
             "id": "HAPPY_SCALES",
             "category": "ERRAND",
-            "name": "Happy Scales Lizard Salon",
+            "name": "Salon pour lézards Écailles Heureuses",
             "locationId": "AC"
         },
         {
             "id": "INVESTINAL_F",
             "category": "ERRAND",
-            "name": "Investinal Fortitude Savings and Loan",
+            "name": "Caisse d'épargne Courage Intestinal",
             "locationId": "EL"
         },
         {
             "id": "PENSCRAFTERS",
             "category": "ERRAND",
-            "name": "PensCrafters 1-Hour Pens",
+            "name": "Stylos Minute",
             "locationId": "NC"
         },
         {
             "id": "POORLY_LABEL",
             "category": "ERRAND",
-            "name": "Poorly Labelled Salt and/or Sugar Supply",
+            "name": "Sel et/ou Sucre Mal Étiqueté",
             "locationId": "LG"
         },
         {
             "id": "RIVERS_BANK",
             "category": "ERRAND",
-            "name": "Rivers Bank",
+            "name": "Banque des Berges",
             "locationId": "AK"
         },
         {
             "id": "SHIRT-OUTTA-",
             "category": "ERRAND",
-            "name": "Shirt-Outta-Luck Dry Cleaners",
+            "name": "Pressing Pressé Comme un Citron",
             "locationId": "EW"
         },
         {
             "id": "SLOW_AND_STE",
             "category": "ERRAND",
-            "name": "Slow and Steady Pigeon Messaging Service",
+            "name": "Messagerie par Pigeon Lent mais Sûr",
             "locationId": "NK"
         },
         {
             "id": "TIM_SIMIAN_C",
             "category": "ERRAND",
-            "name": "Tim Simian Chimp Mechanic",
+            "name": "Tim Simian, Garagiste Chimpanzé",
             "locationId": "LG"
         },
         {
             "id": "WELCOME_TO_Y",
             "category": "ERRAND",
-            "name": "Welcome to Yarnia",
+            "name": "Bienvenue en Lainie",
             "locationId": "NL"
         },
         {
             "id": "BUG-B-BYE-BY",
             "category": "EXTERMINATOR",
-            "name": "Bug-B-Bye-Bye Exterminators",
+            "name": "Désinsectisation Bye Bye Bébêtes",
             "locationId": "WJ"
         },
         {
             "id": "INSECT_RELOC",
             "category": "EXTERMINATOR",
-            "name": "Insect Relocation Services",
+            "name": "Relogement d'Insectes",
             "locationId": "GG"
         },
         {
             "id": "MOSTLY_NO-KI",
             "category": "EXTERMINATOR",
-            "name": "Mostly No-Kill Pest Removal",
+            "name": "Dératisation Presque Sans Victimes",
             "locationId": "AF"
         },
         {
             "id": "RODENT_RAP",
             "category": "EXTERMINATOR",
-            "name": "Rodent Capture & Rapture",
+            "name": "Capture et Ravissement de Rongeurs",
             "locationId": "NL"
         },
         {
             "id": "OMNI",
             "category": "FILMSTUDIO",
-            "name": "Omnipresent Studios",
+            "name": "Studios Omniprésents",
             "locationId": "BJ"
         },
         {
             "id": "BASKETS_OF_R",
             "category": "FOOD",
-            "name": "Baskets of Robins",
+            "name": "Corbeilles de Rouges-gorges",
             "locationId": "WA"
         },
         {
             "id": "BOBO’S:_HOME",
             "category": "FOOD",
-            "name": "Bobo’s: Home of the Thrown Kebabs",
+            "name": "Chez Bobo : le temple du kebab volant",
             "locationId": "LA"
         },
         {
             "id": "BY-THE-POUND",
             "category": "FOOD",
-            "name": "By-The-Pound Buffet",
+            "name": "Buffet au Kilo",
             "locationId": "LH"
         },
         {
             "id": "C.J._O’BALLY",
             "category": "FOOD",
-            "name": "C.J. O’Ballyhoo’s American Eatery",
+            "name": "Le Grill Américain de C.J. O'Boucan",
             "locationId": "WD"
         },
         {
             "id": "CHIKN_4_U",
             "category": "FOOD",
-            "name": "Chikn 4 U",
+            "name": "Pou-Lait 4 U",
             "locationId": "WO"
         },
         {
             "id": "CORAL’S_JR._",
             "category": "FOOD",
-            "name": "Coral’s Jr. Seafood",
+            "name": "Fruits de mer de Corail Junior",
             "locationId": "EO"
         },
         {
             "id": "GAS_N_SUSHI",
             "category": "FOOD",
-            "name": "Gas N’ Sushi",
+            "name": "Essence 'n Sushi",
             "locationId": "WK"
         },
         {
             "id": "HAM_BY_THE_F",
             "category": "FOOD",
-            "name": "Ham By The Foot",
+            "name": "Jambon au Mètre",
             "locationId": "EG"
         },
         {
             "id": "MISC._RIB_SH",
             "category": "FOOD",
-            "name": "Misc. Rib Shack",
+            "name": "Cabane à Côtes Diverses",
             "locationId": "AE"
         },
         {
             "id": "OLD_RAISIN_W",
             "category": "FOOD",
-            "name": "Old Raisin Winery",
+            "name": "Domaine du Vieux Raisin Sec",
             "locationId": "BJ"
         },
         {
             "id": "PEPPER-VEGAN",
             "category": "FOOD",
-            "name": "Pepper-Phonies Vegan Pizza",
+            "name": "Pizza Végé'Teuf",
             "locationId": "NQ"
         },
         {
             "id": "PHO-GETTA_BO",
             "category": "FOOD",
-            "name": "Pho-getta Bout It!",
+            "name": "Pho-rget About It !",
             "locationId": "EM"
         },
         {
             "id": "PIZZA_FUN_TI",
             "category": "FOOD",
-            "name": "Pizza Fun Time",
+            "name": "Pizza Récré",
             "locationId": "EQ"
         },
         {
             "id": "SNARF_&_HURL",
             "category": "FOOD",
-            "name": "Snarf & Hurl",
+            "name": "Bâfre et Gerbe",
             "locationId": "LK"
         },
         {
             "id": "THE_BACON_BA",
             "category": "FOOD",
-            "name": "The Bacon Barn",
+            "name": "La Grange à Bacon",
             "locationId": "NJ"
         },
         {
             "id": "THE_BUTTER_T",
             "category": "FOOD",
-            "name": "The Butter Trough",
+            "name": "L'Auge à Beurre",
             "locationId": "GE"
         },
         {
             "id": "THE_CHILI_FO",
             "category": "FOOD",
-            "name": "The Chili Fountain",
+            "name": "La Fontaine à Chili",
             "locationId": "BH"
         },
         {
             "id": "THE_GREASY_F",
             "category": "FOOD",
-            "name": "The Greasy Fork",
+            "name": "La Fourchette Grasse",
             "locationId": "AM"
         },
         {
             "id": "THE_GRISTLE_",
             "category": "FOOD",
-            "name": "The Gristle Spot",
+            "name": "Le Coin du Cartilage",
             "locationId": "BH"
         },
         {
             "id": "THE_HAPPY_BO",
             "category": "FOOD",
-            "name": "The Happy Bowel Vegan Buffet",
+            "name": "Buffet végan L'Intestin Heureux",
             "locationId": "BG"
         },
         {
@@ -501,187 +501,187 @@
         {
             "id": "CITYHALL",
             "category": "GOV",
-            "name": "City Hall",
+            "name": "Mairie",
             "locationId": "EA"
         },
         {
             "id": "BUYNFOOD",
             "category": "GROCERY",
-            "name": "Buy 'n Food",
+            "name": "Achète 'n Bouffe",
             "locationId": "EO"
         },
         {
             "id": "GENTLYUSED",
             "category": "GROCERY",
-            "name": "Gently Used Produce",
+            "name": "Fruits et Légumes de Seconde Main",
             "locationId": "AF"
         },
         {
             "id": "MILESAISLES",
             "category": "GROCERY",
-            "name": "Miles of Aisles Discount Market",
+            "name": "Supermarché discount Des Rayons à l'Infini",
             "locationId": "LH"
         },
         {
             "id": "SMARMTABLE",
             "category": "GROCERY",
-            "name": "Smarm to Table Sarcastic Grocers",
+            "name": "Épicerie Sarcastique De la Ferme à la Frime",
             "locationId": "WM"
         },
         {
             "id": "BIGROCK",
             "category": "MUSEUM",
-            "name": "Big Rock Astronomical Observatory",
+            "name": "Observatoire astronomique du Gros Caillou",
             "locationId": "AL"
         },
         {
             "id": "CONTEMPORARY",
             "category": "MUSEUM",
-            "name": "Contemporary Art Museum For Dads",
+            "name": "Musée d'art contemporain pour papas",
             "locationId": "NC"
         },
         {
             "id": "HAND_TURKEY_",
             "category": "MUSEUM",
-            "name": "Hand Turkey Art Museum",
+            "name": "Musée de la Dinde en Forme de Main",
             "locationId": "N0"
         },
         {
             "id": "MUSEUM_OF_CL",
             "category": "MUSEUM",
-            "name": "Museum of Clever Bumper Stickers",
+            "name": "Musée des Autocollants de Pare-chocs Malins",
             "locationId": "LC"
         },
         {
             "id": "MUSEUM_OF_PO",
             "category": "MUSEUM",
-            "name": "Museum of Potato Chips That Look Like Things",
+            "name": "Musée des Chips qui Ressemblent à des Trucs",
             "locationId": "EJ"
         },
         {
             "id": "MUSEUM_OF_SC",
             "category": "MUSEUM",
-            "name": "Museum of Science and Hearsay",
+            "name": "Musée des Sciences et des On-dit",
             "locationId": "LM"
         },
         {
             "id": "OL’_HAMBONE’",
             "category": "MUSEUM",
-            "name": "Ol’ Hambone’s Pig Petting Zoo",
+            "name": "Ferme pédagogique de cochons du Vieux Jambonneau",
             "locationId": "EV"
         },
         {
             "id": "PLANETARIUM_",
             "category": "MUSEUM",
-            "name": "Planetarium of the Apes",
+            "name": "La Planète des Singes Planétarium",
             "locationId": "CC"
         },
         {
             "id": "POPSICLE_STI",
             "category": "MUSEUM",
-            "name": "Popsicle Stick Louvre",
+            "name": "Le Louvre en Bâtons de Glace",
             "locationId": "NL"
         },
         {
             "id": "THE_INTERNAT",
             "category": "MUSEUM",
-            "name": "The International Museum of Corn Dogs",
+            "name": "Musée International du Corn Dog",
             "locationId": "GF"
         },
         {
             "id": "MUSEUM_ART",
             "category": "MUSEUM",
-            "name": "The Museum of “Art”",
+            "name": "Le Musée de l'« Art »",
             "locationId": "BG"
         },
         {
             "id": "MUSEUM_BENCHES",
             "category": "MUSEUM",
-            "name": "The Museum of Benches",
+            "name": "Le Musée des Bancs",
             "locationId": "AK"
         },
         {
             "id": "THE_WALKEN_C",
             "category": "MUSEUM",
-            "name": "The Walken Clinic",
+            "name": "La Clinique Walken",
             "locationId": "ER"
         },
         {
             "id": "NASA",
             "category": "NASA",
-            "name": "National Aeronautics and Space Administration",
+            "name": "NASA (Administration nationale de l'aéronautique et de l'espace)",
             "locationId": "EL"
         },
         {
             "id": "EERIEACRES",
             "category": "NURSINGHOME",
-            "name": "Eerie Acres Retirement Home",
+            "name": "Maison de retraite Les Lugubres Prairies",
             "locationId": "LM"
         },
         {
             "id": "ANGRY_GEESE_",
             "category": "PARK",
-            "name": "Angry Geese Park",
+            "name": "Parc des Oies Furax",
             "locationId": "BD"
         },
         {
             "id": "BIG_SNAKE_PO",
             "category": "PARK",
-            "name": "Big Snake Pond",
+            "name": "Étang du Grand Serpent",
             "locationId": "LD"
         },
         {
             "id": "DIRT_PILE_PA",
             "category": "PARK",
-            "name": "Dirt Pile Park",
+            "name": "Parc du Tas de Terre",
             "locationId": "LF"
         },
         {
             "id": "FOGGY_LAGOON",
             "category": "PARK",
-            "name": "Foggy Lagoon Park",
+            "name": "Parc du Lagon Brumeux",
             "locationId": "NA"
         },
         {
             "id": "MYSTERIOUS_C",
             "category": "PARK",
-            "name": "Mysterious Crevice Park",
+            "name": "Parc de la Crevasse Mystérieuse",
             "locationId": "WB"
         },
         {
             "id": "SCENIC_UNDER",
             "category": "PARK",
-            "name": "Scenic Underlook",
+            "name": "Belvédère d'en Bas",
             "locationId": "LL"
         },
         {
             "id": "PARTYTOWNSHIP",
             "category": "PARTY",
-            "name": "Party Township",
+            "name": "Commune de la Fête",
             "locationId": "LN"
         },
         {
             "id": "FINEAID",
             "category": "PHARMACY",
-            "name": "Fine Aid Pharmacy",
+            "name": "Pharmacie Bien Aidé",
             "locationId": "AM"
         },
         {
             "id": "UNDERCOUNTER",
             "category": "PHARMACY",
-            "name": "Under the Counter Pharmacy",
+            "name": "Pharmacie Sous le Comptoir",
             "locationId": "WM"
         },
         {
             "id": "ALFRED_J._CH",
             "category": "POSTOFFICE",
-            "name": "Alfred J. Charon Post Office",
+            "name": "Bureau de poste Alfred J. Charon",
             "locationId": "LF"
         },
         {
             "id": "ZIPPY",
             "category": "POSTOFFICE",
-            "name": "Zippy Zip Memorial Post Office",
+            "name": "Bureau de poste du Souvenir de Zippy Zip",
             "locationId": "GB"
         },
         {
@@ -1473,109 +1473,109 @@
         {
             "id": "SCHOOL",
             "category": "SCHOOL",
-            "name": "Dante Alighieri Public School",
+            "name": "École publique Dante Alighieri",
             "locationId": "EE"
         },
         {
             "id": "ANNEK",
             "category": "SHOPPING",
-            "name": "Anne's House of Door Keys",
+            "name": "La Maison des Clés d'Anne",
             "locationId": "WF"
         },
         {
             "id": "BUILD-A-BRA-",
             "category": "SHOPPING",
-            "name": "Build-A-Bra-Workshop",
+            "name": "L'Atelier du Soutien-Gorge",
             "locationId": "LB"
         },
         {
             "id": "CAVE_O’_SAVI",
             "category": "SHOPPING",
-            "name": "Cave O’ Savings",
+            "name": "La Caverne aux Économies",
             "locationId": "EN"
         },
         {
             "id": "CONTAINER",
             "category": "SHOPPING",
-            "name": "Container Contentment",
+            "name": "Le Bonheur du Bocal",
             "locationId": "NL"
         },
         {
             "id": "DOUG’S_YOGA_",
             "category": "SHOPPING",
-            "name": "Doug’s Yoga and Bait",
+            "name": "Yoga et Appâts chez Doug",
             "locationId": "LE"
         },
         {
             "id": "DRAWING-A-BL",
             "category": "SHOPPING",
-            "name": "Drawing-A-Blank Art Supplies",
+            "name": "Fournitures d'art Page Blanche",
             "locationId": "LG"
         },
         {
             "id": "DUMPY’S_DISC",
             "category": "SHOPPING",
-            "name": "Dumpy’s Discount Cargo Pants",
+            "name": "Pantacourts Cargo à Prix Cassés de Dumpy",
             "locationId": "NX"
         },
         {
             "id": "EMILY",
             "category": "SHOPPING",
-            "name": "Emily's Slightly Corrupted Gems",
+            "name": "Les Bijoux Légèrement Maudits d'Emily",
             "locationId": "CC"
         },
         {
             "id": "FANCIFUL_AUN",
             "category": "SHOPPING",
-            "name": "Fanciful Aunt Home Decor",
+            "name": "Déco Tata Fantaisie",
             "locationId": "ES"
         },
         {
             "id": "JEN’S_VEGAN_",
             "category": "SHOPPING",
-            "name": "Jen’s Vegan Bathmats",
+            "name": "Tapis de bain végans de Jen",
             "locationId": "BH"
         },
         {
             "id": "JOHN’S_IRREG",
             "category": "SHOPPING",
-            "name": "John’s Irregular Casket Shop",
+            "name": "Cercueils Irréguliers de John",
             "locationId": "EO"
         },
         {
             "id": "JOS_JOSKENS_",
             "category": "SHOPPING",
-            "name": "Jos Joskens Yo-Yo's",
+            "name": "Les Yo-Yo de Jos Joskens",
             "locationId": "LB"
         },
         {
             "id": "JUST_OLD_CAL",
             "category": "SHOPPING",
-            "name": "Just Old Calendars",
+            "name": "Que des Vieux Calendriers",
             "locationId": "EN"
         },
         {
             "id": "KAREN’S_NON-",
             "category": "SHOPPING",
-            "name": "Karen’s Non-Possessed Doll Shop",
+            "name": "Poupées Non Possédées de Karen",
             "locationId": "EJ"
         },
         {
             "id": "KISS_PISTAS_",
             "category": "SHOPPING",
-            "name": "Kiss Pista's Pistachio Kisses",
+            "name": "Les Bisous Pistache de Kiss Pista",
             "locationId": "AK"
         },
         {
             "id": "LACEY’S_TABL",
             "category": "SHOPPING",
-            "name": "Lacey’s Tablecloths & Gowns",
+            "name": "Nappes et Robes de Lacey",
             "locationId": "EO"
         },
         {
             "id": "LEFTY’S_UNPA",
             "category": "SHOPPING",
-            "name": "Lefty’s Unpaired Gloves",
+            "name": "Gants Dépareillés de Lefty",
             "locationId": "NK"
         },
         {
@@ -1587,127 +1587,127 @@
         {
             "id": "NOTHING_BUT_",
             "category": "SHOPPING",
-            "name": "Nothing But Toilet Seats",
+            "name": "Rien que des Abattants de WC",
             "locationId": "LN"
         },
         {
             "id": "PINCO_PALLIN",
             "category": "SHOPPING",
-            "name": "Pinco Pallino's Pastry Palace",
+            "name": "Le Palais Pâtissier de Pinco Pallino",
             "locationId": "WK"
         },
         {
             "id": "PORCH_DEBRIS",
             "category": "SHOPPING",
-            "name": "Porch Debris Warehouse",
+            "name": "Entrepôt de Débris de Perron",
             "locationId": "AH"
         },
         {
             "id": "RYDASH",
             "category": "SHOPPING",
-            "name": "Rye Dash: Fastest Bread in Town",
+            "name": "Seigle Express : le pain le plus rapide du coin",
             "locationId": "WB"
         },
         {
             "id": "SAY_WHO_LIK",
             "category": "SHOPPING",
-            "name": "Say, Who Likes Crap?",
+            "name": "Dites, Qui Aime la Camelote ?",
             "locationId": "NQ"
         },
         {
             "id": "SPOONS_‘R_WE",
             "category": "SHOPPING",
-            "name": "Spoons ‘R We",
+            "name": "Cuillères 'R' Nous",
             "locationId": "LL"
         },
         {
             "id": "MODSTAD",
             "category": "SHOPPING",
-            "name": "Stad's Thawed Pre-Jawed Scrod",
+            "name": "Cabillaud Décongelé Prémâché de Stad",
             "locationId": "AF"
         },
         {
             "id": "TEENAGE_WAIS",
             "category": "SHOPPING",
-            "name": "Teenage Waistline",
+            "name": "Tour de Taille Ado",
             "locationId": "LK"
         },
         {
             "id": "TGIH_YEAR-RO",
             "category": "SHOPPING",
-            "name": "TGIH Year-Round Halloween Depot",
+            "name": "Halloween Toute l'Année",
             "locationId": "WI"
         },
         {
             "id": "THE_GABERDIN",
             "category": "SHOPPING",
-            "name": "The Gaberdine Joey: Aussie Kids Clothing",
+            "name": "Le Kangourou Chic : vêtements australiens pour enfants",
             "locationId": "NQ"
         },
         {
             "id": "THE_RUG_DETE",
             "category": "SHOPPING",
-            "name": "The Rug Detective",
+            "name": "Le Détective du Tapis",
             "locationId": "NX"
         },
         {
             "id": "MODTOAD",
             "category": "SHOPPING",
-            "name": "Toadboy's Slightly Used Reptiles",
+            "name": "Reptiles Peu Servis de Crapaudin",
             "locationId": "BJ"
         },
         {
             "id": "USED_TIRE_PA",
             "category": "SHOPPING",
-            "name": "Used Tire Palace",
+            "name": "Le Palais du Pneu d'Occasion",
             "locationId": "EF"
         },
         {
             "id": "VESTWORLD",
             "category": "SHOPPING",
-            "name": "Vestworld",
+            "name": "Gilet-World",
             "locationId": "NJ"
         },
         {
             "id": "WE_R_TOYS",
             "category": "SHOPPING",
-            "name": "We 'R Toys",
+            "name": "Jouets 'R' Nous",
             "locationId": "NB"
         },
         {
             "id": "WOOD_LUMBER",
             "category": "SHOPPING",
-            "name": "Wood If Ya Could Lumber",
+            "name": "Scierie Bois si Tu Peux",
             "locationId": "BG"
         },
         {
             "id": "MODYOSUP",
             "category": "SHOPPING",
-            "name": "Yosup's To-Go Cups",
+            "name": "Gobelets à Emporter de Yosup",
             "locationId": "GC"
         },
         {
             "id": "ZUZU’S_KETTL",
             "category": "SHOPPING",
-            "name": "Zuzu’s Kettles",
+            "name": "Les Bouilloires de Zuzu",
             "locationId": "BF"
         },
         {
             "id": "FRAGRANTPHIL",
             "category": "TAXI",
-            "name": "Fragrant Phil's Taxi Service",
+            "name": "Taxis de Phil le Parfumé",
             "locationId": "WL"
         },
         {
             "id": "RIDEDONT",
             "category": "TAXI",
-            "name": "Ride or Don't Taxi Service",
+            "name": "Taxis Monte ou Monte Pas",
             "locationId": "CC"
         },
         {
             "id": "TAKEMERIDE",
             "category": "TAXI",
-            "name": "Take Me for a Ride Cab Co.",
+            "name": "Taxis Emmène-Moi Faire un Tour",
             "locationId": "LH"
         },
         {
@@ -1719,55 +1719,55 @@
         {
             "id": "BILLS_BANKRU",
             "category": "THEATER",
-            "name": "Bill's Bankrupt Independent Theater",
+            "name": "Cinéma d'art et d'essai En Faillite de Bill",
             "locationId": "WH"
         },
         {
             "id": "BROKEN_SEAT_",
             "category": "THEATER",
-            "name": "Broken Seat Cinemas",
+            "name": "Cinémas Siège Cassé",
             "locationId": "NO"
         },
         {
             "id": "FANCY_PANTS_",
             "category": "THEATER",
-            "name": "Fancy Pants Cinemas",
+            "name": "Cinémas Chic Choc",
             "locationId": "NV"
         },
         {
             "id": "WRECKIN_CREW",
             "category": "THEATER",
-            "name": "Wreckin' Crew Theatre",
+            "name": "Théâtre de la Troupe Casse-Tout",
             "locationId": "NO"
         },
         {
             "id": "ASTERTRAIN",
             "category": "TRAIN",
-            "name": "Aster Roth Train Station",
+            "name": "Gare d'Aster Roth",
             "locationId": "AK"
         },
         {
             "id": "KITTY_CARE",
             "category": "VET",
-            "name": "Decent Kitty Care",
+            "name": "Soins Félins Corrects",
             "locationId": "NJ"
         },
         {
             "id": "DOG_CAT",
             "category": "VET",
-            "name": "Dog & Cat Repair",
+            "name": "Réparation de Chiens et Chats",
             "locationId": "LB"
         },
         {
             "id": "MEOWSKI",
             "category": "VET",
-            "name": "Dr. Meowski DVM",
+            "name": "Dr Miaouski, vétérinaire",
             "locationId": "NH"
         },
         {
             "id": "PET_VET",
             "category": "VET",
-            "name": "The Pet Vet",
+            "name": "Le Véto des Toutous",
             "locationId": "EB"
         }
     ]
