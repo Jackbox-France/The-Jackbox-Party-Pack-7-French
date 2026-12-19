@@ -2,7 +2,7 @@
   "content": [
     {
       "contest": "Le Champion des Influenceurs ",
-      "gameText": "Influenceurs ",
+      "gameText": "des Influenceurs",
       "id": "68700",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -13,7 +13,7 @@
     },
     {
       "contest": "Le Champion de l'Intrigue ",
-      "gameText": "Intrigue ",
+      "gameText": "de l'Intrigue",
       "id": "68702",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -24,7 +24,7 @@
     },
     {
       "contest": "Le Champion pour Être Adorable",
-      "gameText": " Être Adorable",
+      "gameText": "pour Être Adorable",
       "id": "68705",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -35,7 +35,7 @@
     },
     {
       "contest": "Le Champion des Théories du Complot",
-      "gameText": "Les Théories Du Complot",
+      "gameText": "des Théories du Complot",
       "id": "69230",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -46,7 +46,7 @@
     },
     {
       "contest": "Le Champion des Gamers",
-      "gameText": " Gamers",
+      "gameText": "des Gamers",
       "id": "69814",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -57,7 +57,7 @@
     },
     {
       "contest": "Le Champion des Défilés",
-      "gameText": "Défilés",
+      "gameText": "des Défilés",
       "id": "69845",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -68,7 +68,7 @@
     },
     {
       "contest": "Le Champion des Ondes Positives",
-      "gameText": "Ondes Positives",
+      "gameText": "des Ondes Positives",
       "id": "70277",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -79,7 +79,7 @@
     },
     {
       "contest": "Le Champion de la Faiblesse ",
-      "gameText": " Faiblesse ",
+      "gameText": "de la Faiblesse",
       "id": "70293",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -90,7 +90,7 @@
     },
     {
       "contest": "Le Champion d'Être Repoussant",
-      "gameText": "Être Repoussant",
+      "gameText": "d'Être Repoussant",
       "id": "70299",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -101,7 +101,7 @@
     },
     {
       "contest": "Le Champion des Nouvelles Mascottes",
-      "gameText": "Nouvelles Mascottes",
+      "gameText": "des Nouvelles Mascottes",
       "id": "70302",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -112,7 +112,7 @@
     },
     {
       "contest": "Le Champion des Loufoques ",
-      "gameText": "Loufoques ",
+      "gameText": "des Loufoques",
       "id": "70303",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -123,7 +123,7 @@
     },
     {
       "contest": "Le Champion d'Être Faussement Gentil",
-      "gameText": "Être Faussement Gentil",
+      "gameText": "d'Être Faussement Gentil",
       "id": "70327",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -134,7 +134,7 @@
     },
     {
       "contest": "Le Champion de l'Immaturité",
-      "gameText": "Immaturité",
+      "gameText": "de l'Immaturité",
       "id": "70335",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -145,7 +145,7 @@
     },
     {
       "contest": "Le Champion des Enfers",
-      "gameText": "Les Enfers",
+      "gameText": "des Enfers",
       "id": "70475",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -156,7 +156,7 @@
     },
     {
       "contest": "Le Champion des Crises de Colère",
-      "gameText": "Crises de Colères",
+      "gameText": "des Crises de Colère",
       "id": "70644",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -167,7 +167,7 @@
     },
     {
       "contest": "Le Champion des Boomers",
-      "gameText": "Boomers",
+      "gameText": "des Boomers",
       "id": "70858",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -178,7 +178,7 @@
     },
     {
       "contest": "Le Champion de la Côte d'Azur ",
-      "gameText": "Côte d'Azur ",
+      "gameText": "de la Côte d'Azur",
       "id": "71270",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -189,7 +189,7 @@
     },
     {
       "contest": "Le Champion de la Disproportion",
-      "gameText": "Être Disproportionné",
+      "gameText": "de la Disproportion",
       "id": "71817",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -200,7 +200,7 @@
     },
     {
       "contest": "Le Champion des Beaux-Pères",
-      "gameText": "Beaux-Pères",
+      "gameText": "des Beaux-Pères",
       "id": "71824",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -211,7 +211,7 @@
     },
     {
       "contest": "Le Champion du Jogging",
-      "gameText": "Jogging",
+      "gameText": "du Jogging",
       "id": "71827",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -222,7 +222,7 @@
     },
     {
       "contest": "Le Champion d'Avoir un Corps de Papa",
-      "gameText": "Avoir un Corps de Papa",
+      "gameText": "d'Avoir un Corps de Papa",
       "id": "71834",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -233,7 +233,7 @@
     },
     {
       "contest": "Le Champion de la Comédie d'Accessoires",
-      "gameText": "Comédie d'Accessoires",
+      "gameText": "de la Comédie d'Accessoires",
       "id": "71840",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -244,7 +244,7 @@
     },
     {
       "contest": "Le Champion de la Relax",
-      "gameText": "Relax",
+      "gameText": "de la Relax",
       "id": "71842",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -255,7 +255,7 @@
     },
     {
       "contest": "Le Champion des Fantasmes Romantiques ",
-      "gameText": "Les Fantasmes Romantiques",
+      "gameText": "des Fantasmes Romantiques",
       "id": "71843",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -266,7 +266,7 @@
     },
     {
       "contest": "Le Champion des Parents de Chats",
-      "gameText": "Parents de Chats",
+      "gameText": "des Parents de Chats",
       "id": "71846",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -277,7 +277,7 @@
     },
     {
       "contest": "Le Champion de l'Apocalypse ",
-      "gameText": "l'Apocalypse ",
+      "gameText": "de l'Apocalypse",
       "id": "71847",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -288,7 +288,7 @@
     },
     {
       "contest": "Le Champion des Grottes",
-      "gameText": "Grottes",
+      "gameText": "des Grottes",
       "id": "71852",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -299,7 +299,7 @@
     },
     {
       "contest": "Le Champion des Braquages",
-      "gameText": "Braquages",
+      "gameText": "des Braquages",
       "id": "71859",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -310,7 +310,7 @@
     },
     {
       "contest": "Le Champion des Mauvaises Habitudes",
-      "gameText": "Les Mauvaises Habitudes",
+      "gameText": "des Mauvaises Habitudes",
       "id": "71860",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -321,7 +321,7 @@
     },
     {
       "contest": "Le Champion des Concours de Beauté",
-      "gameText": "Les Concours De Beauté",
+      "gameText": "des Concours de Beauté",
       "id": "71876",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -332,7 +332,7 @@
     },
     {
       "contest": "Le Champion des Héros",
-      "gameText": "Héros",
+      "gameText": "des Héros",
       "id": "71878",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -343,7 +343,7 @@
     },
     {
       "contest": "Le Champion des Nuits Sauvages",
-      "gameText": "Nuits Sauvages",
+      "gameText": "des Nuits Sauvages",
       "id": "71880",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -354,7 +354,7 @@
     },
     {
       "contest": "Le Champion des Travailleurs Sous-Estimés",
-      "gameText": "Travailleurs Sous-Estimés",
+      "gameText": "des Travailleurs Sous-Estimés",
       "id": "71882",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -365,7 +365,7 @@
     },
     {
       "contest": "Le Champion du Peuple Britannique",
-      "gameText": "Les Britanniques",
+      "gameText": "du Peuple Britannique",
       "id": "71894",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -376,7 +376,7 @@
     },
     {
       "contest": "Le Champion des Cons",
-      "gameText": "Cons",
+      "gameText": "des Cons",
       "id": "71906",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -387,7 +387,7 @@
     },
     {
       "contest": "Le Champion des Condiments",
-      "gameText": "Condiments",
+      "gameText": "des Condiments",
       "id": "71908",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -398,7 +398,7 @@
     },
     {
       "contest": "Le Champion des Super-Vilains Non Menaçants",
-      "gameText": "Super-Vilains Non Menaçants",
+      "gameText": "des Super-Vilains Non Menaçants",
       "id": "71919",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -409,7 +409,7 @@
     },
     {
       "contest": "Le Champion des Soins personnels",
-      "gameText": "Soins personnels",
+      "gameText": "des Soins personnels",
       "id": "71945",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -420,7 +420,7 @@
     },
     {
       "contest": "Le Champion des Hallucinations",
-      "gameText": "Hallucinations",
+      "gameText": "des Hallucinations",
       "id": "71946",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -431,7 +431,7 @@
     },
     {
       "contest": "Le Champion des acheteurs du Black Friday",
-      "gameText": "Acheteurs du Black Friday",
+      "gameText": "des acheteurs du Black Friday",
       "id": "71973",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -442,7 +442,7 @@
     },
     {
       "contest": "Le Champion des Photos Scolaires",
-      "gameText": "Photos Scolaires",
+      "gameText": "des Photos Scolaires",
       "id": "71979",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -453,7 +453,7 @@
     },
     {
       "contest": "Le Champion des Films d'Action",
-      "gameText": "Films d'Action",
+      "gameText": "des Films d'Action",
       "id": "71985",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -464,7 +464,7 @@
     },
     {
       "contest": "Le Champion de Pas Ce Gars Encore",
-      "gameText": "Pas Ce Gars Encore",
+      "gameText": "de Pas Ce Gars Encore",
       "id": "71989",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -475,7 +475,7 @@
     },
     {
       "contest": "Le Champion de Sait Faire Une Entrée",
-      "gameText": "Sait Faire Une Entrée",
+      "gameText": "de Sait Faire Une Entrée",
       "id": "72007",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -486,7 +486,7 @@
     },
     {
       "contest": "Le Champion des Sportifs sans Cerveau",
-      "gameText": "Sportifs sans Cerveau",
+      "gameText": "des Sportifs sans Cerveau",
       "id": "72010",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -497,7 +497,7 @@
     },
     {
       "contest": "Le Champion des Monstres",
-      "gameText": "Monstres",
+      "gameText": "des Monstres",
       "id": "72014",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -508,7 +508,7 @@
     },
     {
       "contest": "Le Champion de la Salle de Sport",
-      "gameText": "La Salle de Sport",
+      "gameText": "de la Salle de Sport",
       "id": "72016",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -519,7 +519,7 @@
     },
     {
       "contest": "Le Champion des Poupées en Porcelaine",
-      "gameText": "Poupées en Porcelaine",
+      "gameText": "des Poupées en Porcelaine",
       "id": "72024",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -530,7 +530,7 @@
     },
     {
       "contest": "Le Champion de la Soupe",
-      "gameText": "Soupe",
+      "gameText": "de la Soupe",
       "id": "72028",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -541,7 +541,7 @@
     },
     {
       "contest": "Le Champion de l'Hypnose",
-      "gameText": "Hypnose ",
+      "gameText": "de l'Hypnose",
       "id": "72049",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -552,7 +552,7 @@
     },
     {
       "contest": "Le Champion des Créatures Effrayantes",
-      "gameText": "Créatures Effrayantes",
+      "gameText": "des Créatures Effrayantes",
       "id": "72053",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -563,7 +563,7 @@
     },
     {
       "contest": "Le Champion des Amis Imaginaires",
-      "gameText": "Amis Imaginaires  ",
+      "gameText": "des Amis Imaginaires",
       "id": "72054",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -574,7 +574,7 @@
     },
     {
       "contest": "Le Champion du Meurtre",
-      "gameText": "Meurtre",
+      "gameText": "du Meurtre",
       "id": "72073",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -585,7 +585,7 @@
     },
     {
       "contest": "Le Champion des Laissés pour Compte",
-      "gameText": "Laissés pour Compte",
+      "gameText": "des Laissés pour Compte",
       "id": "72108",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -596,7 +596,7 @@
     },
     {
       "contest": "Le Champion du Déménagement",
-      "gameText": "Déménagement",
+      "gameText": "du Déménagement",
       "id": "72114",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -607,7 +607,7 @@
     },
     {
       "contest": "Le Champion du Multitâche ",
-      "gameText": "Multitâche ",
+      "gameText": "du Multitâche",
       "id": "72151",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -618,7 +618,7 @@
     },
     {
       "contest": "Le Champion à Présenter à ses Parents",
-      "gameText": "À Présenter à ses Parents",
+      "gameText": "à Présenter à ses Parents",
       "id": "72155",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -629,7 +629,7 @@
     },
     {
       "contest": "Le Champion du Vêtement Décontracté  ",
-      "gameText": "Vêtement Décontracté  ",
+      "gameText": "du Vêtement Décontracté",
       "id": "72157",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -640,7 +640,7 @@
     },
     {
       "contest": "Le Champion de la Gourmandise",
-      "gameText": "Gourmandise",
+      "gameText": "de la Gourmandise",
       "id": "72211",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -651,7 +651,7 @@
     },
     {
       "contest": "Le Champion du Diabolique",
-      "gameText": "Diabolique",
+      "gameText": "du Diabolique",
       "id": "72216",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -662,7 +662,7 @@
     },
     {
       "contest": "Le Champion du Muscle",
-      "gameText": "Muscle",
+      "gameText": "du Muscle",
       "id": "72218",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -673,7 +673,7 @@
     },
     {
       "contest": "Le Champion de la Bonne Odeur",
-      "gameText": "Bonne Odeur",
+      "gameText": "de la Bonne Odeur",
       "id": "72233",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -684,7 +684,7 @@
     },
     {
       "contest": "Le Champion du Rock'n'Roll",
-      "gameText": "Rock'n'Roll",
+      "gameText": "du Rock'n'Roll",
       "id": "72266",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -695,7 +695,7 @@
     },
     {
       "contest": "Le Champion des Enfants Victoriens ",
-      "gameText": "Les Enfants Victoriens",
+      "gameText": "des Enfants Victoriens",
       "id": "72275",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -706,7 +706,7 @@
     },
     {
       "contest": "Le Champion de la Danse Comme Si Personne ne Regardait",
-      "gameText": "Danse Comme Si Personne ne Regardait",
+      "gameText": "de la Danse Comme Si Personne ne Regardait",
       "id": "72300",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -717,7 +717,7 @@
     },
     {
       "contest": "Le Champion des jeux de Hasard",
-      "gameText": "Jeux de Hasard",
+      "gameText": "des jeux de Hasard",
       "id": "72304",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -728,7 +728,7 @@
     },
     {
       "contest": "Le Champion des Andouilles",
-      "gameText": "Andouilles",
+      "gameText": "des Andouilles",
       "id": "72317",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -739,7 +739,7 @@
     },
     {
       "contest": "Le Champion des Farceurs",
-      "gameText": "Farceurs",
+      "gameText": "des Farceurs",
       "id": "72318",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -750,7 +750,7 @@
     },
     {
       "contest": "Le Champion du Dubstep",
-      "gameText": "Dubstep",
+      "gameText": "du Dubstep",
       "id": "72324",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -761,7 +761,7 @@
     },
     {
       "contest": "Le Champion de la Déchetterie",
-      "gameText": "la Déchetterie",
+      "gameText": "de la Déchetterie",
       "id": "72330",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -772,7 +772,7 @@
     },
     {
       "contest": "Le Champion des Anges Précieux",
-      "gameText": "Anges Précieux",
+      "gameText": "des Anges Précieux",
       "id": "72333",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -783,7 +783,7 @@
     },
     {
       "contest": "Le Champion d'Être Grand",
-      "gameText": "Être Grand",
+      "gameText": "d'Être Grand",
       "id": "72338",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -794,7 +794,7 @@
     },
     {
       "contest": "Le Champion des Abrutis",
-      "gameText": "Abrutis",
+      "gameText": "des Abrutis",
       "id": "72341",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -805,7 +805,7 @@
     },
     {
       "contest": "Le Champion des Carnavals Douteux",
-      "gameText": "Carnavals Douteux",
+      "gameText": "des Carnavals Douteux",
       "id": "72370",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -816,7 +816,7 @@
     },
     {
       "contest": "Le Champion du Danger",
-      "gameText": "Danger",
+      "gameText": "du Danger",
       "id": "72390",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -827,7 +827,7 @@
     },
     {
       "contest": "Le Champion de la Vanité",
-      "gameText": "Vanité",
+      "gameText": "de la Vanité",
       "id": "72443",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -838,7 +838,7 @@
     },
     {
       "contest": "Le Champion de la Faible Estime de Soi",
-      "gameText": "Faible Estime De Soi",
+      "gameText": "de la Faible Estime de Soi",
       "id": "72450",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -849,7 +849,7 @@
     },
     {
       "contest": "Le Champion de Seul pour Toujours",
-      "gameText": "Seul pour Toujours",
+      "gameText": "de Seul pour Toujours",
       "id": "72467",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -860,7 +860,7 @@
     },
     {
       "contest": "Le Champion du Déguisement",
-      "gameText": "Déguisement",
+      "gameText": "du Déguisement",
       "id": "72485",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -871,7 +871,7 @@
     },
     {
       "contest": "Le Champion des Introvertis",
-      "gameText": "Introverti",
+      "gameText": "des Introvertis",
       "id": "72520",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -882,7 +882,7 @@
     },
     {
       "contest": "Le Champion de la Vie Sous Un Pont",
-      "gameText": "Vivant Sous Un Pont",
+      "gameText": "de la Vie Sous Un Pont",
       "id": "72571",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -893,7 +893,7 @@
     },
     {
       "contest": "Le Champion des Accidents de Laboratoire",
-      "gameText": "Accidents de Laboratoire",
+      "gameText": "des Accidents de Laboratoire",
       "id": "72577",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -904,7 +904,7 @@
     },
     {
       "contest": "Le Champion de la Bonne Humeur",
-      "gameText": "La Bonne Humeur",
+      "gameText": "de la Bonne Humeur",
       "id": "72657",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -915,7 +915,7 @@
     },
     {
       "contest": "Le Champion des Espions",
-      "gameText": "Espions",
+      "gameText": "des Espions",
       "id": "72661",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -926,7 +926,7 @@
     },
     {
       "contest": "Le Champion des groupes de musique",
-      "gameText": "Groupes de musique",
+      "gameText": "des groupes de musique",
       "id": "72667",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -937,7 +937,7 @@
     },
     {
       "contest": "Le Champion du Gore",
-      "gameText": "Gore",
+      "gameText": "du Gore",
       "id": "72671",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -948,7 +948,7 @@
     },
     {
       "contest": "Le Champion du Grincheux",
-      "gameText": "Grincheux",
+      "gameText": "du Grincheux",
       "id": "72683",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -959,7 +959,7 @@
     },
     {
       "contest": "Le Champion des Toilettes Portatives",
-      "gameText": "Toilettes Portatives",
+      "gameText": "des Toilettes Portatives",
       "id": "72690",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -970,7 +970,7 @@
     },
     {
       "contest": "Le Champion des Grottes d'Hommes",
-      "gameText": "Grottes d'Hommes",
+      "gameText": "des Grottes d'Hommes",
       "id": "72692",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -981,7 +981,7 @@
     },
     {
       "contest": "Le Champion des Aristocrates",
-      "gameText": "Aristocrates",
+      "gameText": "des Aristocrates",
       "id": "72694",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -992,7 +992,7 @@
     },
     {
       "contest": "Le Champion des Futures stars d'Hollywood",
-      "gameText": "Futures Stars d'Hollywood",
+      "gameText": "des Futures stars d'Hollywood",
       "id": "72891",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1003,7 +1003,7 @@
     },
     {
       "contest": "Le Champion des PDG",
-      "gameText": "PDG",
+      "gameText": "des PDG",
       "id": "72895",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1014,7 +1014,7 @@
     },
     {
       "contest": "Le Champion de la Bureaucratie",
-      "gameText": "Bureaucratie",
+      "gameText": "de la Bureaucratie",
       "id": "72899",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1025,7 +1025,7 @@
     },
     {
       "contest": "Le Champion de TikTok ",
-      "gameText": "TikTok",
+      "gameText": "de TikTok",
       "id": "72901",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1036,7 +1036,7 @@
     },
     {
       "contest": "Le Champion du Macabre",
-      "gameText": "Macabre",
+      "gameText": "du Macabre",
       "id": "72914",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1047,7 +1047,7 @@
     },
     {
       "contest": "Le Champion des Explorateurs",
-      "gameText": "Explorateurs ",
+      "gameText": "des Explorateurs",
       "id": "72952",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1058,7 +1058,7 @@
     },
     {
       "contest": "Le Champion de la Confiance en soi",
-      "gameText": "Confiance en soi",
+      "gameText": "de la Confiance en soi",
       "id": "72956",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1069,7 +1069,7 @@
     },
     {
       "contest": "Le Champion de la Génération Z",
-      "gameText": "Génération Z",
+      "gameText": "de la Génération Z",
       "id": "72958",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1080,7 +1080,7 @@
     },
     {
       "contest": "Le Champion de la Sérénité",
-      "gameText": "Sérénité",
+      "gameText": "de la Sérénité",
       "id": "72960",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1091,7 +1091,7 @@
     },
     {
       "contest": "Le Champion du Fandom",
-      "gameText": "Fandom",
+      "gameText": "du Fandom",
       "id": "72995",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1102,7 +1102,7 @@
     },
     {
       "contest": "Le Champion de Péter plus Haut que son Cul",
-      "gameText": "Péter plus Haut que son Cul",
+      "gameText": "de Péter plus Haut que son Cul",
       "id": "73046",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1113,7 +1113,7 @@
     },
     {
       "contest": "Le Champion de la Nature",
-      "gameText": "Nature",
+      "gameText": "de la Nature",
       "id": "73110",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1124,7 +1124,7 @@
     },
     {
       "contest": "Le Champion des Adolescents Cool",
-      "gameText": "Adolescents Cool",
+      "gameText": "des Adolescents Cool",
       "id": "73151",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1135,7 +1135,7 @@
     },
     {
       "contest": "Le Champion des Princesses",
-      "gameText": "Princesses",
+      "gameText": "des Princesses",
       "id": "73176",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1146,7 +1146,7 @@
     },
     {
       "contest": "Le Champion de Broadway",
-      "gameText": "Broadway",
+      "gameText": "de Broadway",
       "id": "73317",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1157,7 +1157,7 @@
     },
     {
       "contest": "Le Champion du Marais",
-      "gameText": "Marais",
+      "gameText": "du Marais",
       "id": "73323",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1168,7 +1168,7 @@
     },
     {
       "contest": "Le Champion des Croisières de Fête",
-      "gameText": "Croisières de Fêtes",
+      "gameText": "des Croisières de Fête",
       "id": "73340",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1179,7 +1179,7 @@
     },
     {
       "contest": "Le Champion de la Soirée Bingo",
-      "gameText": "Soirée Bingo",
+      "gameText": "de la Soirée Bingo",
       "id": "73363",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1190,7 +1190,7 @@
     },
     {
       "contest": "Le Champion de la Retraite",
-      "gameText": "Retraite",
+      "gameText": "de la Retraite",
       "id": "73397",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1201,7 +1201,7 @@
     },
     {
       "contest": "Le Champion des Vendeurs Porte-à-Porte ",
-      "gameText": "Vendeurs Porte-à-Porte ",
+      "gameText": "des Vendeurs Porte-à-Porte",
       "id": "73413",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1212,7 +1212,7 @@
     },
     {
       "contest": "Le Champion du Steampunk",
-      "gameText": "Steampunk",
+      "gameText": "du Steampunk",
       "id": "73885",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1223,7 +1223,7 @@
     },
     {
       "contest": "Le Champion de la Grotte",
-      "gameText": "Grotte",
+      "gameText": "de la Grotte",
       "id": "73889",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1234,7 +1234,7 @@
     },
     {
       "contest": "Le Champion pour Paniquer",
-      "gameText": "Paniquer",
+      "gameText": "pour Paniquer",
       "id": "73896",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1245,7 +1245,7 @@
     },
     {
       "contest": "Le Champion des Auras Puissantes",
-      "gameText": "Auras Puissantes",
+      "gameText": "des Auras Puissantes",
       "id": "73916",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1256,7 +1256,7 @@
     },
     {
       "contest": "Le Champion pour Être Coincé",
-      "gameText": "Être Coincé",
+      "gameText": "pour Être Coincé",
       "id": "73926",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1267,7 +1267,7 @@
     },
     {
       "contest": "Le Champion du Macho",
-      "gameText": "Macho",
+      "gameText": "du Macho",
       "id": "73938",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1278,7 +1278,7 @@
     },
     {
       "contest": "Le Champion des Cascades ",
-      "gameText": "Cascades ",
+      "gameText": "des Cascades",
       "id": "73941",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1289,7 +1289,7 @@
     },
     {
       "contest": "Le Champion du Macabre",
-      "gameText": "Macabre",
+      "gameText": "du Macabre",
       "id": "73942",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1300,7 +1300,7 @@
     },
     {
       "contest": "Le Champion de la Peur de la Scène",
-      "gameText": "La Peur De La Scène",
+      "gameText": "de la Peur de la Scène",
       "id": "73978",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1311,7 +1311,7 @@
     },
     {
       "contest": "Le Champion des Magiciens",
-      "gameText": "Magiciens ",
+      "gameText": "des Magiciens",
       "id": "73990",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1322,7 +1322,7 @@
     },
     {
       "contest": "Le Champion du Tiroir à Ordures",
-      "gameText": "le Tiroir à Ordures",
+      "gameText": "du Tiroir à Ordures",
       "id": "73992",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1333,7 +1333,7 @@
     },
     {
       "contest": "Le Champion du Coucher tôt",
-      "gameText": "Coucher tôt",
+      "gameText": "du Coucher tôt",
       "id": "73995",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1344,7 +1344,7 @@
     },
     {
       "contest": "Le Champion des Criminels",
-      "gameText": "Criminels",
+      "gameText": "des Criminels",
       "id": "74007",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1355,7 +1355,7 @@
     },
     {
       "contest": "Le Champion de la Zénitude",
-      "gameText": "Zénitude",
+      "gameText": "de la Zénitude",
       "id": "74053",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1366,7 +1366,7 @@
     },
     {
       "contest": "Le Champion du Voyage",
-      "gameText": "Voyage",
+      "gameText": "du Voyage",
       "id": "74058",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1377,7 +1377,7 @@
     },
     {
       "contest": "Le Champion de la Fiction pour Jeunes Adultes",
-      "gameText": "Fiction Pour Jeunes Adultes",
+      "gameText": "de la Fiction pour Jeunes Adultes",
       "id": "74093",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1388,7 +1388,7 @@
     },
     {
       "contest": "Le Champion des Hipsters",
-      "gameText": "Les Hipsters",
+      "gameText": "des Hipsters",
       "id": "74095",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1399,7 +1399,7 @@
     },
     {
       "contest": "Le Champion du Comic-Con",
-      "gameText": "Le Comic-Con",
+      "gameText": "du Comic-Con",
       "id": "74103",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1410,7 +1410,7 @@
     },
     {
       "contest": "Le Champion des Anciens Enfants Stars",
-      "gameText": "Anciens Enfants Stars",
+      "gameText": "des Anciens Enfants Stars",
       "id": "74119",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1421,7 +1421,7 @@
     },
     {
       "contest": "Le Champion du Cosplay",
-      "gameText": "Cosplay",
+      "gameText": "du Cosplay",
       "id": "74144",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1432,7 +1432,7 @@
     },
     {
       "contest": "Le Champion des Grandes Écoles ",
-      "gameText": "les Grandes Écoles ",
+      "gameText": "des Grandes Écoles",
       "id": "74157",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1443,7 +1443,7 @@
     },
     {
       "contest": "Le Champion pour Démolir tous les Concurrents",
-      "gameText": "Démolir tous les Concurrents",
+      "gameText": "pour Démolir tous les Concurrents",
       "id": "74265",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1454,7 +1454,7 @@
     },
     {
       "contest": "Le Champion pour Être Majestueux",
-      "gameText": "Étre Majestueux",
+      "gameText": "pour Être Majestueux",
       "id": "74359",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1465,7 +1465,7 @@
     },
     {
       "contest": "Le Champion des Tutoriels de Maquillage ",
-      "gameText": "Tutoriels de Maquillage ",
+      "gameText": "des Tutoriels de Maquillage",
       "id": "74365",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1476,7 +1476,7 @@
     },
     {
       "contest": "Le Champion du Club Nudiste",
-      "gameText": "le Club Nudiste",
+      "gameText": "du Club Nudiste",
       "id": "74367",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1487,7 +1487,7 @@
     },
     {
       "contest": "Le Champion pour Se Croire De La Classe Supérieure ",
-      "gameText": "Se Croire De La Classe Supérieure ",
+      "gameText": "pour Se Croire De La Classe Supérieure",
       "id": "74635",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1498,7 +1498,7 @@
     },
     {
       "contest": "Le Champion des Extravertis ",
-      "gameText": "Extravertis ",
+      "gameText": "des Extravertis",
       "id": "74637",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1509,7 +1509,7 @@
     },
     {
       "contest": "Le Champion des Acolytes ",
-      "gameText": "Acolytes ",
+      "gameText": "des Acolytes",
       "id": "74639",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1520,7 +1520,7 @@
     },
     {
       "contest": "Le Champion pour Être Étrange ",
-      "gameText": "Être Étrange  ",
+      "gameText": "pour Être Étrange",
       "id": "74641",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1531,7 +1531,7 @@
     },
     {
       "contest": "Le Champion des Sociopathes",
-      "gameText": "Sociopathes",
+      "gameText": "des Sociopathes",
       "id": "74643",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1542,7 +1542,7 @@
     },
     {
       "contest": "Le Champion du Swag",
-      "gameText": "Swag",
+      "gameText": "du Swag",
       "id": "74645",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1553,7 +1553,7 @@
     },
     {
       "contest": "Le Champion de la Vivacité ",
-      "gameText": "Vivacité ",
+      "gameText": "de la Vivacité",
       "id": "74647",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1564,7 +1564,7 @@
     },
     {
       "contest": "Le Champion de C'est Ça ou Rien ",
-      "gameText": "C'est Ça ou Rien ",
+      "gameText": "de C'est Ça ou Rien",
       "id": "74649",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1575,7 +1575,7 @@
     },
     {
       "contest": "Le Champion des Touristes ",
-      "gameText": "Touristes ",
+      "gameText": "des Touristes",
       "id": "74651",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1586,7 +1586,7 @@
     },
     {
       "contest": "Le Champion du Futon ",
-      "gameText": "futon",
+      "gameText": "du Futon",
       "id": "74653",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1597,7 +1597,7 @@
     },
     {
       "contest": "Le Champion pour Avoir des Gaz",
-      "gameText": "Avoir des Gaz ",
+      "gameText": "pour Avoir des Gaz",
       "id": "74655",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1608,7 +1608,7 @@
     },
     {
       "contest": "Le Champion des Suspect Numéro Un",
-      "gameText": "Suspect Numéro Un",
+      "gameText": "des Suspect Numéro Un",
       "id": "74657",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1619,7 +1619,7 @@
     },
     {
       "contest": "Le Champion pour Être Basique ",
-      "gameText": "Être Basique",
+      "gameText": "pour Être Basique",
       "id": "74659",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1630,7 +1630,7 @@
     },
     {
       "contest": "Le Champion des Punks",
-      "gameText": "Punks",
+      "gameText": "des Punks",
       "id": "74661",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1641,7 +1641,7 @@
     },
     {
       "contest": "Le Champion des DJs",
-      "gameText": "DJs",
+      "gameText": "des DJs",
       "id": "74663",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1652,7 +1652,7 @@
     },
     {
       "contest": "Le Champion des Libertariens ",
-      "gameText": "Libertariens",
+      "gameText": "des Libertariens",
       "id": "74665",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1663,7 +1663,7 @@
     },
     {
       "contest": "Le Champion pour Passer une Nuit Blanche ",
-      "gameText": "Passer une Nuit Blanche ",
+      "gameText": "pour Passer une Nuit Blanche",
       "id": "74667",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1674,7 +1674,7 @@
     },
     {
       "contest": "Le Champion des Parasites ",
-      "gameText": "Parasites ",
+      "gameText": "des Parasites",
       "id": "74669",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1685,7 +1685,7 @@
     },
     {
       "contest": "Le Champion des Tueurs à Gages",
-      "gameText": "Tueurs à Gages ",
+      "gameText": "des Tueurs à Gages",
       "id": "74671",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1696,7 +1696,7 @@
     },
     {
       "contest": "Le Champion de l'Escape Room",
-      "gameText": "l'Escape Room ",
+      "gameText": "de l'Escape Room",
       "id": "74673",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1707,7 +1707,7 @@
     },
     {
       "contest": "Le Champion des Stagiaires",
-      "gameText": "Stagiaire",
+      "gameText": "des Stagiaires",
       "id": "74675",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1718,7 +1718,7 @@
     },
     {
       "contest": "Le Champion du Jeu de Rôle",
-      "gameText": "Jeu De Rôle",
+      "gameText": "du Jeu de Rôle",
       "id": "74677",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1729,7 +1729,7 @@
     },
     {
       "contest": "Le Champion des Yachts",
-      "gameText": "Yachts",
+      "gameText": "des Yachts",
       "id": "74679",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1740,7 +1740,7 @@
     },
     {
       "contest": "Le Champion de \" Bénissez leur cœur\" ",
-      "gameText": " \"Bénissez Leur Cœur\" ",
+      "gameText": "de \" Bénissez leur cœur\"",
       "id": "74681",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1751,7 +1751,7 @@
     },
     {
       "contest": "Le Champion du Glamour",
-      "gameText": "Glamour",
+      "gameText": "du Glamour",
       "id": "74683",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1762,7 +1762,7 @@
     },
     {
       "contest": "Le Champion pour Être un peu un Gros Problème ",
-      "gameText": "Être un peu un gros problème",
+      "gameText": "pour Être un peu un Gros Problème",
       "id": "74685",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1773,7 +1773,7 @@
     },
     {
       "contest": "Le Champion pour Traiter les Gens de \"Moutons\" ",
-      "gameText": "Traiter les Gens de \"Moutons\" ",
+      "gameText": "pour Traiter les Gens de \"Moutons\"",
       "id": "74687",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1784,7 +1784,7 @@
     },
     {
       "contest": "Le Champion du Week-End d'Intégration",
-      "gameText": "Week-End d'Intégration",
+      "gameText": "du Week-End d'Intégration",
       "id": "74689",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1795,7 +1795,7 @@
     },
     {
       "contest": "Le Champion de l'Île de Ré ",
-      "gameText": "l'Île de Ré ",
+      "gameText": "de l'Île de Ré",
       "id": "74691",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1806,7 +1806,7 @@
     },
     {
       "contest": "Le Champion de la Marche de la Honte",
-      "gameText": " la Marche de la Honte",
+      "gameText": "de la Marche de la Honte",
       "id": "74693",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1817,7 +1817,7 @@
     },
     {
       "contest": "Le Champion de la Cour des Petites Créances",
-      "gameText": "La Cour Des Petites Créances",
+      "gameText": "de la Cour des Petites Créances",
       "id": "74695",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1828,7 +1828,7 @@
     },
     {
       "contest": "Le Champion des Tombeurs de Jupons ",
-      "gameText": "Tombeurs de Jupons ",
+      "gameText": "des Tombeurs de Jupons",
       "id": "74703",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1839,7 +1839,7 @@
     },
     {
       "contest": "Le Champion du Groupe de Musique Traditionnelle ",
-      "gameText": "Groupe de Musique Traditionnelle ",
+      "gameText": "du Groupe de Musique Traditionnelle",
       "id": "74705",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1850,7 +1850,7 @@
     },
     {
       "contest": "Le Champion des Tyrans ",
-      "gameText": "Tyrans ",
+      "gameText": "des Tyrans",
       "id": "74707",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1861,7 +1861,7 @@
     },
     {
       "contest": "Le Champion des Photos d'identité",
-      "gameText": "Photos d'identité",
+      "gameText": "des Photos d'identité",
       "id": "74709",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1872,7 +1872,7 @@
     },
     {
       "contest": "Le Champion de la Magie Noire",
-      "gameText": "la Magie Noire ",
+      "gameText": "de la Magie Noire",
       "id": "74711",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1883,7 +1883,7 @@
     },
     {
       "contest": "Le Champion d'Hollywood ",
-      "gameText": "Hollywood ",
+      "gameText": "d'Hollywood",
       "id": "74713",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1894,7 +1894,7 @@
     },
     {
       "contest": "Le Champion pour Agir comme un Idiot ",
-      "gameText": "Agir comme un Idiot ",
+      "gameText": "pour Agir comme un Idiot",
       "id": "74715",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1905,7 +1905,7 @@
     },
     {
       "contest": "Le Champion des Jeux de Société Compliqués",
-      "gameText": "Jeux De Société Compliqués",
+      "gameText": "des Jeux de Société Compliqués",
       "id": "74717",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1916,7 +1916,7 @@
     },
     {
       "contest": "Le Champion des Bars de Quartier",
-      "gameText": "Bars de Quartier",
+      "gameText": "des Bars de Quartier",
       "id": "74725",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1927,7 +1927,7 @@
     },
     {
       "contest": "Le Champion des Potins ",
-      "gameText": "Potins ",
+      "gameText": "des Potins",
       "id": "74726",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1938,7 +1938,7 @@
     },
     {
       "contest": "Le Champion de la Purge ",
-      "gameText": "Purge ",
+      "gameText": "de la Purge",
       "id": "74728",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1949,7 +1949,7 @@
     },
     {
       "contest": "Le Champion pour Être Gai ",
-      "gameText": "Être Gai",
+      "gameText": "pour Être Gai",
       "id": "74730",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1960,7 +1960,7 @@
     },
     {
       "contest": "Le Champion de Flunch",
-      "gameText": "Flunch ",
+      "gameText": "de Flunch",
       "id": "74732",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1971,7 +1971,7 @@
     },
     {
       "contest": "Le Champion des Créatures Magiques ",
-      "gameText": "Les Créatures Magiques ",
+      "gameText": "des Créatures Magiques",
       "id": "74734",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1982,7 +1982,7 @@
     },
     {
       "contest": "Le Champion d'Avoir l'air Cool",
-      "gameText": "Avoir l'air Cool",
+      "gameText": "d'Avoir l'air Cool",
       "id": "74736",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1993,7 +1993,7 @@
     },
     {
       "contest": "Le Champion des Idiots du Village ",
-      "gameText": "Idiots du Village ",
+      "gameText": "des Idiots du Village",
       "id": "74737",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2004,7 +2004,7 @@
     },
     {
       "contest": "Le Champion des Hallucinations ",
-      "gameText": "Hallucinations ",
+      "gameText": "des Hallucinations",
       "id": "74738",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2015,7 +2015,7 @@
     },
     {
       "contest": "Le Champion de la Réception de Mariage ",
-      "gameText": "la Réception de Mariage ",
+      "gameText": "de la Réception de Mariage",
       "id": "74740",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2026,7 +2026,7 @@
     },
     {
       "contest": "Le Champion des Rendez-vous Tinder",
-      "gameText": " Rendez-vous Tinder",
+      "gameText": "des Rendez-vous Tinder",
       "id": "74742",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2037,7 +2037,7 @@
     },
     {
       "contest": "Le Champion de la Grâce",
-      "gameText": "Grâce",
+      "gameText": "de la Grâce",
       "id": "74744",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2048,7 +2048,7 @@
     },
     {
       "contest": "Le Champion des Fainéants ",
-      "gameText": "Fainéants ",
+      "gameText": "des Fainéants",
       "id": "74748",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2059,7 +2059,7 @@
     },
     {
       "contest": "Le Champion d'Avoir l'Air Innocent ",
-      "gameText": "Avoir l'Air Innocent ",
+      "gameText": "d'Avoir l'Air Innocent",
       "id": "74752",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2070,7 +2070,7 @@
     },
     {
       "contest": "Le Champion des Arts Martiaux ",
-      "gameText": "Arts Martiaux ",
+      "gameText": "des Arts Martiaux",
       "id": "74832",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2081,7 +2081,7 @@
     },
     {
       "contest": "Le Champion d'Avoir l'Air Perdue ",
-      "gameText": "Avoir l'Air Perdue ",
+      "gameText": "d'Avoir l'Air Perdue",
       "id": "74834",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2092,7 +2092,7 @@
     },
     {
       "contest": "Le Champion d'Être Terrible ",
-      "gameText": "Être Terrible ",
+      "gameText": "d'Être Terrible",
       "id": "74836",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2103,7 +2103,7 @@
     },
     {
       "contest": "Le Champion du Grotesque ",
-      "gameText": "Grotesque ",
+      "gameText": "du Grotesque",
       "id": "74838",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2114,7 +2114,7 @@
     },
     {
       "contest": "Le Champion de la Maturité ",
-      "gameText": "Maturité ",
+      "gameText": "de la Maturité",
       "id": "74841",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2125,7 +2125,7 @@
     },
     {
       "contest": "Le Champion de La Domination Par La Force",
-      "gameText": "La Domination Par La Force",
+      "gameText": "de La Domination Par La Force",
       "id": "74846",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2136,7 +2136,7 @@
     },
     {
       "contest": "Le Champion de la Méchanceté ",
-      "gameText": "Méchanceté ",
+      "gameText": "de la Méchanceté",
       "id": "74848",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2147,7 +2147,7 @@
     },
     {
       "contest": "Le Champion d'Être Putride",
-      "gameText": "Être Putride ",
+      "gameText": "d'Être Putride",
       "id": "74851",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2158,7 +2158,7 @@
     },
     {
       "contest": "Le Champion des Coquines",
-      "gameText": "Coquines",
+      "gameText": "des Coquines",
       "id": "74954",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2169,7 +2169,7 @@
     },
     {
       "contest": "Le Champion des Énigmes",
-      "gameText": "Énigmes ",
+      "gameText": "des Énigmes",
       "id": "74960",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2180,7 +2180,7 @@
     },
     {
       "contest": "Le Champion de Toujours Être Sur Facebook ",
-      "gameText": "Toujours Être Sur Facebook ",
+      "gameText": "de Toujours Être Sur Facebook",
       "id": "74970",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2191,7 +2191,7 @@
     },
     {
       "contest": "Le Champion de la Fantaisie ",
-      "gameText": "Fantaisie",
+      "gameText": "de la Fantaisie",
       "id": "75615",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2202,7 +2202,7 @@
     },
     {
       "contest": "Le Champion des Cinglés",
-      "gameText": "Des Cinglés",
+      "gameText": "des Cinglés",
       "id": "75617",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2213,7 +2213,7 @@
     },
     {
       "contest": "Le Champion d'Être Désespéré",
-      "gameText": "Être Désespéré",
+      "gameText": "d'Être Désespéré",
       "id": "75619",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2224,7 +2224,7 @@
     },
     {
       "contest": "Le Champion des Célébrités Fictives ",
-      "gameText": "Célébrités Fictives ",
+      "gameText": "des Célébrités Fictives",
       "id": "75621",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2235,7 +2235,7 @@
     },
     {
       "contest": "Le Champion de la Positivité ",
-      "gameText": "Positivité ",
+      "gameText": "de la Positivité",
       "id": "75624",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2246,7 +2246,7 @@
     },
     {
       "contest": "Le Champion d'Avoir l'Air Important ",
-      "gameText": "Avoir l'Air Important ",
+      "gameText": "d'Avoir l'Air Important",
       "id": "75626",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2257,7 +2257,7 @@
     },
     {
       "contest": "Le Champion du Bunker",
-      "gameText": "Bunker",
+      "gameText": "du Bunker",
       "id": "75628",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2268,7 +2268,7 @@
     },
     {
       "contest": "Le Champion de l'île Déserte",
-      "gameText": "l'Île Déserte",
+      "gameText": "de l'île Déserte",
       "id": "76008",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2279,7 +2279,7 @@
     },
     {
       "contest": "Le Champion des Châlets",
-      "gameText": "Châlets",
+      "gameText": "des Châlets",
       "id": "76010",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2290,7 +2290,7 @@
     },
     {
       "contest": "Le Champion du Camping",
-      "gameText": "Camping",
+      "gameText": "du Camping",
       "id": "76012",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2301,7 +2301,7 @@
     },
     {
       "contest": "Le Champion des Crises de Panique en publique",
-      "gameText": "Crises de Panique en publique",
+      "gameText": "des Crises de Panique en publique",
       "id": "76014",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2312,7 +2312,7 @@
     },
     {
       "contest": "Le Champion d'Être Scolarisé à la Maison",
-      "gameText": " Être Scolarisé À La Maison",
+      "gameText": "d'Être Scolarisé à la Maison",
       "id": "76016",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2323,7 +2323,7 @@
     },
     {
       "contest": "Le Champion des Spectacles de Talents",
-      "gameText": "Spectacles de Talents",
+      "gameText": "des Spectacles de Talents",
       "id": "76018",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2334,7 +2334,7 @@
     },
     {
       "contest": "Le Champion de la Danse Bretonne",
-      "gameText": "la Danse Bretonne",
+      "gameText": "de la Danse Bretonne",
       "id": "76022",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2345,7 +2345,7 @@
     },
     {
       "contest": "Le Champion des années 1990",
-      "gameText": "les années 1990",
+      "gameText": "des années 1990",
       "id": "76024",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2356,7 +2356,7 @@
     },
     {
       "contest": "Le Champion du Gluant",
-      "gameText": "Gluant",
+      "gameText": "du Gluant",
       "id": "76026",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2367,7 +2367,7 @@
     },
     {
       "contest": "Le Champion des Chanteurs Principaux",
-      "gameText": "Chanteurs Principaux",
+      "gameText": "des Chanteurs Principaux",
       "id": "76028",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2378,7 +2378,7 @@
     },
     {
       "contest": "Le Champion des Courtes Durées d'Attention",
-      "gameText": "Courtes Durées D'Attention",
+      "gameText": "des Courtes Durées d'Attention",
       "id": "76030",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2389,7 +2389,7 @@
     },
     {
       "contest": "Le Champion d'être Élevé par des Loups",
-      "gameText": "Être élevé par des Loups",
+      "gameText": "d'être Élevé par des Loups",
       "id": "76032",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2400,7 +2400,7 @@
     },
     {
       "contest": "Le Champion de la Surprise",
-      "gameText": "Surprise ",
+      "gameText": "de la Surprise",
       "id": "76034",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2411,7 +2411,7 @@
     },
     {
       "contest": "Le Champion du Cimetière ",
-      "gameText": "Cimetière ",
+      "gameText": "du Cimetière",
       "id": "76097",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2422,7 +2422,7 @@
     },
     {
       "contest": "Le Champion des Sales Coups",
-      "gameText": "Sales Coups",
+      "gameText": "des Sales Coups",
       "id": "76099",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2433,7 +2433,7 @@
     },
     {
       "contest": "Le Champion des Mauvaises Têtes ",
-      "gameText": "De Mauvaises Têtes ",
+      "gameText": "des Mauvaises Têtes",
       "id": "76101",
       "includesPlayerName": false,
       "linkedPrompts": [
