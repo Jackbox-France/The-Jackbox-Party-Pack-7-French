@@ -1,17 +1,17 @@
-MAIN(Jackbox): Hi, this is a placeholder conversation for dialogs that haven't been written yet.
--BUG-> Shouldn't content be finished by now?
--UNDERSTAND-> Making games is hard.
--BUG-> Is this a bug?
+MAIN(Jackbox): Salut, ceci est une conversation provisoire pour les dialogues pas encore écrits.
+-BUG-> Le contenu ne devrait pas être terminé, depuis le temps ?
+-UNDERSTAND-> Faire des jeux, c'est dur.
+-BUG-> C'est un bug ?
 
-BUG(Jackbox): That depends. Has the game been released yet?
--RELEASEYES-> Yes
--RELEASENO-> No
+BUG(Jackbox): Ça dépend. Le jeu est déjà sorti ?
+-RELEASEYES-> Oui
+-RELEASENO-> Non
 
-RELEASENO(Jackbox): Oh thank god. Anyway, get back to the game.
--SUCCESS-> It's been a pleasure.
+RELEASENO(Jackbox): Ouf, Dieu merci. Bref, retourne jouer.
+-SUCCESS-> Ce fut un plaisir.
 
-RELEASEYES(Jackbox): Uh, then yes, this is a bug.
--SUCCESS-> I'm going to go to help.jackboxgames.com and report this immediately.
+RELEASEYES(Jackbox): Euh, alors oui, c'est un bug.
+-SUCCESS-> Je vais de ce pas sur help.jackboxgames.com pour le signaler.
 
-UNDERSTAND(Jackbox): Thanks! Enjoy your points!
--SUCCESS-> Oh I will. I will.
+UNDERSTAND(Jackbox): Merci ! Profite bien de tes points !
+-SUCCESS-> Oh que oui. Oh que oui.

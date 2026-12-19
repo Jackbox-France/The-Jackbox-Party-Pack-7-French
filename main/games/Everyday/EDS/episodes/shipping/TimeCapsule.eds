@@ -334,7 +334,7 @@ CLONE DEED "SwipeUp" "SlapBracelet1"
 END
 
 CLONE DEED "SwipeDown" "SlapBracelet2"
-    SET INSTRUCTIONS "Slap!"
+    SET INSTRUCTIONS "Clac !"
 END
 
 CLONE DEED "Rotate180" "SlapBracelet3"

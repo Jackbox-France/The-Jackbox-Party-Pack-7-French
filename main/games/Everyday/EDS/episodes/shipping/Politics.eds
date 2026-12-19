@@ -46,7 +46,7 @@ REM : ------------------------------
 REM : Define this episode's story tasks below
 REM : Call to declare candidacy
 CLONE DEED "PhoneID" "Declare1"
-    SET INSTRUCTIONS "Appelez le City Hall"
+    SET INSTRUCTIONS "Appelez la mairie"
     SET CONTENT_ID "CITYHALL"
 END
 
@@ -82,7 +82,7 @@ END
 DEF TASK "TextCampaign"
     SET DURATION <8H>
     SET NAME "Trouver un hashtag de campagne 'cool'"
-    SET ASKER_NAME "Demandez de l'aide pour trouver un hastag de campagne COOL"
+    SET ASKER_NAME "Demandez de l'aide pour trouver un hashtag de campagne COOL"
     SET HELPER_NAME "Aidez <ASKER> à trouver un hashtag de campagne 'cool'"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -186,7 +186,7 @@ CLONE DEED "Rotate720" "ChurnIceCream"
 END
 
 DEF TASK "ChurnIceCream"
-    SET NAME "Barrater de la crème glacée de contrebande"
+    SET NAME "Baratter de la crème glacée de contrebande"
     SET CAPTAIN "TEENS"
     SET CATEGORY "STORY"
     SET THEME "STORY"

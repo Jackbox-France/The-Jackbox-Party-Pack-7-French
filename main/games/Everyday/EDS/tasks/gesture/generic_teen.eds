@@ -140,7 +140,7 @@ CLONE DEED "Hold3" "StandAround2"
 END
 
 DEF TASK "ExudeCool"
-    SET NAME "Etre cool"
+    SET NAME "Être cool"
     SET THEME "MISC"
     SET CAPTAIN "TEENS"
     SET CATEGORY "LOW"
@@ -209,7 +209,7 @@ CLONE DEED "Nothing3" "RewireSpeakers5"
 END
 
 DEF TASK "RewireSpeakers"
-    SET NAME "Recabler les haut-parleurs stéréo"
+    SET NAME "Recâbler les haut-parleurs stéréo"
     SET CAPTAIN "TEENS"
     SET CATEGORY "LOW"
     SET THEME "RECREATION"

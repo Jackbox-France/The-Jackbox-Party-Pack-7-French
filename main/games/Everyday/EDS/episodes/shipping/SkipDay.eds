@@ -174,7 +174,7 @@ END
 REM : Build a cardboard particle collider
 CLONE DEED "Gizmos6" "BuildCard"
     SET INSTRUCTIONS "Construisez un collisionneur de particules en carton"
-    SET NAME "Particle Collider"
+    SET NAME "Collisionneur de particules"
 END
 
 DEF TASK "BuildCard"

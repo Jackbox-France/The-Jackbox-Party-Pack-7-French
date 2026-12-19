@@ -10,7 +10,7 @@ ETHEL(Carl): OH MON DIEU, mon préféré ! Vous savez que son père connait Al l
 ETHEL2(Carl): Et bien c'est un MENSONGE. Ils sont allés dans le même lycée mais avec plusieurs années d'intervale.
 -ETHEL3-> SCANDALE !
 -ETHEL3-> C'est tout ce que vous avait ?
--ETHEL3-> J'ai recontré Mad Mikkelsens.
+-ETHEL3-> J'ai rencontré Mad Mikkelsens.
 
 ETHEL3(Carl): Et son incisive inférieure gauche ? Totalement fausse. Elle l'a perdue dans un accident de water-polo quand elle avait 15 ans et un dentiste l'a remplacée.
 -END-> C'EST. SUPER.
@@ -24,7 +24,7 @@ MITCH(Carl): Mitch ? On entend dire qu'il est sur une banane.
 MITCH2(Carl): Pas d'autre nourriture que des bananes. Et pas de liquide sauf le jus de poulet.
 -MITCH3-> Il faut que j'essaie ça.
 -MITCH3-> Et ça marche, Mitch est trop beau
--MITCH3-> C'est degoutant.
+-MITCH3-> C'est dégoûtant.
 
 MITCH3(Carl): Bien sûr, il ne s'y tiendra jamais. C'est comme la mode de la gélatine et du jus de palourde de l'année dernière.
 -END-> C'est vrai.
@@ -44,7 +44,7 @@ FRUMP2(Carl): Tout le monde savait que Bobby l'a fait mais Frump ne l'a pas vu. 
 FRUMP3(Carl): Il a essayé de coller toute la classe jusqu'à ce que le vice principal dise qu'il ne pouvait pas. Il avait l'air si triste...
 -END-> Cela s'est terminé sur une note mélancolique mais je suis quand même ravi.
 -END-> Je dois inviter Bobby à danser ? Je rigole bien sûr, hahahaha
--END-> Est ce que Bobby est un nécromancié ?
+-END-> Est ce que Bobby est un nécromancien ?
 
 
 END(Carl): Bref, voilà les dernières nouvelles.

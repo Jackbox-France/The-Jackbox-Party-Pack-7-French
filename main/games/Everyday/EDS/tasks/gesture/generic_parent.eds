@@ -248,7 +248,7 @@ CLONE DEED "Nothing5" "BirdCoward"
 END
 
 CLONE DEED "Tap1" "BirdLease"
-    SET INSTRUCTIONS "Signez un baille avec les oiseaux"
+    SET INSTRUCTIONS "Signez un bail avec les oiseaux"
 END
 
 DEF TASK "AtticBirds"
@@ -373,7 +373,7 @@ CLONE DEED "SwipeRight" "LivingRoomStep6"
 END
 
 DEF TASK "RearrangeLivingRoom"
-    SET NAME "Rearranger les meubles du salon"
+    SET NAME "Réarranger les meubles du salon"
     SET THEME "DECORATING"
     SET DURATION <3H>
     REM : SOLO TIMEOUT

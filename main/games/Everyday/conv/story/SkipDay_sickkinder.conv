@@ -1,17 +1,17 @@
-MAIN(Vice Principal): Pourquoi tu manques l'école aujourd'hui ?
+MAIN(Proviseur adjoint): Pourquoi tu manques l'école aujourd'hui ?
 -THROW-> Je vomis partout.
 -FIND-> J'ai disparu.
 -CERN-> Le CERN a besoin de moi.
 -LOVE-> J'aime l'école. C'est une punition.
 
-THROW(Vice Principal): Dégoûtant. Restez chez vous!
--SUCCESS-> Bwahahaha!
+THROW(Proviseur adjoint): Dégoûtant. Restez chez vous!
+-SUCCESS-> Mouahahaha !
 
-FIND(Vice Principal): Nous allons contacter les autorités
+FIND(Proviseur adjoint): Nous allons contacter les autorités
 -SUCCESS-> Euhhhh... J'ai rien dit, je me suis trouvé!
 
-CERN(Vice Principal): Encore!?
+CERN(Proviseur adjoint): Encore!?
 -SUCCESS-> C'est l'argent des contribuables suisses qui travaille !
 
-LOVE(Vice Principal): Dur mais juste. 
+LOVE(Proviseur adjoint): Dur mais juste. 
 -SUCCESS-> Je donne aussi mes devoirs au chat. 

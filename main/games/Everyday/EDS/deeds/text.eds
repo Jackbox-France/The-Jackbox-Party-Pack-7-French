@@ -1,6 +1,6 @@
 DEF DEED "TextBase"
     SET MECHANIC_ID "TEXT"
-    SET INSTRUCTIONS "Text"
+    SET INSTRUCTIONS "Écrivez"
     SET CATEGORY "WIFI"
     SET FAIL_ON_MISTAKE FALSE
 END
@@ -9,20 +9,20 @@ REM : Clones
 
 CLONE DEED "TextBase" "TextWifi"
     SET CATEGORY "WIFI"
-    SET INSTRUCTIONS "Remember the wifi password"
+    SET INSTRUCTIONS "Retenez le mot de passe du wifi"
 END
 
 CLONE DEED "TextBase" "TextName"
     SET CATEGORY "NAME"
-    SET INSTRUCTIONS "Remember that one person's name"
+    SET INSTRUCTIONS "Retenez le nom de cette personne"
 END
 
 CLONE DEED "TextBase" "TextSpelling"
     SET CATEGORY "SPELLING"
-    SET INSTRUCTIONS "Study for spelling test"
+    SET INSTRUCTIONS "Révisez la dictée"
 END
 
 CLONE DEED "TextBase" "TextStuff"
     SET CATEGORY "STUFF"
-    SET INSTRUCTIONS "Add item to grocery list"
+    SET INSTRUCTIONS "Ajoutez un article à la liste de courses"
 END

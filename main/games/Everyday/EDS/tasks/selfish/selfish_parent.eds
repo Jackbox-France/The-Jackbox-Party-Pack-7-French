@@ -1,13 +1,13 @@
 REM : Stare Blankly Out Window
 
 CLONE DEED "Nothing2" "StareBlanklyOutWindow"
-    SET INSTRUCTIONS "Think about what might have been"
+    SET INSTRUCTIONS "Pensez à ce qui aurait pu être"
     SET PARTICIPATION "SOLO"
 END
 
 
 DEF TASK "StareBlanklyOutWindow"
-    SET NAME "Stare blankly out window"
+    SET NAME "Regarder dans le vide par la fenêtre"
     SET THEME "SELFISH"
     SET CAPTAIN "ADULTS"
     SET CATEGORY "SELFISH"
@@ -28,27 +28,27 @@ END
 REM : Spend Romantic Time with Partner
 
 CLONE DEED "Rotate90" "RomanceTimeStep1"
-    SET INSTRUCTIONS "Lock door"
+    SET INSTRUCTIONS "Verrouillez la porte"
 END
 
 CLONE DEED "Tap3" "RomanceTimeStep2"
-    SET INSTRUCTIONS "Light candles"
+    SET INSTRUCTIONS "Allumez des bougies"
 END
 
 CLONE DEED "Hold5" "RomanceTimeStep3"
-    SET INSTRUCTIONS "Enjoy alone time"
+    SET INSTRUCTIONS "Profitez de ce moment à deux"
 END
 
 CLONE DEED "Tap1" "RomanceTimeStep4"
-    SET INSTRUCTIONS "High five success"
+    SET INSTRUCTIONS "Tapez-vous dans la main"
 END
 
 CLONE DEED "Rotate90Counter" "RomanceTimeStep5"
-    SET INSTRUCTIONS "Unlock door"
+    SET INSTRUCTIONS "Déverrouillez la porte"
 END
 
 DEF TASK "RomanceTime"
-    SET NAME "Spend romantic time with partner"
+    SET NAME "Passer un moment romantique avec votre partenaire"
     SET THEME "SELFISH"
     SET CAPTAIN "ADULTS"
     SET CATEGORY "SELFISH"
@@ -76,23 +76,23 @@ END
 REM : Yell Swear Words in Closet
 
 CLONE DEED "Rotate90" "SwearWordStep1"
-    SET INSTRUCTIONS "Lock the door"
+    SET INSTRUCTIONS "Verrouillez la porte"
 END
 
 CLONE DEED "Hold5" "SwearWordStep2"
-    SET INSTRUCTIONS "Scream your FAVORITE curse"
+    SET INSTRUCTIONS "Hurlez votre juron PRÉFÉRÉ"
 END
 
 CLONE DEED "Hold5" "SwearWordStep3"
-    SET INSTRUCTIONS "Take a deep breath"
+    SET INSTRUCTIONS "Respirez un grand coup"
 END
 
 CLONE DEED "Rotate90Counter" "SwearWordStep4"
-    SET INSTRUCTIONS "Unlock the door"
+    SET INSTRUCTIONS "Déverrouillez la porte"
 END
 
 DEF TASK "SwearWord"
-    SET NAME "Yell swear words in closet"
+    SET NAME "Crier des gros mots dans le placard"
     SET THEME "SELFISH"
     SET CAPTAIN "ADULTS"
     SET CATEGORY "SELFISH"
@@ -116,19 +116,19 @@ END
 REM : Pour a *Sizable* Glass of Wine
 
 CLONE DEED "Tap1" "PourWineStep1"
-    SET INSTRUCTIONS "Pop off cork"
+    SET INSTRUCTIONS "Faites sauter le bouchon"
 END
 
 CLONE DEED "Hold5" "PourWineStep2"
-    SET INSTRUCTIONS "Pour... for a while"
+    SET INSTRUCTIONS "Versez... un bon moment"
 END
 
 CLONE DEED "SwipeUp" "PourWineStep3"
-    SET INSTRUCTIONS "Throw away bottle"
+    SET INSTRUCTIONS "Jetez la bouteille"
 END
 
 DEF TASK "PourWine"
-    SET NAME "Pour a *sizable* glass of wine"
+    SET NAME "Se servir un *bon gros* verre de vin"
     SET THEME "SELFISH"
     SET CAPTAIN "ADULTS"
     SET CATEGORY "SELFISH"
@@ -151,23 +151,23 @@ END
 REM : Change Radio to Adult Contemporary
 
 CLONE DEED "Rotate270" "AdultRadioStep1"
-    SET INSTRUCTIONS "Find adult station"
+    SET INSTRUCTIONS "Trouvez la station pour adultes"
 END
 
 CLONE DEED "Rotate90Counter" "AdultRadioStep2"
-    SET INSTRUCTIONS "Ugh... they moved it"
+    SET INSTRUCTIONS "Pff... ils l'ont changée de fréquence"
 END
 
 CLONE DEED "Rotate270" "AdultRadioStep3"
-    SET INSTRUCTIONS "Where is it?!?!"
+    SET INSTRUCTIONS "Mais où est-elle ?!?!"
 END
 
 CLONE DEED "Nothing5" "AdultRadioStep4"
-    SET INSTRUCTIONS "There it is! Enjoy the sweet ballads"
+    SET INSTRUCTIONS "La voilà ! Savourez ces douces ballades"
 END
 
 DEF TASK "AdultContemp"
-    SET NAME "Change radio to adult contemporary"
+    SET NAME "Mettre la radio sur Nostalgie"
     SET THEME "SELFISH"
     SET CAPTAIN "ADULTS"
     SET CATEGORY "SELFISH"
@@ -192,20 +192,20 @@ END
 REM : Hide too well in Hide & Seek
 
 CLONE DEED "Hold5" "HideAndSeek1"
-    SET INSTRUCTIONS "Run to closet"
+    SET INSTRUCTIONS "Courez au placard"
 END
 
 CLONE DEED "Tap1" "HideAndSeek2"
-    SET INSTRUCTIONS "Lock door"
+    SET INSTRUCTIONS "Verrouillez la porte"
 END
 
 CLONE DEED "NothingBase" "HideAndSeek3"
-    SET INSTRUCTIONS "Enjoy silence"
+    SET INSTRUCTIONS "Profitez du silence"
     SET DURATION 5S
 END
 
 DEF TASK "HideAndSeek"
-    SET NAME "Hide too well in Hide & Seek"
+    SET NAME "Se cacher trop bien à cache-cache"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -226,24 +226,24 @@ END
 REM : Ignore calls from in-laws
 
 CLONE DEED "Tap1" "IgnoreInLaws1"
-    SET INSTRUCTIONS "Pick up the phone, your Father-in-law is calling!"
+    SET INSTRUCTIONS "Décrochez, c'est votre beau-père qui appelle !"
 END
 
 CLONE DEED "Hold5" "IgnoreInLaws2"
-    SET INSTRUCTIONS "Pretend you're not here"
+    SET INSTRUCTIONS "Faites comme si vous n'étiez pas là"
 END
 
 CLONE DEED "SwipeBase" "IgnoreInLaws3"
-    SET INSTRUCTIONS "Shuffle through excuses"
+    SET INSTRUCTIONS "Passez en revue vos excuses"
     SET DIRECTION "DOWN,DOWN,DOWN"
 END
 
 CLONE DEED "QuickTap5" "IgnoreInLaws4"
-    SET INSTRUCTIONS "It went to voicemail! Hooray! Now you get to play on your phone!"
+    SET INSTRUCTIONS "Messagerie ! Youpi ! Vous pouvez jouer sur votre téléphone !"
 END
 
 DEF TASK "IgnoreInLaws"
-    SET NAME "Ignore call from in-laws"
+    SET NAME "Ignorer l'appel de la belle-famille"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -270,20 +270,20 @@ CLONE DEED "PhoneBase" "CatchUpCall1"
 END
 
 CLONE DEED "Nothing5" "CatchUpCall2"
-    SET INSTRUCTIONS "Exchange pleasantries"
+    SET INSTRUCTIONS "Échangez des politesses"
 END
 
 CLONE DEED "NothingBase" "CatchUpCall3"
     SET DURATION 5S
-    SET INSTRUCTIONS "They're going on... and on..."
+    SET INSTRUCTIONS "Ça parle... encore et encore..."
 END
 
 CLONE DEED "Hold3" "CatchUpCall4"
-    SET INSTRUCTIONS "Make an excuse to hang up"
+    SET INSTRUCTIONS "Trouvez une excuse pour raccrocher"
 END
 
 DEF TASK "CatchUpCall"
-    SET NAME "Call old friend to catch-up"
+    SET NAME "Appeler un vieil ami pour prendre des nouvelles"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -306,23 +306,23 @@ END
 REM : Brew a nice cup of tea
 
 CLONE DEED "Tap1" "BrewTea1"
-    SET INSTRUCTIONS "Remove chamomile tea from cabinet"
+    SET INSTRUCTIONS "Sortez la camomille du placard"
 END
 
 CLONE DEED "Rotate90Counter" "BrewTea2"
-    SET INSTRUCTIONS "Turn on heat"
+    SET INSTRUCTIONS "Allumez le feu"
 END
 
 CLONE DEED "Nothing5" "BrewTea3"
-    SET INSTRUCTIONS "Let it brew"
+    SET INSTRUCTIONS "Laissez infuser"
 END
 
 CLONE DEED "SwipeUp" "BrewTea4"
-    SET INSTRUCTIONS "Take a nice slow sip"
+    SET INSTRUCTIONS "Prenez une petite gorgée tranquille"
 END
 
 DEF TASK "BrewTea"
-    SET NAME "Brew a nice cup of tea"
+    SET NAME "Se faire une bonne tasse de thé"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -346,23 +346,23 @@ END
 REM : Enjoy a boring book about the Navy
 
 CLONE DEED "SwipeLeft" "BoringBook1"
-    SET INSTRUCTIONS "Flip the pages"
+    SET INSTRUCTIONS "Tournez les pages"
 END
 
 CLONE DEED "SwipeRight" "BoringBook2"
-    SET INSTRUCTIONS "Cross-reference the index"
+    SET INSTRUCTIONS "Vérifiez dans l'index"
 END
 
 CLONE DEED "Tap1" "BoringBook3"
-    SET INSTRUCTIONS "Nod sagely"
+    SET INSTRUCTIONS "Hochez la tête d'un air savant"
 END
 
 CLONE DEED "Hold5" "BoringBook4"
-    SET INSTRUCTIONS "Consider historical implications of what you just read"
+    SET INSTRUCTIONS "Méditez sur la portée historique de ce que vous venez de lire"
 END
 
 DEF TASK "BoringBook"
-    SET NAME "Enjoy a boring book about the Navy"
+    SET NAME "Lire un livre ennuyeux sur la Marine"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -385,28 +385,28 @@ END
 REM : Have a midlife crisis
 
 CLONE DEED "Nothing2" "MidlifeCrisis1"
-    SET INSTRUCTIONS "Realize your life is half over"
+    SET INSTRUCTIONS "Réalisez que la moitié de votre vie est passée"
 END
 
 CLONE DEED "Hold2" "MidlifeCrisis2"
-    SET INSTRUCTIONS "Realize you squandered so many opportunities"
+    SET INSTRUCTIONS "Réalisez que vous avez gâché tant d'occasions"
 END
 
 CLONE DEED "Tap5" "MidlifeCrisis3"
-    SET INSTRUCTIONS "Feel dread"
+    SET INSTRUCTIONS "Ressentez l'angoisse"
 END
 
 CLONE DEED "SwipeUp" "MidlifeCrisis4"
-    SET INSTRUCTIONS "Put on leather jacket that doesn't fit you anymore"
+    SET INSTRUCTIONS "Enfilez le blouson en cuir qui ne vous va plus"
 END
 
 CLONE DEED "PhoneCategory" "MidlifeCrisis5"
-    SET INSTRUCTIONS "Call car dealership to buy a motorcycle"
+    SET INSTRUCTIONS "Appelez un concessionnaire pour acheter une moto"
     SET CATEGORY "CAR"
 END
 
 DEF TASK "MidlifeCrisis"
-    SET NAME "Have a midlife crisis"
+    SET NAME "Faire sa crise de la quarantaine"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -431,23 +431,23 @@ END
 REM : Read steamy romance novel
 
 CLONE DEED "SwipeLeft" "SteamyRomanceNovel1"
-    SET INSTRUCTIONS "Crack open 'Pits of Desire'"
+    SET INSTRUCTIONS "Ouvrez « Les Abîmes du Désir »"
 END
 
 CLONE DEED "Nothing5" "SteamyRomanceNovel2"
-    SET INSTRUCTIONS "Read the passionate prose"
+    SET INSTRUCTIONS "Lisez cette prose passionnée"
 END
 
 CLONE DEED "Hold5" "SteamyRomanceNovel3"
-    SET INSTRUCTIONS "Press your hand to your chest"
+    SET INSTRUCTIONS "Posez la main sur votre cœur"
 END
 
 CLONE DEED "SwipeRight" "SteamyRomanceNovel4"
-    SET INSTRUCTIONS "Quickly close book and exhale"
+    SET INSTRUCTIONS "Refermez vite le livre et soufflez"
 END
 
 DEF TASK "SteamyRomanceNovel"
-    SET NAME "Ready steamy romance novel"
+    SET NAME "Lire un roman à l'eau de rose torride"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -470,23 +470,23 @@ END
 REM : Watch a telenovela
 
 CLONE DEED "Rotate180" "WatchTelenovela1"
-    SET INSTRUCTIONS "Turn on TV"
+    SET INSTRUCTIONS "Allumez la télé"
 END
 
 CLONE DEED "Tap4" "WatchTelenovela2"
-    SET INSTRUCTIONS "Watch Rafael confront Gloria about the mysterious fire"
+    SET INSTRUCTIONS "Regardez Rafael confronter Gloria à propos du mystérieux incendie"
 END
 
 CLONE DEED "Nothing2" "WatchTelenovela3"
-    SET INSTRUCTIONS "Discover Ronaldo didn't die in the fire"
+    SET INSTRUCTIONS "Découvrez que Ronaldo n'est pas mort dans l'incendie"
 END
 
 CLONE DEED "Tap4" "WatchTelenovela4"
-    SET INSTRUCTIONS "Gasp. Rafael removes his mask. He was Ronaldo this whole time"
+    SET INSTRUCTIONS "Stupeur. Rafael enlève son masque. C'était Ronaldo depuis le début"
 END
 
 DEF TASK "WatchTelenovela"
-    SET NAME "Watch a telenovela"
+    SET NAME "Regarder une telenovela"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -508,19 +508,19 @@ END
 REM : Stash bag of candy in your secret hiding spot
 
 CLONE DEED "SwipeUp" "StashCandy1"
-    SET INSTRUCTIONS "Stand on a chair"
+    SET INSTRUCTIONS "Montez sur une chaise"
 END
 
 CLONE DEED "Rotate720Counter" "StashCandy2"
-    SET INSTRUCTIONS "Unscrew ventilation panel"
+    SET INSTRUCTIONS "Dévissez la grille d'aération"
 END
 
 CLONE DEED "Hold2" "StashCandy3"
-    SET INSTRUCTIONS "Place bag of candy in air duct"
+    SET INSTRUCTIONS "Mettez le paquet de bonbons dans la gaine d'aération"
 END
 
 DEF TASK "StashCandy"
-    SET NAME "Stash bag of candy in your secret hiding spot"
+    SET NAME "Planquer un paquet de bonbons dans votre cachette secrète"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -540,27 +540,27 @@ END
 REM : Quiety sneak old toys into donation box
 
 CLONE DEED "Hold2" "DonateToys1"
-    SET INSTRUCTIONS "Wait for your kids to be distracted"
+    SET INSTRUCTIONS "Attendez que les enfants soient distraits"
 END
 
 CLONE DEED "SwipeDown" "DonateToys2"
-    SET INSTRUCTIONS "Toss threadbare stuffed animal"
+    SET INSTRUCTIONS "Jetez la peluche usée jusqu'à la corde"
 END
 
 CLONE DEED "SwipeDown" "DonateToys3"
-    SET INSTRUCTIONS "Toss building blocks you keep stepping on"
+    SET INSTRUCTIONS "Jetez les briques sur lesquelles vous marchez sans arrêt"
 END
 
 CLONE DEED "SwipeDown" "DonateToys4"
-    SET INSTRUCTIONS "Toss comic books you don't know are valuable"
+    SET INSTRUCTIONS "Jetez les BD dont vous ignorez la valeur"
 END
 
 CLONE DEED "Hold2" "DonateToys5"
-    SET INSTRUCTIONS "Shrug when your kids ask where their stuff is"
+    SET INSTRUCTIONS "Haussez les épaules quand les enfants demandent où sont leurs affaires"
 END
 
 DEF TASK "DonateToys"
-    SET NAME "Quietly sneak old toys into donation box"
+    SET NAME "Glisser en douce les vieux jouets dans le carton de dons"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -584,19 +584,19 @@ END
 REM : Dump entire stack of mail in the trash
 
 CLONE DEED "Hold2" "TrashMail1"
-    SET INSTRUCTIONS "Stare at massive pile of unopened envelopes"
+    SET INSTRUCTIONS "Fixez la montagne d'enveloppes pas ouvertes"
 END
 
 CLONE DEED "SwipeUp" "TrashMail2"
-    SET INSTRUCTIONS "Scoop it up in your arms"
+    SET INSTRUCTIONS "Ramassez tout dans vos bras"
 END
 
 CLONE DEED "SwipeDown" "TrashMail3"
-    SET INSTRUCTIONS "Out of sight, out of mind"
+    SET INSTRUCTIONS "Loin des yeux, loin du cœur"
 END
 
 DEF TASK "TrashMail"
-    SET NAME "Dump entire stack of mail in the trash"
+    SET NAME "Jeter toute la pile de courrier à la poubelle"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -616,12 +616,12 @@ END
 REM : Order garish novelty wind chime
 
 CLONE DEED "PhoneBase" "OrderWindChime1"
-    SET INSTRUCTIONS "Buy the loudest wind chime they have"
+    SET INSTRUCTIONS "Achetez le carillon le plus bruyant qu'ils aient"
     SET CONTENT_ID "PORCH_DEBRIS"
 END
 
 DEF TASK "OrderWindChime"
-    SET NAME "Order garish novelty wind chime"
+    SET NAME "Commander un carillon à vent criard et kitsch"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -637,27 +637,27 @@ END
 REM : Post embarrassing baby photos of your teen child online
 
 CLONE DEED "Tap3" "PostBabyPhotos1"
-    SET INSTRUCTIONS "Log in to social media website"
+    SET INSTRUCTIONS "Connectez-vous à un réseau social"
 END
 
 CLONE DEED "SwipeUp" "PostBabyPhotos2"
-    SET INSTRUCTIONS "Upload photo of baby wearing adorable bonnet"
+    SET INSTRUCTIONS "Publiez la photo du bébé avec un adorable bonnet"
 END
 
 CLONE DEED "SwipeUp" "PostBabyPhotos3"
-    SET INSTRUCTIONS "Upload photo of baby taking a bath"
+    SET INSTRUCTIONS "Publiez la photo du bébé dans son bain"
 END
 
 CLONE DEED "SwipeUp" "PostBabyPhotos4"
-    SET INSTRUCTIONS "Upload photo of baby crying due to full diaper"
+    SET INSTRUCTIONS "Publiez la photo du bébé qui pleure à cause de sa couche pleine"
 END
 
 CLONE DEED "QuickTap3" "PostBabyPhotos5"
-    SET INSTRUCTIONS "Tag your kid"
+    SET INSTRUCTIONS "Identifiez votre enfant"
 END
 
 DEF TASK "PostBabyPhotos"
-    SET NAME "Post embarrassing baby photos of your teen child online"
+    SET NAME "Publier des photos de bébé gênantes de votre ado"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -681,12 +681,12 @@ END
 REM : Complain about kids these days
 
 CLONE DEED "DialogBase" "KidsTheseDays1"
-    SET INSTRUCTIONS "Complain about kids these days"
+    SET INSTRUCTIONS "Râlez sur les jeunes d'aujourd'hui"
     SET CONTENT_ID "COMPLAIN_ABOUT_KIDS"
 END
 
 DEF TASK "KidsTheseDays"
-    SET NAME "Complain about kids these days"
+    SET NAME "Râler sur les jeunes d'aujourd'hui"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -702,12 +702,12 @@ END
 REM : Recite a motivational mantra to yourself
 
 CLONE DEED "DialogBase" "MotivationalMantra1"
-    SET INSTRUCTIONS "Recite a motivational mantra to yourself"
+    SET INSTRUCTIONS "Récitez-vous un mantra motivant"
     SET CONTENT_ID "MOTIVATIONAL_MANTRA"
 END
 
 DEF TASK "MotivationalMantra"
-    SET NAME "Recite a motivational mantra to yourself"
+    SET NAME "Se réciter un mantra motivant"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -723,23 +723,23 @@ END
 REM : Stand out in yard to be alone for a minute
 
 CLONE DEED "SwipeUp" "AloneInYard1"
-    SET INSTRUCTIONS "Go outside"
+    SET INSTRUCTIONS "Sortez dehors"
 END
 
 CLONE DEED "Nothing2" "AloneInYard2"
-    SET INSTRUCTIONS "Enjoy solitude"
+    SET INSTRUCTIONS "Savourez la solitude"
 END
 
 CLONE DEED "Hold2" "AloneInYard3"
-    SET INSTRUCTIONS "Ignore screaming from inside the house"
+    SET INSTRUCTIONS "Ignorez les cris dans la maison"
 END
 
 CLONE DEED "Nothing2" "AloneInYard4"
-    SET INSTRUCTIONS "Listen to the whisper of wind through the trees"
+    SET INSTRUCTIONS "Écoutez le murmure du vent dans les arbres"
 END
 
 DEF TASK "AloneInYard"
-    SET NAME "Stand out in yard to be alone for a minute"
+    SET NAME "Rester dans le jardin pour être seul une minute"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -761,12 +761,12 @@ END
 REM : Sign up for a beef jerky of the month club
 
 CLONE DEED "PhoneBase" "BeefJerkyClub1"
-    SET INSTRUCTIONS "Subscribe to monthly beef box"
+    SET INSTRUCTIONS "Abonnez-vous à la box mensuelle de bœuf"
     SET CONTENT_ID "CLEARANCE-ME"
 END
 
 DEF TASK "BeefJerkyClub"
-    SET NAME "Sign up for a beef jerky of the month club"
+    SET NAME "S'abonner au club du bœuf séché du mois"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -782,23 +782,23 @@ END
 REM : Disobey doctor's diet recommendations
 
 CLONE DEED "SwipeUp" "DisobeyDiet1"
-    SET INSTRUCTIONS "Grab sugar-coated cholesterol chips"
+    SET INSTRUCTIONS "Prenez les chips au cholestérol enrobées de sucre"
 END
 
 CLONE DEED "Tap1" "DisobeyDiet2"
-    SET INSTRUCTIONS "Hold bag over mouth"
+    SET INSTRUCTIONS "Tenez le paquet au-dessus de votre bouche"
 END
 
 CLONE DEED "Rotate180" "DisobeyDiet3"
-    SET INSTRUCTIONS "Turn bag upside down"
+    SET INSTRUCTIONS "Retournez le paquet"
 END
 
 CLONE DEED "Hold5" "DisobeyDiet4"
-    SET INSTRUCTIONS "Inhale"
+    SET INSTRUCTIONS "Aspirez"
 END
 
 DEF TASK "DisobeyDiet"
-    SET NAME "Disobey doctor's diet recommendations"
+    SET NAME "Désobéir au régime du médecin"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -820,12 +820,12 @@ END
 REM : Buy useless crap from TV
 
 CLONE DEED "PhoneCategory" "UselessCrap1"
-    SET INSTRUCTIONS "Call to buy useless crap from TV"
+    SET INSTRUCTIONS "Appelez pour acheter des trucs inutiles vus au téléachat"
     SET CATEGORY "SHOPPING"
 END
 
 DEF TASK "UselessCrap"
-    SET NAME "Buy useless crap from TV"
+    SET NAME "Acheter des trucs inutiles au téléachat"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -841,23 +841,23 @@ END
 
 REM : Take a Loooooong Bath
 CLONE DEED "Tap1" "LongBath1"
-    SET INSTRUCTIONS "Lock the door"
+    SET INSTRUCTIONS "Verrouillez la porte"
 END
 
 CLONE DEED "Rotate180Counter" "LongBath2"
-    SET INSTRUCTIONS "Turn on the water"
+    SET INSTRUCTIONS "Ouvrez le robinet"
 END
 
 CLONE DEED "QuickTap3" "LongBath3"
-    SET INSTRUCTIONS "Drop in bath bombs"
+    SET INSTRUCTIONS "Ajoutez des bombes de bain"
 END
 
 CLONE DEED "Nothing3" "LongBath4"
-    SET INSTRUCTIONS "Ignore the kids and relax"
+    SET INSTRUCTIONS "Ignorez les enfants et détendez-vous"
 END
 
 DEF TASK "LongBath"
-    SET NAME "Take a looooooong bath"
+    SET NAME "Prendre un très, très long bain"
     SET CAPTAIN "ADULTS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"

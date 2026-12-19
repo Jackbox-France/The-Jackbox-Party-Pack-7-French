@@ -346,7 +346,7 @@ END
 REM : Set up camcorder
 CLONE DEED "Gizmos3" "Camcorder"
     SET INSTRUCTIONS "Configurez le caméscope"
-    SET NAME "HOME CAM HD"
+    SET NAME "CAMÉRA MAISON HD"
 END
 
 DEF TASK "Camcorder"

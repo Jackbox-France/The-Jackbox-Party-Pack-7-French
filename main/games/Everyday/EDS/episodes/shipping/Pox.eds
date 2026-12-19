@@ -199,7 +199,7 @@ END
 REM : Set up the humidifier
 CLONE DEED "Gizmos3" "Humidifier"
     SET INSTRUCTIONS "Installez l'humidificateur"
-    SET NAME "WetLung Humidifier"
+    SET NAME "Humidificateur PoumonMouillé"
 END
 
 DEF TASK "Humidifier"

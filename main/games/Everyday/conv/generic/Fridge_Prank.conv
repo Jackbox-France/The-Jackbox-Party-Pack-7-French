@@ -13,13 +13,13 @@ CLASSIC(Victime): Oui il marche ! Merci d'avoir demandé !
 -SUCCESS-> J'ai eu une bonne conversation ! 
 
 
-OVERSHOOT(Victime): Il a des jambres et il commance à courrir, aidez moi !
+OVERSHOOT(Victime): Il a des jambes et il commence à courir, aidez moi !
 -SUCCESS-> Je devrais peut-être donner l'appel à quelqu'un d'autre...
 
 
 LOSTIT(Victime): Vous êtes sûr que vous voulez pas faire votre prank ?
 -FORGOT-> Quel prank ?? Je suis un client. Je voudrais commander tout votre magasin !
--TRYAGAIN-> Oh, ok! Laissez moi rééssayer...
+-TRYAGAIN-> Oh, ok! Laissez moi réessayer...
 
 FORGOT (Victime): C'est un plaisir de faire affaire avec vous !
 -FAILURE-> Vous avez oublié de faire un prank.

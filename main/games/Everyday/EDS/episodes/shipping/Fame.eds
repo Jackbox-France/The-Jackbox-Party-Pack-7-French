@@ -154,7 +154,7 @@ REM : ------------------------------------------
 
 REM : Call producer to ask for second audition
 CLONE DEED "PhoneID" "FameCallProducer1"
-    SET INSTRUCTIONS "Appelez Omnipresent Studios"
+    SET INSTRUCTIONS "Appelez les Studios Omniprésents"
     SET CONTENT_ID "OMNI"
 END
 

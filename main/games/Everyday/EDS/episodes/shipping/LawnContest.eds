@@ -66,7 +66,7 @@ END
 REM : Soup up the lawn mower
 CLONE DEED "Gizmos3" "SoupUpMower"
     SET INSTRUCTIONS "Démarrez la tondeuse"
-    SET NAME "John Doe Lawnmower"
+    SET NAME "Tondeuse Jean Dupont"
 END
 
 DEF TASK "SoupUpMower"
@@ -227,7 +227,7 @@ CLONE DEED "Tap3" "BuildKissingBench2"
 END
 
 CLONE DEED "Rotate1080" "BuildKissingBench3"
-    SET INSTRUCTIONS "Slather on paint"
+    SET INSTRUCTIONS "Étalez la peinture"
 END
 
 CLONE DEED "Nothing2" "BuildKissingBench4"
@@ -266,7 +266,7 @@ CLONE DEED "Tap3" "WaterLawn3"
 END
 
 DEF TASK "WaterLawn"
-    SET NAME "Water the lawn"
+    SET NAME "Arroser la pelouse"
     SET CAPTAIN "ADULTS"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -283,19 +283,19 @@ END
 
 REM : Chill out in the rock garden
 CLONE DEED "Nothing2" "RockGarden1"
-    SET INSTRUCTIONS "Lay on the grass"
+    SET INSTRUCTIONS "Allongez-vous dans l'herbe"
 END
 
 CLONE DEED "Nothing3" "RockGarden2"
-    SET INSTRUCTIONS "Let the sun wash over you"
+    SET INSTRUCTIONS "Laissez le soleil vous envahir"
 END
 
 CLONE DEED "ScrubShort" "RockGarden3"
-    SET INSTRUCTIONS "Scratch all your fresh bug bites"
+    SET INSTRUCTIONS "Grattez toutes vos piqûres d'insectes toutes fraîches"
 END
 
 DEF TASK "RockGarden"
-    SET NAME "Chill out in the rock garden"
+    SET NAME "Se détendre dans le jardin de rocaille"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -312,11 +312,11 @@ END
 
 REM : One of the exotic flowers has mutated!
 CLONE DEED "TapAll" "MutantFlower"
-    SET INSTRUCTIONS "It's attacking! Beat it back!"
+    SET INSTRUCTIONS "Elle attaque ! Repoussez-la !"
 END
 
 DEF TASK "MutantFlower"
-    SET NAME "One of the exotic flowers has mutated!"
+    SET NAME "Une des fleurs exotiques a muté !"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"

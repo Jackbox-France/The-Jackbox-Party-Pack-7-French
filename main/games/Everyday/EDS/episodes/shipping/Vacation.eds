@@ -71,7 +71,7 @@ CLONE DEED "FindCategory" "FindBeret"
 END
 
 DEF TASK "FindBeret"
-    SET NAME "Trouver votre casquette favorie"
+    SET NAME "Trouver votre casquette favorite"
     SET ASKER_NAME "Demandez de l'aide pour trouver votre casquette préférée"
     SET HELPER_NAME "Aidez <ASKER> à trouver leur casquette préférée"
     SET CAPTAIN "EVERYONE"
@@ -275,7 +275,7 @@ END
 
 REM : Call a cab to the airport
 CLONE DEED "PhoneCategory" "CallTaxiParis"
-    SET INSTRUCTIONS "Appelez Taxi Company"
+    SET INSTRUCTIONS "Appelez une compagnie de taxi"
     SET CATEGORY "TAXI"
 END
 

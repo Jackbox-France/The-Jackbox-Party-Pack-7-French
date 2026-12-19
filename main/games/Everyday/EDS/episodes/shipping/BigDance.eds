@@ -102,7 +102,7 @@ END
 
 REM : Chaperone supplies
 CLONE DEED "PhoneID" "CallChaperoneStore"
-    SET INSTRUCTIONS "Appelez 'Chaperone supply store'"
+    SET INSTRUCTIONS "Appelez Chap-Pier-Un, le magasin pour chaperons"
     SET CONTENT_ID "CHAP_PIER"
 END
 
@@ -267,7 +267,7 @@ CLONE DEED "Rotate180" "InspectFlower"
 END
 
 CLONE DEED "SwipeBase" "BabyBreath"
-    SET INSTRUCTIONS "Maintenant, un peu de gysophiles..."
+    SET INSTRUCTIONS "Maintenant, un peu de gypsophile..."
     SET DIRECTION "LEFT,RIGHT"
 END
 
@@ -499,7 +499,7 @@ CLONE DEED "Nothing3" "BracesLocked"
 END
 
 DEF TASK "SmoochTime"
-    SET NAME "Go in for the smooch"
+    SET NAME "Tenter le bisou"
     SET CAPTAIN "TEENS"
     SET CATEGORY "STORY"
     SET THEME "STORY"

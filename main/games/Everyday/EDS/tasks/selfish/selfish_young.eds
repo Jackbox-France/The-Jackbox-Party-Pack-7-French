@@ -1,15 +1,15 @@
 REM : Ignore Chores, Play Video Games
 
 CLONE DEED "Nothing5" "VideoGameStep1"
-    SET INSTRUCTIONS "Ignore chores"
+    SET INSTRUCTIONS "Ignorez les corvées"
 END
 
 CLONE DEED "QuickTap10" "VideoGameStep2"
-    SET INSTRUCTIONS "Play very cool video game"
+    SET INSTRUCTIONS "Jouez à un jeu vidéo trop cool"
 END
 
 DEF TASK "VideoGames"
-    SET NAME "Ignore chores, play video games"
+    SET NAME "Ignorer les corvées, jouer aux jeux vidéo"
     SET THEME "SELFISH"
     SET CAPTAIN "YOUNG"
     SET CATEGORY "SELFISH"
@@ -30,15 +30,15 @@ END
 REM : Shoot a spitball at your sibling
 
 CLONE DEED "Hold3" "ShootSpitball1"
-    SET INSTRUCTIONS "Aim..."
+    SET INSTRUCTIONS "Visez..."
 END
 
 CLONE DEED "SwipeUp" "ShootSpitball2"
-    SET INSTRUCTIONS "Fire!"
+    SET INSTRUCTIONS "Feu !"
 END
 
 DEF TASK "ShootSpitball"
-    SET NAME "Shoot a spitball at your sibling"
+    SET NAME "Envoyer une boulette de papier mâché sur votre frère ou sœur"
     SET CAPTAIN "YOUNG"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -57,23 +57,23 @@ END
 REM : Put "kick me" sign on parent's back
 
 CLONE DEED "Nothing3" "KickMeSign1"
-    SET INSTRUCTIONS "Wait for them to lower their guard"
+    SET INSTRUCTIONS "Attendez qu'il baisse sa garde"
 END
 
 CLONE DEED "SwipeUp" "KickMeSign2"
-    SET INSTRUCTIONS "Sneak up behind them"
+    SET INSTRUCTIONS "Faufilez-vous derrière lui"
 END
 
 CLONE DEED "Rotate180" "KickMeSign3"
-    SET INSTRUCTIONS "Position the sign"
+    SET INSTRUCTIONS "Placez la pancarte"
 END
 
 CLONE DEED "Tap1" "KickMeSign4"
-    SET INSTRUCTIONS "Tape it on!"
+    SET INSTRUCTIONS "Scotchez-la !"
 END
 
 DEF TASK "KickMeSign"
-    SET NAME "Put 'kick me' sign on parent's back"
+    SET NAME "Coller une pancarte « Frappez-moi » dans le dos de votre parent"
     SET CAPTAIN "YOUNG"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -96,19 +96,19 @@ END
 REM : Leave milk out
 
 CLONE DEED "SwipeUp" "LeaveMilkOut1"
-    SET INSTRUCTIONS "Drink from carton of milk"
+    SET INSTRUCTIONS "Buvez au goulot de la brique de lait"
 END
 
 CLONE DEED "Tap1" "LeaveMilkOut2"
-    SET INSTRUCTIONS "Place carton on counter"
+    SET INSTRUCTIONS "Posez la brique sur le plan de travail"
 END
 
 CLONE DEED "Hold5" "LeaveMilkOut3"
-    SET INSTRUCTIONS "Walk away"
+    SET INSTRUCTIONS "Partez"
 END
 
 DEF TASK "LeaveMilkOut"
-    SET NAME "Leave milk out"
+    SET NAME "Laisser le lait dehors"
     SET CAPTAIN "YOUNG"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -129,19 +129,19 @@ END
 REM : Alter bad report card
 
 CLONE DEED "SwipeRight" "AlterReportCard1"
-    SET INSTRUCTIONS "Use red pen to turn that 'D' into a 'B'"
+    SET INSTRUCTIONS "Au stylo rouge, transformez ce 6 en 16"
 END
 
 CLONE DEED "SwipeUp" "AlterReportCard2"
-    SET INSTRUCTIONS "Make your grade even better"
+    SET INSTRUCTIONS "Améliorez encore votre note"
 END
 
 CLONE DEED "SwipeLeft" "AlterReportCard3"
-    SET INSTRUCTIONS "B+. Not too shabby"
+    SET INSTRUCTIONS "17. Pas mal du tout"
 END
 
 DEF TASK "AlterReportCard"
-    SET NAME "Alter bad report card"
+    SET NAME "Trafiquer un mauvais bulletin"
     SET CAPTAIN "YOUNG"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -162,19 +162,19 @@ END
 REM : Disrespect your elders
 
 CLONE DEED "SwipeDown" "DisrespectElders1"
-    SET INSTRUCTIONS "Sneer"
+    SET INSTRUCTIONS "Ricanez"
 END
 
 CLONE DEED "SwipeUp" "DisrespectElders2"
-    SET INSTRUCTIONS "Scoff"
+    SET INSTRUCTIONS "Raillez"
 END
 
 CLONE DEED "Rotate360" "DisrespectElders3"
-    SET INSTRUCTIONS "Roll your eyes"
+    SET INSTRUCTIONS "Levez les yeux au ciel"
 END
 
 DEF TASK "DisrespectElders"
-    SET NAME "Disrespect your elders"
+    SET NAME "Manquer de respect aux anciens"
     SET CAPTAIN "YOUNG"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -195,12 +195,12 @@ END
 REM : Prank call teacher 
 
 CLONE DEED "DialogBase" "PrankCallTeacher1"
-    SET INSTRUCTIONS "Prank teacher"
+    SET INSTRUCTIONS "Faites une blague à l'enseignant"
     SET CONTENT_ID "TEACHER_PRANK_CALL"
 END
 
 DEF TASK "PrankCallTeacher"
-    SET NAME "Prank call teacher"
+    SET NAME "Faire une blague téléphonique à l'enseignant"
     SET CAPTAIN "YOUNG"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"

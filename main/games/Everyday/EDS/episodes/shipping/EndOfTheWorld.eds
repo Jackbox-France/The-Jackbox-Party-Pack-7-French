@@ -111,7 +111,7 @@ END
 REM : Calculate asteroid's trajectory
 CLONE DEED "Gizmos6" "AsteroidTrajectory"
     SET INSTRUCTIONS "Calculez la trajectoire de l'astéroïde"
-    SET NAME "TRAJECTORY CALCULATOR"
+    SET NAME "CALCULATEUR DE TRAJECTOIRE"
     SET TEXT_GIZMO_CHANCE_RATIO 0
 END
 
@@ -323,7 +323,7 @@ END
 REM : Program asteroid-destroying laser
 CLONE DEED "Gizmos12" "ProgramLaser"
     SET INSTRUCTIONS "Programmez le laser"
-    SET NAME "ASTEROID LASER"
+    SET NAME "LASER ANTI-ASTÉROÏDE"
     SET TEXT_GIZMO_CHANCE_RATIO 0
 END
 

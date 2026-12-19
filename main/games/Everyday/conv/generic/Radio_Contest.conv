@@ -1,14 +1,14 @@
-MAIN(Marty): Vous êtes sur Marty and the Fuzz Drive-Time Radio ! Vous êtes à quelques questions de gagner un nouveau lave-linge séchant !
+MAIN(Marty): Vous écoutez La Matinale de Marty et la Flicaille ! Vous êtes à quelques questions de gagner un nouveau lave-linge séchant !
 -EXCITED-> Woo, yeah !
 -EXCITED-> Yeah, woo !
 
-EXCITED(Marty): Quel animal animal australien est connu pour sauté haut
+EXCITED(Marty): Quel animal australien est connu pour sauter haut ?
 -WRONG-> Facile, c'est un chien !
 -WRONG-> Cheval. Je pense que c'est un cheval.
 -KANGAROO-> Kangourou ?
 
-KANGAROO(Marty): Correcte ! Prochaine question, H20 est la fomule chimique pour
--WRONG-> Le ketcup !
+KANGAROO(Marty): Correct ! Question suivante : H2O est la formule chimique de
+-WRONG-> Le ketchup !
 -WRONG-> Hmm... Le vinaigre ?
 -WATER-> Oh... Heu... Je crois que c'est... L'eau !
 

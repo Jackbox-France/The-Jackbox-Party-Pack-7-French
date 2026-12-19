@@ -1,15 +1,15 @@
 REM : Fire OLD
 
 CLONE DEED "ScrubLong" "FireStep1"
-    SET INSTRUCTIONS "Il y a un feu !!! Evacuez la fumée !!!"
+    SET INSTRUCTIONS "Il y a un feu !!! Évacuez la fumée !!!"
 END
 
 CLONE DEED "Tap2" "FireStep2"
-    SET INSTRUCTIONS "Armez l'exctincteur !!!"
+    SET INSTRUCTIONS "Armez l'extincteur !!!"
 END
 
 CLONE DEED "Hold3" "FireStep3"
-    SET INSTRUCTIONS "Eteignez le feu !!!"
+    SET INSTRUCTIONS "Éteignez le feu !!!"
 END
 
 DEF TASK "FireEmergencyOLD"
@@ -31,7 +31,7 @@ END
 REM : Power OLD
 
 CLONE DEED "Tap3" "PowerStep1"
-    SET INSTRUCTIONS "On n'a plus d'électrcité !!! Trouvez la lampe-torche"
+    SET INSTRUCTIONS "On n'a plus d'électricité !!! Trouvez la lampe-torche"
 END
 
 CLONE DEED "SwipeBase" "PowerStep2"

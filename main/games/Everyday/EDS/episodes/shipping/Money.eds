@@ -55,7 +55,7 @@ CLONE DEED "Tap3" "RaiseTips2"
 END
 
 CLONE DEED "Nothing3" "RaiseTips3"
-    SET INSTRUCTIONS "Soez distrait par une vidéo d'écureuil"
+    SET INSTRUCTIONS "Soyez distrait par une vidéo d'écureuil"
 END
 
 CLONE DEED "SwipeBase" "RaiseTips4"
@@ -331,7 +331,7 @@ CLONE DEED "Nothing3" "LemonadeCustomer5"
 END
 
 DEF TASK "LemonadeCustomer"
-    SET NAME "Serve your first lemonade customer"
+    SET NAME "Servir votre premier client de limonade"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "STORY"
     SET THEME "STORY"

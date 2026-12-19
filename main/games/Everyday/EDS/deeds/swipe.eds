@@ -1,6 +1,6 @@
 DEF DEED "SwipeBase"
     SET MECHANIC_ID "SWIPE"
-    SET INSTRUCTIONS "Swipe"
+    SET INSTRUCTIONS "Glissez"
     SET DIRECTION "UP"
 END
 

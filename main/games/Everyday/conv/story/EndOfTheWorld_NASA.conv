@@ -7,7 +7,7 @@ MAIN(NASA): Comment peut-on vous aider?
 AST(NASA): Hum...J'suis juste un interne
 -SUCCESS-> Comment ai-je eu ce numéro?
 
-DIE(NASA): Ahhhh!!!!
+DIE(NASA): Aaaaah !!!!
 -SUCCESS-> Au moins, j'ai fait passer mon message.
 
 SPACE(NASA): Nous ne sommes pas d'accord

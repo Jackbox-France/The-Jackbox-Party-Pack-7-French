@@ -1,6 +1,6 @@
 DEF DEED "DialogBase"
     SET MECHANIC_ID "DIALOG"
-    SET INSTRUCTIONS "Dialog"
+    SET INSTRUCTIONS "Dialogue"
 END
 
 CLONE DEED "DialogBase" "DialogID"

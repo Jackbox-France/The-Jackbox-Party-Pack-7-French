@@ -171,7 +171,7 @@ END
 
 REM : Redeem good grades for pizza
 CLONE DEED "TravelID" "TravelPizzaRedeem"
-    SET INSTRUCTIONS "Conduisez à Pizza Fun Time"
+    SET INSTRUCTIONS "Conduisez à Pizza Récré"
     SET CONTENT_ID "PIZZA_FUN_TI"
 END
 

@@ -4,7 +4,7 @@ REM --- EMERGENCIES AND CANCELERS ----
 
 DEF DEED "DefaultEmergencyDeed"
     SET MECHANIC_ID "NOTHING"
-    SET INSTRUCTIONS "Nothing"
+    SET INSTRUCTIONS "Rien"
     SET DURATION 5S
     SET FAIL_OUTRIGHT FALSE
     SET OBSERVER_BEHAVIOR_ID "EMERGENCY"
@@ -13,7 +13,7 @@ DEF DEED "DefaultEmergencyDeed"
 END
 
 DEF TASK "DefaultEmergencyTask"
-    SET NAME "EMERGENCY!!"
+    SET NAME "URGENCE !!"
     SET CATEGORY "EMERGENCY"
     SET CAN_LEAVE FALSE
 
@@ -23,7 +23,7 @@ DEF TASK "DefaultEmergencyTask"
 END
 
 DEF TASK "SelfishCanceler"
-    SET NAME "Stop <SELFISH_PLAYER> from being selfish!"
+    SET NAME "Empêchez <SELFISH_PLAYER> d'être égoïste !"
     SET CATEGORY "CANCELER"
     SET DURATION <45M>
     SET THEME "CANCELER"

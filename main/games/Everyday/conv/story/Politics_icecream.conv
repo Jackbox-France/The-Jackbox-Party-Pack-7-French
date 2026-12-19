@@ -1,13 +1,13 @@
-MAIN(Fellow Student): J'ai entendu dire que tu avais... "le truc froid"?
+MAIN(Camarade de classe): J'ai entendu dire que tu avais... "le truc froid"?
 -PASSWORD-> Quel est le mot de passe?
 -MONEY-> Ça dépend. Est-ce que tu as le cash?
 -NAIVE-> Non, je viens d'avoir cette glace illégale!
 
-PASSWORD(Fellow Student): ..."Pistache."
+PASSWORD(Camarade de classe): ..."Pistache."
 -SUCCESS-> J'ai oublié si c'était le bon mot de passe, mais tant pis.
 
-MONEY(Fellow Student): Allez mec, j'en ai droit à un petit peu!
+MONEY(Camarade de classe): Allez mec, j'en ai droit à un petit peu!
 -SUCCESS-> Bien, mais tu me dois beaucoup.
 
-NAIVE(Fellow Student): Tais-toi, mec!
+NAIVE(Camarade de classe): Tais-toi, mec!
 -SUCCESS-> Ah oui! C'est un crime.

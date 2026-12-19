@@ -42,7 +42,7 @@ CLONE DEED "DialogBase" "VeganPizzaDialog"
 END
 
 CLONE DEED "PhoneBase" "PhoneVeganPizza"
-    SET INSTRUCTIONS "Appelez Pepper-Phonies Vegan Pizza"
+    SET INSTRUCTIONS "Appelez Pizza Végé'Teuf"
     SET CONTENT_ID "PEPPER-VEGAN"
 END
 
@@ -67,14 +67,14 @@ CLONE DEED "DialogBase" "FixFridgeDialog"
 END
 
 CLONE DEED "PhoneBase" "PhoneRepairShop"
-    SET INSTRUCTIONS "Appelez Quite-A-Repair"
+    SET INSTRUCTIONS "Appelez Répar'Plutôt Bien"
     SET CONTENT_ID "QUITE-A-REPA"
 END
 
 DEF TASK "FridgeRepair"
     SET DURATION <5H>
     REM : TALKING TIMEOUT
-    SET NAME "Appeler la boutique de réparation pour le réfrégirateur"
+    SET NAME "Appeler la boutique de réparation pour le réfrigérateur"
     SET THEME "TALKING"
     SET CATEGORY "HIGH"
     SET CAPTAIN "MATURE"
@@ -90,7 +90,7 @@ END
 
 REM : Fix the Wifi
 CLONE DEED "PhoneBase" "PhoneISP"
-    SET INSTRUCTIONS "Appelez BigBand Internet Service"
+    SET INSTRUCTIONS "Appelez le fournisseur internet BigBand"
     SET CONTENT_ID "BIGBAND_INTE"
 END
 
@@ -294,7 +294,7 @@ END
 REM : Order a cake
 
 CLONE DEED "PhoneBase" "OrderCake1"
-    SET INSTRUCTIONS "Appelez Caked n' Loaded"
+    SET INSTRUCTIONS "Appelez Gâteaux et Gâtés"
     SET CONTENT_ID "CAKED_N_LOAD"
 END
 
@@ -332,7 +332,7 @@ END
 REM : Negotiate Cable Bundle
 
 CLONE DEED "PhoneBase" "CableBundle1"
-    SET INSTRUCTIONS "Appelez BigBand Internet Service"
+    SET INSTRUCTIONS "Appelez le fournisseur internet BigBand"
     SET CONTENT_ID "BIGBAND_INTE"
 END
 
@@ -353,7 +353,7 @@ CLONE DEED "Tap1" "CableBundle5"
 END
 
 DEF TASK "CableBundle"
-    SET NAME "Negocier le prix des chaines télé"
+    SET NAME "Négocier le prix des chaînes télé"
     SET CAPTAIN "ADULTS"
     SET CATEGORY "HIGH"
     SET THEME "RECREATION"
@@ -420,7 +420,7 @@ CLONE DEED "SwipeLeft" "AnimalControl3"
 END
 
 CLONE DEED "PhoneBase" "AnimalControl4"
-    SET INSTRUCTIONS "Appelez Animal Control, le plus vite possible !!!"
+    SET INSTRUCTIONS "Appelez la fourrière, le plus vite possible !!!"
     SET CATEGORY "ANIMALCONTROL"
 END
 
@@ -551,7 +551,7 @@ CLONE DEED "DialogID" "AddCableChannel"
 END
 
 DEF TASK "AddCableChannel"
-    SET NAME "Appeler Cable Co pour acheter un bouquet tele"
+    SET NAME "Appeler Cable Co pour acheter un bouquet télé"
     SET CAPTAIN "MATURE"
     SET CATEGORY "MEDIUM"
     SET THEME "TALKING"

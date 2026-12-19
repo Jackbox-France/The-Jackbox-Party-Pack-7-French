@@ -115,11 +115,11 @@ END
 REM : Clean the house
 
 CLONE DEED "Tap5" "PickUpClothes"
-    SET INSTRUCTIONS "Récupérer les vétements salles"
+    SET INSTRUCTIONS "Récupérer les vêtements sales"
 END
 
 CLONE DEED "SwipeBase" "Clutter"
-    SET INSTRUCTIONS "Récupérer les autres vétements salles"
+    SET INSTRUCTIONS "Récupérer les autres vêtements sales"
     SET DIRECTION "LEFT,LEFT,LEFT,RIGHT,RIGHT,DOWN"
 END
 
@@ -171,7 +171,7 @@ CLONE DEED "SwipeBase" "GutterStep4"
 END
 
 DEF TASK "CleanTheGutters"
-    SET NAME "Nettoyer les goutieres"
+    SET NAME "Nettoyer les gouttières"
     SET DURATION <3H>
     REM : SOLO TIMEOUT
     SET THEME "YARD_WORK"
@@ -424,7 +424,7 @@ CLONE DEED "SwipeRight" "TuckLeftAgain"
 END
 
 CLONE DEED "SwipeUp" "ThrowBlanket"
-    SET INSTRUCTIONS "Oublions ça, il suffet de jeter la couverture dessus"
+    SET INSTRUCTIONS "Oublions ça, il suffit de jeter la couverture dessus"
 END
 
 DEF TASK "MakeBed"
@@ -490,7 +490,7 @@ CLONE DEED "Tap2" "PickWeeds1"
 END
 
 CLONE DEED "Nothing4" "AvoidFlowers1"
-    SET INSTRUCTIONS "Evitez les fleurs"
+    SET INSTRUCTIONS "Évitez les fleurs"
     SET PARTICIPATION "SOLO"
 END
 
@@ -499,7 +499,7 @@ CLONE DEED "Tap2" "PickWeeds2"
 END
 
 CLONE DEED "Nothing4" "AvoidFlowers2"
-    SET INSTRUCTIONS "Evitez les fleurs"
+    SET INSTRUCTIONS "Évitez les fleurs"
     SET PARTICIPATION "SOLO"
 END
 
@@ -612,7 +612,7 @@ END
 
 CLONE DEED "ScrubBase" "CreamCheese"
     SET DISTANCE "SHORT"
-    SET INSTRUCTIONS "Ajoutez la crême"
+    SET INSTRUCTIONS "Ajoutez la crème"
 END
 
 DEF TASK "ToastBagel"
@@ -1125,7 +1125,7 @@ END
 REM : Greet the Neighbor
 
 CLONE DEED "Hold5" "GreetNeighborStep1"
-    SET INSTRUCTIONS "Sourier comme si tout était normal"
+    SET INSTRUCTIONS "Sourire comme si tout était normal"
 END
 
 CLONE DEED "ScrubShort" "GreetNeighborStep2"
@@ -1137,7 +1137,7 @@ CLONE DEED "Hold5" "GreetNeighborStep3"
 END
 
 DEF TASK "GreetNeighbor"
-    SET NAME "Dire bonjour aux voisind"
+    SET NAME "Dire bonjour aux voisins"
     SET THEME "TALKING"
     SET DURATION <3H>
     REM : SOLO TIMEOUT
@@ -1976,7 +1976,7 @@ CLONE DEED "Hold5" "CheckMilkB4"
 END
 
 DEF TASK "CheckMilkB"
-    SET NAME "Check the milk"
+    SET NAME "Vérifier le lait"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "LOW"
     SET THEME "KITCHEN"

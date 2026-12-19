@@ -1,7 +1,7 @@
 REM : Deice Freezer
 
 CLONE DEED "Tap5" "IcePick"
-    SET INSTRUCTIONS "Pick"
+    SET INSTRUCTIONS "Piquez"
 END
 
 CLONE DEED "Nothing5" "IceMelt"
@@ -12,7 +12,7 @@ END
 DEF TASK "DeIceFreezer2"
     SET DURATION <3H>
     REM : SOLO TIMEOUT
-    SET NAME "Degivrer le congelateur"
+    SET NAME "Dégivrer le congélateur"
     SET THEME "KITCHEN"
     SET CAPTAIN "MATURE"
     SET CATEGORY "LOW"
@@ -43,7 +43,7 @@ END
 DEF TASK "CleanToothpaste"
     SET DURATION <3H>
     REM : SOLO TIMEOUT
-    SET NAME "Nettoyer le dentifrice sur le mirroir"
+    SET NAME "Nettoyer le dentifrice sur le miroir"
     SET THEME "BATHROOM"
     SET CAPTAIN "MATURE"
     SET CATEGORY "LOW"
@@ -69,7 +69,7 @@ CLONE DEED "Tap5" "CoffeeScoop"
 END
 
 CLONE DEED "Hold5" "CoffeeBrew"
-    SET INSTRUCTIONS "Il est l'héure d'infuser !"
+    SET INSTRUCTIONS "Il est l'heure d'infuser !"
 END
 
 CLONE DEED "QuickTap3" "CoffeeBurning"
@@ -226,7 +226,7 @@ CLONE DEED "SwipeBase" "PastePaper"
 END
 
 CLONE DEED "QuickTap5" "PaperBubbles"
-    SET INSTRUCTIONS "Eclatez les bulles!"
+    SET INSTRUCTIONS "Éclatez les bulles!"
 END
 
 CLONE DEED "Hold5" "HoldPaper"
@@ -429,11 +429,11 @@ END
 REM : Remove sandwich crusts (RemoveSandwichCrusts)
 
 CLONE DEED "SwipeRight" "CrustSide1"
-    SET INSTRUCTIONS "Les enfants n'aiment pas la croute que leur sandwich. Coupez la"
+    SET INSTRUCTIONS "Les enfants n'aiment pas la croûte de leur sandwich. Coupez-la"
 END
 
 CLONE DEED "SwipeUp" "CrustSide2"
-    SET INSTRUCTIONS "Ca ne fait pas de sens. La croute c'est très bon"
+    SET INSTRUCTIONS "Ça n'a aucun sens. La croûte, c'est très bon"
 END
 
 CLONE DEED "SwipeDown" "CrustSide3"
@@ -445,11 +445,11 @@ CLONE DEED "SwipeLeft" "CrustSide4"
 END
 
 CLONE DEED "QuickTap4" "EatCrusts"
-    SET INSTRUCTIONS "Mangez la croute"
+    SET INSTRUCTIONS "Mangez la croûte"
 END
 
 DEF TASK "RemoveSandwichCrusts"
-    SET NAME "Enlever la croute des sandwichs"
+    SET NAME "Enlever la croûte des sandwichs"
     SET THEME "COOKING"
     SET CAPTAIN "MATURE"
     SET CATEGORY "LOW"
@@ -614,7 +614,7 @@ END
 REM : Fridge is leaking
 
 CLONE DEED "ScrubMedium" "FridgeLeaking1"
-    SET INSTRUCTIONS "Epongez l'eau"
+    SET INSTRUCTIONS "Épongez l'eau"
 END
 
 CLONE DEED "SwipeDown" "FridgeLeaking2"
@@ -626,7 +626,7 @@ CLONE DEED "Rotate360" "FridgeLeaking3"
 END
 
 CLONE DEED "Tap1" "FridgeLeaking4"
-    SET INSTRUCTIONS "Mettez des serviettes sous le réfrigirateur"
+    SET INSTRUCTIONS "Mettez des serviettes sous le réfrigérateur"
 END
 
 DEF TASK "FridgeLeaking"
@@ -739,7 +739,7 @@ END
 REM : Properly roll the toothpaste tube
 
 CLONE DEED "Hold2" "RollToothpaste1"
-    SET INSTRUCTIONS "Soupirrez d'exaspération à la vue du tube de dentifrice."
+    SET INSTRUCTIONS "Soupirez d'exaspération à la vue du tube de dentifrice."
 END
 
 CLONE DEED "SwipeRight" "RollToothpaste2"

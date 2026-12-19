@@ -1,13 +1,13 @@
 REM : Flip table
 
 CLONE DEED "Hold5" "FlipTableDeed"
-    SET INSTRUCTIONS "Push hard to flip the table"
+    SET INSTRUCTIONS "Poussez fort pour renverser la table"
 END
 
 DEF TASK "FlipTable"
     SET DURATION <2H>
     REM : SELFISH TIMEOUT
-    SET NAME "Flip a table in anger"
+    SET NAME "Renverser une table de colère"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
     SET CANCELER "SelfishCanceler"
@@ -25,19 +25,19 @@ END
 REM : Hide Magazines
 
 CLONE DEED "SwipeUp" "MagazineStep1"
-    SET INSTRUCTIONS "Lift up pillow"
+    SET INSTRUCTIONS "Soulevez l'oreiller"
 END
 
 CLONE DEED "Tap1" "MagazineStep2"
-    SET INSTRUCTIONS "Deposit adult magazine you found in woods"
+    SET INSTRUCTIONS "Glissez le magazine pour adultes trouvé dans les bois"
 END
 
 CLONE DEED "SwipeDown" "MagazineStep3"
-    SET INSTRUCTIONS "Hide it... for now"
+    SET INSTRUCTIONS "Cachez-le... pour l'instant"
 END
 
 DEF TASK "HideMagazine"
-    SET NAME "Hide adult magazine"
+    SET NAME "Cacher un magazine pour adultes"
     SET THEME "SELFISH"
     SET CAPTAIN "TEENS"
     SET CATEGORY "SELFISH"
@@ -61,23 +61,23 @@ END
 REM : Sneak Out BASE WORKAROUND
 
 CLONE DEED "SwipeUp" "SneakOutStep1"
-    SET INSTRUCTIONS "Open window"
+    SET INSTRUCTIONS "Ouvrez la fenêtre"
 END
 
 CLONE DEED "Hold10" "SneakOutStep2"
-    SET INSTRUCTIONS "Quietly go through window"
+    SET INSTRUCTIONS "Passez par la fenêtre en silence"
 END
 
 CLONE DEED "Hold10" "SneakOutStep3"
-    SET INSTRUCTIONS "Hang on to window ledge"
+    SET INSTRUCTIONS "Accrochez-vous au rebord"
 END
 
 CLONE DEED "QuickTap5" "SneakOutStep4"
-    SET INSTRUCTIONS "Run!!!"
+    SET INSTRUCTIONS "Courez !!!"
 END
 
 DEF TASK "SneakOutBase"
-    SET NAME "Sneak out"
+    SET NAME "Faire le mur"
     SET CAPTAIN "TEENS"
     SET DURATION <2H>
     REM : SELFISH TIMEOUT
@@ -105,23 +105,23 @@ END
 REM : Refuse to Use a Coaster
 
 CLONE DEED "Tap1" "CoasterStep1"
-    SET INSTRUCTIONS "Choose a cold beverage"
+    SET INSTRUCTIONS "Choisissez une boisson fraîche"
 END
 
 CLONE DEED "Tap1" "CoasterStep2"
-    SET INSTRUCTIONS "Put it on the table"
+    SET INSTRUCTIONS "Posez-la sur la table"
 END
 
 CLONE DEED "Nothing5" "CoasterStep3"
-    SET INSTRUCTIONS "Let that can sweat"
+    SET INSTRUCTIONS "Laissez la canette suer"
 END
 
 CLONE DEED "Nothing5" "CoasterStep4"
-    SET INSTRUCTIONS "Admire your new table ring"
+    SET INSTRUCTIONS "Admirez la nouvelle trace sur la table"
 END
 
 DEF TASK "Coaster"
-    SET NAME "Refuse to use a coaster"
+    SET NAME "Refuser d'utiliser un sous-verre"
     SET THEME "SELFISH"
     SET CAPTAIN "TEENS"
     SET CATEGORY "SELFISH"
@@ -145,21 +145,21 @@ END
 REM : Get Grandpa started on politics
 
 CLONE DEED "Tap1" "GrandpaPolitics1"
-    SET INSTRUCTIONS "Ask innocuous question"
+    SET INSTRUCTIONS "Posez une question anodine"
 END
 
 CLONE DEED "HoldBase" "GrandpaPolitics2"
-    SET INSTRUCTIONS "Listen to outdated politics"
+    SET INSTRUCTIONS "Écoutez des opinions politiques d'un autre âge"
     SET DURATION 5S
 END
 
 CLONE DEED "NothingBase" "GrandpaPolitics3"
-    SET INSTRUCTIONS "Sit in stunned silence"
+    SET INSTRUCTIONS "Restez figé dans un silence stupéfait"
     SET DURATION 5S
 END
 
 DEF TASK "GrandpaPolitics"
-    SET NAME "Get Grandpa started on politics"
+    SET NAME "Lancer papy sur la politique"
     SET CAPTAIN "TEENS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -180,23 +180,23 @@ END
 REM : Watch "Graphic" Television Show
 
 CLONE DEED "Tap2" "GraphicTV1"
-    SET INSTRUCTIONS "Turn on 'Unnecessary Surgeries'"
+    SET INSTRUCTIONS "Lancez « Opérations Inutiles »"
 END
 
 CLONE DEED "SwipeUp" "GraphicTV2"
-    SET INSTRUCTIONS "Cover eyes"
+    SET INSTRUCTIONS "Cachez-vous les yeux"
 END
 
 CLONE DEED "SwipeDown" "GraphicTV3"
-    SET INSTRUCTIONS "Nevermind... you gotta see this"
+    SET INSTRUCTIONS "En fait non... il faut voir ça"
 END
 
 CLONE DEED "Nothing5" "GraphicTV4"
-    SET INSTRUCTIONS "Stare in terror"
+    SET INSTRUCTIONS "Regardez, terrifié"
 END
 
 DEF TASK "GraphicTV"
-    SET NAME "Watch 'graphic' television show"
+    SET NAME "Regarder une émission « choquante »"
     SET CAPTAIN "TEENS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -220,23 +220,23 @@ END
 REM : Hog bathroom
 
 CLONE DEED "Tap1" "HogBathroom1"
-    SET INSTRUCTIONS "Lock bathroom door"
+    SET INSTRUCTIONS "Verrouillez la salle de bain"
 END
 
 CLONE DEED "Hold5" "HogBathroom2"
-    SET INSTRUCTIONS "Flatten hair"
+    SET INSTRUCTIONS "Lissez vos cheveux"
 END
 
 CLONE DEED "Nothing5" "HogBathroom3"
-    SET INSTRUCTIONS "Ignore knocking"
+    SET INSTRUCTIONS "Ignorez les coups à la porte"
 END
 
 CLONE DEED "Hold5" "HogBathroom4"
-    SET INSTRUCTIONS "Nail that style"
+    SET INSTRUCTIONS "Réussissez cette coiffure"
 END
 
 DEF TASK "HogBathroom"
-    SET NAME "Hog bathroom"
+    SET NAME "Monopoliser la salle de bain"
     SET CAPTAIN "TEENS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -260,27 +260,27 @@ END
 REM : Use up all the data
 
 CLONE DEED "Hold4" "UseUpData1"
-    SET INSTRUCTIONS "Download that movie!"
+    SET INSTRUCTIONS "Téléchargez ce film !"
 END
 
 CLONE DEED "Hold4" "UseUpData2"
-    SET INSTRUCTIONS "Download that album!"
+    SET INSTRUCTIONS "Téléchargez cet album !"
 END
 
 CLONE DEED "Hold4" "UseUpData3"
-    SET INSTRUCTIONS "Stream for your friends"
+    SET INSTRUCTIONS "Diffusez pour vos amis"
 END
 
 CLONE DEED "Tap1" "UseUpData4"
-    SET INSTRUCTIONS "Close message saying you're out of data"
+    SET INSTRUCTIONS "Fermez le message qui dit que vous n'avez plus de data"
 END
 
 CLONE DEED "Hold4" "UseUpData5"
-    SET INSTRUCTIONS "Keep downloading!"
+    SET INSTRUCTIONS "Continuez à télécharger !"
 END
 
 DEF TASK "UseUpData"
-    SET NAME "Use up all the data"
+    SET NAME "Épuiser tout le forfait internet"
     SET CAPTAIN "TEENS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -310,19 +310,19 @@ END
 
 CLONE DEED "HoldBase""TrentTalk2"
     SET DURATION 5S
-    SET INSTRUCTIONS "Talk with Trent"
+    SET INSTRUCTIONS "Parlez avec Trent"
 END
 
 CLONE DEED "SwipeUp" "TrentTalk3"
-    SET INSTRUCTIONS "Push family away from phone"
+    SET INSTRUCTIONS "Repoussez la famille loin du téléphone"
 END
 
 CLONE DEED "Tap1" "TrentTalk4"
-    SET INSTRUCTIONS "Hang up"
+    SET INSTRUCTIONS "Raccrochez"
 END
 
 DEF TASK "TrentTalk"
-    SET NAME "Tie up the phone talking to Trent"
+    SET NAME "Monopoliser le téléphone pour parler à Trent"
     SET CAPTAIN "TEENS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -346,19 +346,19 @@ END
 REM : Take a selfie BASE WORKAROUND
 
 CLONE DEED "SwipeRight" "TakeSelfie1"
-    SET INSTRUCTIONS "Take out phone"
+    SET INSTRUCTIONS "Sortez votre téléphone"
 END
 
 CLONE DEED "Tap2" "TakeSelfie2"
-    SET INSTRUCTIONS "Set timer"
+    SET INSTRUCTIONS "Lancez le retardateur"
 END
 
 CLONE DEED "Hold3" "TakeSelfie3"
-    SET INSTRUCTIONS "Strike a pose"
+    SET INSTRUCTIONS "Prenez la pose"
 END
 
 DEF TASK "TakeSelfieBase"
-    SET NAME "Take a selfie"
+    SET NAME "Prendre un selfie"
     SET CAPTAIN "TEENS"
     SET DURATION <2H>
     REM : SELFISH TIMEOUT
@@ -385,27 +385,27 @@ END
 REM : "Borrow" parent's credit card
 
 CLONE DEED "SwipeUp" "BorrowCreditCard1"
-    SET INSTRUCTIONS "Pick up wallet"
+    SET INSTRUCTIONS "Prenez le portefeuille"
 END
 
 CLONE DEED "ScrubShort" "BorrowCreditCard2"
-    SET INSTRUCTIONS "Sort through contents"
+    SET INSTRUCTIONS "Fouillez dedans"
 END
 
 CLONE DEED "Nothing5" "BorrowCreditCard3"
-    SET INSTRUCTIONS "Wrestle with conscience"
+    SET INSTRUCTIONS "Débattez avec votre conscience"
 END
 
 CLONE DEED "Hold5" "BorrowCreditCard4"
-    SET INSTRUCTIONS "Push down guilt"
+    SET INSTRUCTIONS "Étouffez votre culpabilité"
 END
 
 CLONE DEED "SwipeUp" "BorrowCreditCard5"
-    SET INSTRUCTIONS "Take it! Just take it!"
+    SET INSTRUCTIONS "Prenez-la ! Prenez-la, c'est tout !"
 END
 
 DEF TASK "BorrowCreditCard"
-    SET NAME "'Borrow' parent's credit card"
+    SET NAME "« Emprunter » la carte bleue de votre parent"
     SET CAPTAIN "TEENS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -430,20 +430,20 @@ END
 REM : Scream "I hate you" and slam the door
 
 CLONE DEED "NothingBase" "IHateYou1"
-    SET INSTRUCTIONS "Scream 'I hate you!' at your parent. Out loud."
+    SET INSTRUCTIONS "Criez « Je te déteste ! » à votre parent. À voix haute."
     SET DURATION 5S
 END
 
 CLONE DEED "Nothing5" "IHateYou2"
-    SET INSTRUCTIONS "Really. Scream it at them, right now."
+    SET INSTRUCTIONS "Vraiment. Criez-le-lui, tout de suite."
 END
 
 CLONE DEED "SwipeRight" "IHateYou3"
-    SET INSTRUCTIONS "Slam your bedroom door"
+    SET INSTRUCTIONS "Claquez la porte de votre chambre"
 END
 
 DEF TASK "IHateYou"
-    SET NAME "Scream 'I hate you!' and slam the door"
+    SET NAME "Crier « Je te déteste ! » et claquer la porte"
     SET CAPTAIN "TEENS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -464,19 +464,19 @@ END
 REM : Mope
 
 CLONE DEED "Hold3" "Mope1"
-    SET INSTRUCTIONS "Be moody"
+    SET INSTRUCTIONS "Soyez de mauvaise humeur"
 END
 
 CLONE DEED "Nothing3" "Mope2"
-    SET INSTRUCTIONS "Act listless"
+    SET INSTRUCTIONS "Ayez l'air apathique"
 END
 
 CLONE DEED "SwipeUp" "Mope3"
-    SET INSTRUCTIONS "Glare at your parents"
+    SET INSTRUCTIONS "Fusillez vos parents du regard"
 END
 
 DEF TASK "Mope"
-    SET NAME "Mope"
+    SET NAME "Bouder"
     SET CAPTAIN "TEENS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -498,23 +498,23 @@ END
 REM : Joyride in your parent's car
 
 CLONE DEED "Rotate270" "Joyride1"
-    SET INSTRUCTIONS "Start the car"
+    SET INSTRUCTIONS "Démarrez la voiture"
 END
 
 CLONE DEED "SwipeDown" "Joyride2"
-    SET INSTRUCTIONS "Hit the gas"
+    SET INSTRUCTIONS "Appuyez sur le champignon"
 END
 
 CLONE DEED "Rotate1080Counter" "Joyride3"
-    SET INSTRUCTIONS "Ahh, you're headed for the mailbox! Swerve!"
+    SET INSTRUCTIONS "Ahh, vous foncez sur la boîte aux lettres ! Braquez !"
 END
 
 CLONE DEED "SwipeUp" "Joyride4"
-    SET INSTRUCTIONS "Park before you're blamed for this"
+    SET INSTRUCTIONS "Garez-vous avant qu'on vous accuse"
 END
 
 DEF TASK "Joyride"
-    SET NAME "Joyride in your parent's car"
+    SET NAME "Faire un tour avec la voiture de votre parent"
     SET CAPTAIN "TEENS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -537,19 +537,19 @@ END
 REM : Hide younger sibling's toys
 
 CLONE DEED "Tap1" "HideToys1"
-    SET INSTRUCTIONS "Grab prized yo-yo"
+    SET INSTRUCTIONS "Prenez le yo-yo préféré"
 END
 
 CLONE DEED "Hold4" "HideToys2"
-    SET INSTRUCTIONS "Shove yo-yo"
+    SET INSTRUCTIONS "Planquez le yo-yo"
 END
 
 CLONE DEED "Nothing4" "HideToys3"
-    SET INSTRUCTIONS "Act nonchalant"
+    SET INSTRUCTIONS "Prenez un air détaché"
 END
 
 DEF TASK "HideToys"
-    SET NAME "Hide young sibling's toys"
+    SET NAME "Cacher les jouets de votre petit frère ou sœur"
     SET CAPTAIN "TEENS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -569,23 +569,23 @@ END
 REM : Make a shrine to your favorite K-pop star
 
 CLONE DEED "QuickTap3" "KpopShrine1"
-    SET INSTRUCTIONS "Find the perfect pictures in CelebChatz Magazine"
+    SET INSTRUCTIONS "Trouvez les photos parfaites dans le magazine CelebChatz"
 END
 
 CLONE DEED "Hold3" "KpopShrine2"
-    SET INSTRUCTIONS "Glue them to your shrine"
+    SET INSTRUCTIONS "Collez-les sur votre autel"
 END
 
 CLONE DEED "Nothing3" "KpopShrine3"
-    SET INSTRUCTIONS "Dream about your eventual wedding"
+    SET INSTRUCTIONS "Rêvez de votre futur mariage"
 END
 
 CLONE DEED "Hold3" "KpopShrine4"
-    SET INSTRUCTIONS "Weep abjectly"
+    SET INSTRUCTIONS "Pleurez misérablement"
 END
 
 DEF TASK "KpopShrine"
-    SET NAME "Make a shrine to your favorite K-pop star"
+    SET NAME "Faire un autel à votre star de K-pop préférée"
     SET CAPTAIN "TEENS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -607,19 +607,19 @@ END
 REM : Hide manga inside a textbook
 
 CLONE DEED "SwipeRight" "HideManga1"
-    SET INSTRUCTIONS "Open your math textbook"
+    SET INSTRUCTIONS "Ouvrez votre manuel de maths"
 END
 
 CLONE DEED "SwipeDown" "HideManga2"
-    SET INSTRUCTIONS "Place your favorite manga 'Kitty Ninja Robot Fighter' inside"
+    SET INSTRUCTIONS "Glissez dedans votre manga préféré « Robot Ninja Minou Combattant »"
 END
 
 CLONE DEED "SwipeLeft" "HideManga3"
-    SET INSTRUCTIONS "Close the book. School will be fun now!"
+    SET INSTRUCTIONS "Fermez le livre. L'école va devenir fun !"
 END
 
 DEF TASK "HideManga"
-    SET NAME "Hide manga inside a textbook"
+    SET NAME "Cacher un manga dans un manuel scolaire"
     SET CAPTAIN "TEENS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -639,17 +639,17 @@ END
 REM : Call friend to gossip
 
 CLONE DEED "PhoneBase" "FriendGossip1"
-    SET INSTRUCTIONS "Call Chatty Carl"
+    SET INSTRUCTIONS "Appelez Chatty Carl"
     SET CONTENT_ID "CHATTY_CARL"
 END
 
 CLONE DEED "DialogBase" "FriendGossip2"
-    SET INSTRUCTIONS "Gossip"
+    SET INSTRUCTIONS "Racontez des potins"
     SET CONTENT_ID "TEEN_GOSSIP"
 END
 
 DEF TASK "FriendGossip"
-    SET NAME "Call friend to gossip"
+    SET NAME "Appeler un ami pour raconter des potins"
     SET CAPTAIN "TEENS"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"

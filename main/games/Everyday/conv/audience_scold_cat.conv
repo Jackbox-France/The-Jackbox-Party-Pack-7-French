@@ -1,17 +1,17 @@
-MAIN(Cat): Meow?
--TWO-> No! Bad cat!
--TWO-> That chair was Grandma Pazuzu's!
--SCRATCH-> How would you like it if I scratched up your stuff?!
+MAIN(Chat): Miaou ?
+-TWO-> Non ! Vilain chat !
+-TWO-> C'était le fauteuil de Mamie Pazuzu !
+-SCRATCH-> Ça te plairait que je griffe tes affaires ?!
 
-TWO(Cat): *stares blankly*
--END-> I bought you so many things you can scratch!
--SPRITZ-> That's it! I'm going to spritz you with water!
+TWO(Chat): *fixe dans le vide*
+-END-> Je t'ai acheté plein de trucs à griffer !
+-SPRITZ-> Ça suffit ! Je vais t'asperger d'eau !
 
-SCRATCH(Cat): Mrrw.
--END-> I'm gonna do it! I'm gonna scratch up your favorite toy!
+SCRATCH(Chat): Mrrrou.
+-END-> Je vais le faire ! Je vais griffer ton jouet préféré !
 
-SPRIZ(Cat): HISSSSS!
--END-> Well now I feel like a jerk.
+SPRIZ(Chat): KSSSSHHH !
+-END-> Bon, maintenant je me sens nul.
 
-END(Cat): *licks self*
--SUCCESS-> Oh I can't stay mad at you!
+END(Chat): *se lèche*
+-SUCCESS-> Oh, je ne peux pas t'en vouloir !

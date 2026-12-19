@@ -86,7 +86,7 @@ CLONE DEED "Tap1" "BatVacuum3"
 END
 
 DEF TASK "BatVacuum"
-    SET NAME "Try to vacuum"
+    SET NAME "Essayer de passer l'aspirateur"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"
@@ -294,7 +294,7 @@ END
 
 REM : Call exterminator/exorcist
 CLONE DEED "PhoneID" "CallBatExterminator"
-    SET INSTRUCTIONS "Appelez Rodent Capture & Rapture"
+    SET INSTRUCTIONS "Appelez Capture et Ravissement de Rongeurs"
     SET CONTENT_ID "RODENT_RAP"
 END
 

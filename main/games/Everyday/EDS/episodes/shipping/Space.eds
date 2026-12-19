@@ -165,14 +165,14 @@ REM : -----------------------------------------------------
 REM : Learn how to use space toilet
 CLONE DEED "Gizmos12" "SpaceToilet"
     SET INSTRUCTIONS "Apprenez à utiliser les toilettes de l'espace"
-    SET NAME "Space Toilet"
+    SET NAME "Toilettes spatiales"
     SET TEXT_GIZMO_CHANCE_RATIO 0
 END
 
 DEF TASK "SpaceToilet"
     SET NAME "Apprendre à comment utiliser des toilettes de l'espace"
     SET ASKER_NAME "Demandez de l'aide pour apprendre à comment utiliser les toilettes de l'espace"
-    SET HELPER_NAME "Aidez <ASKER> à apprendre à comment utiliser les toilerres de l'espace"
+    SET HELPER_NAME "Aidez <ASKER> à apprendre à utiliser les toilettes de l'espace"
     SET CAPTAIN "EVERYONE"
     SET CATEGORY "STORY"
     SET THEME "STORY"

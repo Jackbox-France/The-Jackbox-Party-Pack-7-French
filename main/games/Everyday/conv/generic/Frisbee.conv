@@ -5,7 +5,7 @@ MAIN(Voisin): Est ce que je peux récupérer mon frisbee ?
 -PLEASE-> Le voici ! Il est maudit !
 
 
-NEVER(Voisin): WAHHH!!!!
+NEVER(Voisin): OUINNN !!!!
 -FAILURE-> Pourquoi je fais pleurer tout le monde ?
 
 YEP(Voisin): Merci !

@@ -6,7 +6,7 @@ MAIN(Boss): Pourquoi mériteriez-vous une augmentation ?
 WORK(Boss): Ce n'est pas comme ça que le système marche, désolé.
 -SUCCESS-> Le monde des mortels est bizarre
 
-TATTLE(Boss): Deal!
+TATTLE(Boss): Marché conclu !
 -SUCCESS-> Haha... les autres sont stupides.
 
 WANT(Boss: J'aime votre culot. C'est un deal!

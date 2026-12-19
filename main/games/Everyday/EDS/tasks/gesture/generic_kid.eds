@@ -136,7 +136,7 @@ CLONE DEED "TapBase" "SquishAntsFast"
 END
 
 DEF TASK "SquishAnts"
-    SET NAME "Ecraser les fourmis"
+    SET NAME "Écraser les fourmis"
     SET THEME "PLAYING"
     SET DURATION <3H>
     REM : SOLO TIMEOUT
@@ -384,7 +384,7 @@ CLONE DEED "HoldBase" "HoldVase"
 END
 
 DEF TASK "FixVase"
-    SET NAME "Reparer le vase cassé"
+    SET NAME "Réparer le vase cassé"
     SET THEME "FIXING"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "LOW"
@@ -449,7 +449,7 @@ CLONE DEED "ScrubMedium" "ToyCereal1Step2"
 END
 
 CLONE DEED "ScrubMedium" "ToyCereal1Step3"
-    SET INSTRUCTIONS "Laissez tomber, jettez tout ça."
+    SET INSTRUCTIONS "Laissez tomber, jetez tout ça."
 END
 
 CLONE DEED "Tap1" "ToyCereal1Step4"
@@ -457,7 +457,7 @@ CLONE DEED "Tap1" "ToyCereal1Step4"
 END
 
 DEF TASK "ToyCereal1"
-    SET NAME "Sortir le jouet de la boite de cereales"
+    SET NAME "Sortir le jouet de la boite de céréales"
     SET THEME "KITCHEN"
     SET CAPTAIN "CHILDREN"
     SET DURATION <3H>
@@ -486,7 +486,7 @@ CLONE DEED "ScrubMedium" "ToyCereal2Step2"
 END
 
 CLONE DEED "ScrubLong" "ToyCereal2Step3"
-    SET INSTRUCTIONS "Laissez tomber, jettez tout ça."
+    SET INSTRUCTIONS "Laissez tomber, jetez tout ça."
 END
 
 CLONE DEED "Nothing5" "ToyCereal2Step4"
@@ -494,7 +494,7 @@ CLONE DEED "Nothing5" "ToyCereal2Step4"
 END
 
 DEF TASK "ToyCereal2"
-    SET NAME "Sortir le jouet de la boite de cereales"
+    SET NAME "Sortir le jouet de la boite de céréales"
     SET THEME "KITCHEN"
     SET CAPTAIN "MATURE"
     SET DURATION <3H>
@@ -860,7 +860,7 @@ CLONE DEED "Tap1" "PaperLantern2Step3"
 END
 
 CLONE DEED "ScrubMedium" "PaperLantern2Step4"
-    SET INSTRUCTIONS "Eteignez le feu"
+    SET INSTRUCTIONS "Éteignez le feu"
 END
 
 DEF TASK "PaperLantern2"
@@ -990,7 +990,7 @@ CLONE DEED "SwipeBase" "GrownupClothes5"
 END
 
 DEF TASK "GrownupClothes"
-    SET NAME "Essayer des vetements plus grands"
+    SET NAME "Essayer des vêtements plus grands"
     SET CAPTAIN "CHILDREN"
     SET CATEGORY "MEDIUM"
     SET THEME "CLOTHES"
@@ -1016,7 +1016,7 @@ CLONE DEED "QuickTap4" "FeedFish1Step1"
 END
 
 CLONE DEED "Tap3" "FeedFish1Step2"
-    SET INSTRUCTIONS "Faites un calin au poisson"
+    SET INSTRUCTIONS "Faites un câlin au poisson"
 END
 
 CLONE DEED "ScrubShort" "FeedFish1Step3"

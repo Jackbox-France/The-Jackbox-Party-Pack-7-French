@@ -1,6 +1,6 @@
 REM : Find Marble
 CLONE DEED "FindBase" "FindMarble"
-    SET INSTRUCTIONS "Find marble"
+    SET INSTRUCTIONS "Trouvez la bille"
     SET CATEGORY "MARBLES"
 END
 
@@ -22,7 +22,7 @@ END
 
 REM : Find Socks
 CLONE DEED "FindBase" "FindSocks"
-    SET INSTRUCTIONS "Find the right socket"
+    SET INSTRUCTIONS "Trouvez la bonne chaussette"
     SET CATEGORY "SOCKS"
 END
 
@@ -44,7 +44,7 @@ END
 
 REM : Find Wrench
 CLONE DEED "FindBase" "FindWrench"
-    SET INSTRUCTIONS "Find the right part"
+    SET INSTRUCTIONS "Trouvez la bonne pièce"
     SET CATEGORY "SOCKET_WRENCH"
 END
 
@@ -66,7 +66,7 @@ END
 
 REM : Find Drawing
 CLONE DEED "FindBase" "FindDrawing"
-    SET INSTRUCTIONS "Can't you tell which one is supposed to be you?"
+    SET INSTRUCTIONS "Tu ne vois pas lequel est censé être toi ?"
     SET CATEGORY "DRAWINGS"
 END
 
@@ -88,7 +88,7 @@ END
 
 REM : Find Shirt
 CLONE DEED "FindBase" "FindShirt"
-    SET INSTRUCTIONS "Find t-shirt" 
+    SET INSTRUCTIONS "Trouvez le tee-shirt" 
     SET CATEGORY "SHIRTS"
 END 
 
@@ -108,7 +108,7 @@ END
 
 REM : Find Animal
 CLONE DEED "FindBase" "FindAnimal"
-    SET INSTRUCTIONS "I need Mr. Clawface!" 
+    SET INSTRUCTIONS "Il me faut M. Griffu !" 
     SET CATEGORY "ANIMALS"
 END 
 
@@ -130,7 +130,7 @@ END
 
 REM : Find Noodle
 CLONE DEED "FindBase" "FindNoodle"
-    SET INSTRUCTIONS "Find preferred noodle" 
+    SET INSTRUCTIONS "Trouvez les pâtes préférées" 
     SET CATEGORY "NOODLE"
 END 
 
@@ -150,7 +150,7 @@ END
 
 REM : Find Keys
 CLONE DEED "FindBase" "FindKeys"
-    SET INSTRUCTIONS "Find your keys" 
+    SET INSTRUCTIONS "Trouvez vos clés" 
     SET CATEGORY "KEYS"
 END 
 
@@ -173,7 +173,7 @@ END
 
 REM : Find Tools
 CLONE DEED "FindBase" "FindTools"
-    SET INSTRUCTIONS "Search your toolbox" 
+    SET INSTRUCTIONS "Fouillez votre boîte à outils" 
     SET CATEGORY "TOOLS"
 END 
 
@@ -196,7 +196,7 @@ END
 
 REM : Find Birds
 CLONE DEED "FindBase" "FindBirds"
-    SET INSTRUCTIONS "Find the cool bird" 
+    SET INSTRUCTIONS "Trouvez l'oiseau trop cool" 
     SET CATEGORY "BIRDS"
 END 
 
@@ -217,7 +217,7 @@ END
 
 REM : Find Nice Shirt
 CLONE DEED "FindBase" "FindNiceShirt"
-    SET INSTRUCTIONS "Put on the nice top that fits well!" 
+    SET INSTRUCTIONS "Mettez le joli haut qui vous va bien !" 
     SET CATEGORY "NICE_SHIRT"
 END 
 
@@ -240,7 +240,7 @@ END
 
 REM : Find Poster 
 CLONE DEED "FindBase" "FindPoster"
-    SET INSTRUCTIONS "Which one of these is most rebellious" 
+    SET INSTRUCTIONS "Lequel est le plus rebelle ?" 
     SET CATEGORY "POSTER"
 END 
 
@@ -263,7 +263,7 @@ END
 
 REM : Find Club 
 CLONE DEED "FindBase" "FindClub"
-    SET INSTRUCTIONS "Find the right club in a bag full of clubs" 
+    SET INSTRUCTIONS "Trouvez le bon club dans un sac plein de clubs" 
     SET CATEGORY "CLUB"
 END 
 
@@ -286,7 +286,7 @@ END
 
 REM : Find Hat 
 CLONE DEED "FindBase" "FindHat"
-    SET INSTRUCTIONS "Find the fanciest hat" 
+    SET INSTRUCTIONS "Trouvez le chapeau le plus chic" 
     SET CATEGORY "HAT"
 END 
 
@@ -307,7 +307,7 @@ END
 
 REM : Find Book 
 CLONE DEED "FindBase" "FindBook"
-    SET INSTRUCTIONS "Find the right book" 
+    SET INSTRUCTIONS "Trouvez le bon livre" 
     SET CATEGORY "BOOK"
 END 
 
@@ -328,7 +328,7 @@ END
 
 REM : Find Shoes 
 CLONE DEED "FindBase" "FindShoes"
-    SET INSTRUCTIONS "Find the missing shoes" 
+    SET INSTRUCTIONS "Trouvez les chaussures perdues" 
     SET CATEGORY "SHOES"
 END 
 
@@ -349,7 +349,7 @@ END
 
 REM : Find Batteries
 CLONE DEED "FindBase" "FindBatteries"
-    SET INSTRUCTIONS "Find the right batteries" 
+    SET INSTRUCTIONS "Trouvez les bonnes piles" 
     SET CATEGORY "BATTERIES"
 END 
 
@@ -370,7 +370,7 @@ END
 
 REM : Find Earrings
 CLONE DEED "FindBase" "FindEarrings"
-    SET INSTRUCTIONS "Find the right earrings" 
+    SET INSTRUCTIONS "Trouvez les bonnes boucles d'oreilles" 
     SET CATEGORY "EARRINGS"
 END 
 
@@ -393,7 +393,7 @@ END
 
 REM : Find Controller
 CLONE DEED "FindBase" "FindController"
-    SET INSTRUCTIONS "Find the right game controller" 
+    SET INSTRUCTIONS "Trouvez la bonne manette" 
     SET CATEGORY "CONTROLLER"
 END 
 
@@ -415,7 +415,7 @@ END
 
 REM : Find the extra chair
 CLONE DEED "FindBase" "FindChair1"
-    SET INSTRUCTIONS "Company's coming. Find the extra chair."
+    SET INSTRUCTIONS "On a de la visite. Trouvez la chaise en plus."
     SET CATEGORY "CHAIRS"
 END
 
@@ -437,7 +437,7 @@ END
 
 REM : Find the Remote
 CLONE DEED "FindBase" "FindRemote1"
-    SET INSTRUCTIONS "Hurry! We're missing our shows"
+    SET INSTRUCTIONS "Vite ! On rate nos émissions"
     SET CATEGORY "REMOTES"
 END
 
@@ -459,7 +459,7 @@ END
 
 REM : Find light bulb
 CLONE DEED "FindBase" "FindLightBulb1"
-    SET INSTRUCTIONS "Hmm... which bulb do we need?"
+    SET INSTRUCTIONS "Hmm... il nous faut quelle ampoule ?"
     SET CATEGORY "LIGHT_BULBS"
 END
 
@@ -481,7 +481,7 @@ END
 
 REM : Find the aspirin
 CLONE DEED "FindBase" "FindAspirin1"
-    SET INSTRUCTIONS "Hmm... which one was it?"
+    SET INSTRUCTIONS "Hmm... c'était lequel déjà ?"
     SET CATEGORY "ASPRIN"
 END
 
@@ -503,7 +503,7 @@ END
 
 REM : Find credit card
 CLONE DEED "FindBase" "FindCreditCard1"
-    SET INSTRUCTIONS "Lotta junk in this wallet"
+    SET INSTRUCTIONS "Que de bazar dans ce portefeuille"
     SET CATEGORY "WALLET_CARDS"
 END
 
@@ -526,7 +526,7 @@ END
 
 REM : Find tie
 CLONE DEED "FindBase" "FindTie"
-    SET INSTRUCTIONS "Find the right tie"
+    SET INSTRUCTIONS "Trouvez la bonne cravate"
     SET CATEGORY "TIES"
 END
 
@@ -548,8 +548,8 @@ END
 
 REM : Gizmos Cappuccino
 CLONE DEED "Gizmos3" "GizmosCappuccino"
-    SET INSTRUCTIONS "Figure out the new cappuccino machine" 
-    SET NAME "Caffeine Machine"
+    SET INSTRUCTIONS "Apprenez à utiliser la nouvelle machine à cappuccino" 
+    SET NAME "Machine à caféine"
 END
 
 DEF TASK "GizmosCappuccino"
@@ -569,8 +569,8 @@ END
 
 REM : Gizmos Calculator
 CLONE DEED "Gizmos3" "GizmosCalculator"
-    SET INSTRUCTIONS "Math's not worth this." 
-    SET NAME "TX666 Graphing Calculator"
+    SET INSTRUCTIONS "Les maths n'en valent pas la peine." 
+    SET NAME "Calculatrice graphique TX666"
 END
 
 DEF TASK "GizmosCalculator"
@@ -592,8 +592,8 @@ END
 
 REM : Gizmos Security
 CLONE DEED "Gizmos3" "GizmosSecurity"
-    SET INSTRUCTIONS "Safe and secure! Hopefully!" 
-    SET NAME "Dwellsafe X2000"
+    SET INSTRUCTIONS "Sûr et sécurisé ! Normalement !" 
+    SET NAME "Habitasûr X2000"
 END
 
 DEF TASK "GizmosSecurity"
@@ -615,8 +615,8 @@ END
 
 REM : Gizmos Game
 CLONE DEED "Gizmos3" "GizmosGame"
-    SET INSTRUCTIONS "You're still an elite gamer!" 
-    SET NAME "Video Game"
+    SET INSTRUCTIONS "Vous êtes toujours un gamer d'élite !" 
+    SET NAME "Jeu vidéo"
 END
 
 
@@ -639,8 +639,8 @@ END
 
 REM : Gizmos Time Machine
 CLONE DEED "Gizmos3" "GizmosTimeMachine"
-    SET INSTRUCTIONS "Let's just tell them we saw dinosaurs or something." 
-    SET NAME "Time Machine"
+    SET INSTRUCTIONS "On n'a qu'à leur dire qu'on a vu des dinosaures ou un truc du genre." 
+    SET NAME "Machine à remonter le temps"
 END
 
 DEF TASK "GizmosTimeMachine"
@@ -662,8 +662,8 @@ END
 
 REM : Gizmos DJ
 CLONE DEED "Gizmos3" "GizmosDJ"
-    SET INSTRUCTIONS "Drop the beat!" 
-    SET NAME "Party DJ Controller"
+    SET INSTRUCTIONS "Balance le son !" 
+    SET NAME "Platine de DJ"
 END
 
 DEF TASK "GizmosDJ"
@@ -685,8 +685,8 @@ END
 
 REM : Gizmos ATM
 CLONE DEED "Gizmos3" "GizmosATM"
-    SET INSTRUCTIONS "Learn how to use the ATM" 
-    SET NAME "Cash Machine"
+    SET INSTRUCTIONS "Apprenez à utiliser le distributeur" 
+    SET NAME "Distributeur de billets"
 END
 
 DEF TASK "GizmosATM"
@@ -708,8 +708,8 @@ END
 
 REM : Gizmos Laundry
 CLONE DEED "Gizmos3" "GizmosLaundry"
-    SET INSTRUCTIONS "Turn on Washing Machine" 
-    SET NAME "Turbowash 3000"
+    SET INSTRUCTIONS "Allumez la machine à laver" 
+    SET NAME "Turbolav 3000"
 END
 
 DEF TASK "GizmosLaundry"
@@ -731,8 +731,8 @@ END
 
 REM : Gizmos Sprinkler
 CLONE DEED "Gizmos3" "GizmosSprinkler"
-    SET INSTRUCTIONS "Let's make sure not to flood the lawn again" 
-    SET NAME "Lawn-O-Matic Sprinkler"
+    SET INSTRUCTIONS "Faisons en sorte de ne pas inonder la pelouse cette fois" 
+    SET NAME "Arroseur Gazon-O-Matic"
 END
 
 DEF TASK "GizmosSprinkler"
@@ -752,8 +752,8 @@ END
 
 REM : Gizmos Air Conditioner
 CLONE DEED "Gizmos3" "GizmosAirConditioner"
-    SET INSTRUCTIONS "Set the air conditioner" 
-    SET NAME "Air Conditioner"
+    SET INSTRUCTIONS "Réglez la clim" 
+    SET NAME "Climatiseur"
 END
 
 DEF TASK "GizmosAirConditioner"
@@ -773,8 +773,8 @@ END
 
 REM : Gizmos Massage Chair 
 CLONE DEED "Gizmos3" "GizmosMassageChair"
-    SET INSTRUCTIONS "Program the massage chair" 
-    SET NAME "Massage Chair"
+    SET INSTRUCTIONS "Programmez le fauteuil de massage" 
+    SET NAME "Fauteuil de massage"
 END
 
 DEF TASK "GizmosMassageChair"
@@ -794,8 +794,8 @@ END
 
 REM : Gizmos Preheat
 CLONE DEED "Gizmos3" "GizmosPreheat"
-    SET INSTRUCTIONS "Preheat the oven" 
-    SET NAME "Oven"
+    SET INSTRUCTIONS "Préchauffez le four" 
+    SET NAME "Four"
 END
 
 DEF TASK "GizmosPreheat"
@@ -817,8 +817,8 @@ END
 
 REM : Gizmos Microwave 
 CLONE DEED "Gizmos3" "GizmosMicrowave"
-    SET INSTRUCTIONS "Microwave chicken nuggets" 
-    SET NAME "Microwave"
+    SET INSTRUCTIONS "Mettez des nuggets au micro-ondes" 
+    SET NAME "Micro-ondes"
 END
 
 DEF TASK "GizmosMicrowave"
@@ -839,8 +839,8 @@ END
 
 REM : Gizmos Reboot
 CLONE DEED "Gizmos3" "GizmosReboot"
-    SET INSTRUCTIONS "Reboot the computer" 
-    SET NAME "Computer"
+    SET INSTRUCTIONS "Redémarrez l'ordinateur" 
+    SET NAME "Ordinateur"
 END
 
 DEF TASK "GizmosReboot"
@@ -1204,8 +1204,8 @@ END
 REM : Adjust TV Brightness
 
 CLONE DEED "Gizmos3" "TVBrightness1"
-    SET INSTRUCTIONS "Select screen display options" 
-    SET NAME "Display Options"
+    SET INSTRUCTIONS "Choisissez les options d'affichage de l'écran" 
+    SET NAME "Options d'affichage"
 END
 
 CLONE DEED "InstructionsBase" "TVBrightness2"
@@ -1446,8 +1446,8 @@ END
 REM : Open the demonic puzzle box
 
 CLONE DEED "Gizmos3" "DemonicPuzzle1"
-    SET INSTRUCTIONS "Solve the demonic puzzle box" 
-    SET NAME "Demonic Puzzle Box"
+    SET INSTRUCTIONS "Résolvez la boîte à énigme démoniaque" 
+    SET NAME "Boîte à énigme démoniaque"
 END
 
 CLONE DEED "InstructionsBase" "DemonicPuzzle2"
@@ -1479,7 +1479,7 @@ END
 
 REM : What was that one guy's name again?
 CLONE DEED "TextBase" "TextGuyName1"
-    SET INSTRUCTIONS "Remember that one guy's name"
+    SET INSTRUCTIONS "Retenez le nom de ce type"
     SET CATEGORY "NAME"
 END
 
@@ -1501,7 +1501,7 @@ END
 
 REM : Study for Spelling Test
 CLONE DEED "TextBase" "TextSpellingTest1"
-    SET INSTRUCTIONS "Study for the spelling test"
+    SET INSTRUCTIONS "Révisez la dictée"
     SET CATEGORY "SPELLING"
 END
 
@@ -1750,7 +1750,7 @@ END
 
 REM : Travel Kid's friend
 CLONE DEED "TravelCategory" "TravelKidFriendStep"
-    SET INSTRUCTIONS "Drive to kid's jerk friend's house"
+    SET INSTRUCTIONS "Conduisez chez l'ami pénible de l'enfant"
     SET CATEGORY "RESIDENCE"
 END
 
@@ -1772,7 +1772,7 @@ END
 
 REM : Travel After School Activity
 CLONE DEED "TravelCategory" "TravelActivityStep"
-    SET INSTRUCTIONS "Drive to after-school activity"
+    SET INSTRUCTIONS "Conduisez à l'activité extrascolaire"
     SET CATEGORY "ACTIVITY"
 END
 
@@ -1794,7 +1794,7 @@ END
 
 REM : Travel Errand
 CLONE DEED "TravelCategory" "TravelErrandStep"
-    SET INSTRUCTIONS "Go run some errands"
+    SET INSTRUCTIONS "Allez faire quelques courses"
     SET CATEGORY "ERRAND"
 END
 
@@ -1816,7 +1816,7 @@ END
 
 REM : Pick up dry cleaning
 CLONE DEED "TravelBase" "TravelDryCleaning1"
-    SET INSTRUCTIONS "Drive to Shirt-Outta-Luck Dry Cleaners"
+    SET INSTRUCTIONS "Conduisez au pressing Pressé Comme un Citron"
     SET CONTENT_ID "SHIRT-OUTTA-"
 END
 
@@ -1838,7 +1838,7 @@ END
 
 REM : Travel Barber
 CLONE DEED "TravelBase" "TravelBarber"
-    SET INSTRUCTIONS "Drive to the stylist"
+    SET INSTRUCTIONS "Conduisez chez le coiffeur"
     SET CATEGORY "BARBER"
 END
 
@@ -1860,7 +1860,7 @@ END
 
 REM : Travel Ice Cream
 CLONE DEED "TravelBase" "TravelIceCream"
-    SET INSTRUCTIONS "Drive to All-Is-Frost Ice Cream"
+    SET INSTRUCTIONS "Conduisez au glacier Tout Givré"
     SET CONTENT_ID "ALL-IS-FROST"
 END
 
@@ -1882,7 +1882,7 @@ END
 
 REM : Travel License
 CLONE DEED "TravelBase" "TravelLicense"
-    SET INSTRUCTIONS "Show off your new driver's license to your crush"
+    SET INSTRUCTIONS "Montrez votre nouveau permis à votre crush"
     SET CATEGORY "RESIDENCE"
 END
 
@@ -1904,7 +1904,7 @@ END
 
 REM : Travel Park
 CLONE DEED "TravelBase" "TravelPark"
-    SET INSTRUCTIONS "Go to the park and pick a fight with some geese"
+    SET INSTRUCTIONS "Allez au parc chercher la bagarre avec des oies"
     SET CATEGORY "PARK"
 END
 
@@ -1926,7 +1926,7 @@ END
 
 REM : Travel Gift
 CLONE DEED "TravelBase" "TravelGift"
-    SET INSTRUCTIONS "Return unwanted gift"
+    SET INSTRUCTIONS "Rendez le cadeau dont personne ne veut"
     SET CATEGORY "SHOPPING"
 END
 
@@ -1948,7 +1948,7 @@ END
 
 REM : Travel Anniversary
 CLONE DEED "TravelBase" "TravelAnniversary"
-    SET INSTRUCTIONS "Get a last-minute anniversary present"
+    SET INSTRUCTIONS "Trouvez un cadeau d'anniversaire de mariage de dernière minute"
     SET CATEGORY "SHOPPING"
 END
 
@@ -1970,7 +1970,7 @@ END
 
 REM : Travel Toy
 CLONE DEED "TravelBase" "TravelToy"
-    SET INSTRUCTIONS "Drive to We 'R Toys"
+    SET INSTRUCTIONS "Conduisez chez Jouets 'R' Nous"
     SET CONTENT_ID "WE_R_TOYS"
 END
 
@@ -1992,7 +1992,7 @@ END
 
 REM : Travel Bank
 CLONE DEED "TravelBase" "TravelBank"
-    SET INSTRUCTIONS "Welcome to financial responsibility"
+    SET INSTRUCTIONS "Bienvenue dans le monde des responsabilités financières"
     SET CONTENT_ID "RIVERS_BANK"
 END
 
@@ -2014,7 +2014,7 @@ END
 
 REM : Travel Pizza
 CLONE DEED "TravelBase" "TravelPizza"
-    SET INSTRUCTIONS "Drive to Pepper-Phonies"
+    SET INSTRUCTIONS "Conduisez chez Pizza Végé'Teuf"
     SET CONTENT_ID "PEPPER-VEGAN"
 END
 
@@ -2036,7 +2036,7 @@ END
 
 REM : Travel Sleepover
 CLONE DEED "TravelBase" "TravelSleepover"
-    SET INSTRUCTIONS "Get dropped off at Amy's house"
+    SET INSTRUCTIONS "Faites-vous déposer chez Amy"
     SET CONTENT_ID "AMELIA_SMELT"
 END
 
@@ -2060,7 +2060,7 @@ END
 
 REM : Travel TP
 CLONE DEED "TravelBase" "TravelTP"
-    SET INSTRUCTIONS "We're Out of Toilet Paper"
+    SET INSTRUCTIONS "On n'a plus de papier toilette"
     SET CATEGORY "GROCERY"
 END
 
@@ -2084,7 +2084,7 @@ END
 
 REM : Travel HOA 
 CLONE DEED "TravelBase" "TravelHOA"
-    SET INSTRUCTIONS "Take HOA check to post office"
+    SET INSTRUCTIONS "Apportez le chèque de l'HOA à la poste"
     SET CATEGORY "POSTOFFICE"
 END
 
@@ -2106,7 +2106,7 @@ END
 
 REM : Travel Delivery
 CLONE DEED "TravelBase" "TravelDelivery"
-    SET INSTRUCTIONS "Newspaper delivery route"
+    SET INSTRUCTIONS "Tournée de livraison des journaux"
     SET CATEGORY "RESIDENCE"
 END
 
@@ -2128,7 +2128,7 @@ END
 
 REM : Travel Gas
 CLONE DEED "TravelBase" "TravelGas"
-    SET INSTRUCTIONS "Get gas for the family car"
+    SET INSTRUCTIONS "Faites le plein de la voiture familiale"
     SET CONTENT_ID "GAS_N_SUSHI"
 END
 
@@ -2150,7 +2150,7 @@ END
 
 REM : Travel Ennui
 CLONE DEED "TravelBase" "TravelEnnui"
-    SET INSTRUCTIONS "Relieve your ennui with frivolous entertainment"
+    SET INSTRUCTIONS "Chassez votre ennui avec un divertissement futile"
     SET CATEGORY "ENTERTAINMENT"
 END
 
@@ -2172,7 +2172,7 @@ END
 
 REM : Find recalled toy
 CLONE DEED "FindCategory" "FindToyRecalled"
-    SET INSTRUCTIONS "Find toy that's been recalled"
+    SET INSTRUCTIONS "Trouvez le jouet rappelé par le fabricant"
     SET CATEGORY "TOYS"
 END
 
@@ -2192,7 +2192,7 @@ END
 
 REM : Ew! Find the backpack you left an egg sandwich in last week (find backpack) 
 CLONE DEED "FindCategory" "FindEggBag"
-    SET INSTRUCTIONS "Find the gross bag"
+    SET INSTRUCTIONS "Trouvez le sac dégoûtant"
     SET CATEGORY "BAGS"
 END
 
@@ -2212,7 +2212,7 @@ END
 
 REM : Find that gift card you got for Christmas from Mr. Big's Big Box Box o' Big Boxes (Find credit card repurposed)
 CLONE DEED "FindCategory" "FindGiftCard"
-    SET INSTRUCTIONS "Find the gift card"
+    SET INSTRUCTIONS "Trouvez la carte cadeau"
     SET CATEGORY "WALLET_CARDS"
 END
 
@@ -2232,7 +2232,7 @@ END
 
 REM : Find the boring book that will put Parent to sleep immediately (Find book)
 CLONE DEED "FindCategory" "FindBoringBook"
-    SET INSTRUCTIONS "Find the boring book"
+    SET INSTRUCTIONS "Trouvez le livre ennuyeux"
     SET CATEGORY "BOOK"
 END
 
@@ -2254,7 +2254,7 @@ END
 
 REM : Find the best shoe for squashing that big bug (Find the most solid shoe)
 CLONE DEED "FindCategory" "FindBugShoe"
-    SET INSTRUCTIONS "Find bug-squashing shoe"
+    SET INSTRUCTIONS "Trouvez la chaussure pour écraser l'insecte"
     SET CATEGORY "SHOES"
 END
 
@@ -2275,7 +2275,7 @@ END
 
 REM : Find the best dry pasta for your weird little art project (Find noodle)
 CLONE DEED "FindCategory" "FindArtNoodle"
-    SET INSTRUCTIONS "Find the right pasta"
+    SET INSTRUCTIONS "Trouvez les bonnes pâtes"
     SET CATEGORY "NOODLE"
 END
 
@@ -2296,7 +2296,7 @@ END
 
 REM : Whoops, lost the key to the handcuffs. Don't ask why we were using handcuffs, just find the key, will you? (Find key)
 CLONE DEED "FindCategory" "FindHandcuffKeys"
-    SET INSTRUCTIONS "Find the handcuff keys"
+    SET INSTRUCTIONS "Trouvez les clés des menottes"
     SET CATEGORY "KEYS"
 END
 
@@ -2318,7 +2318,7 @@ END
 
 REM : Find the batteries you took out of that annoying toy (Find batteries)
 CLONE DEED "FindCategory" "FindToyBatteries"
-    SET INSTRUCTIONS "Find the annoying toy's batteries"
+    SET INSTRUCTIONS "Trouvez les piles du jouet énervant"
     SET CATEGORY "BATTERIES"
 END
 
@@ -2339,7 +2339,7 @@ END
 
 REM : Find your lucky marble (Find marble)
 CLONE DEED "FindCategory" "FindLuckyMarble"
-    SET INSTRUCTIONS "Find the lucky marble"
+    SET INSTRUCTIONS "Trouvez la bille porte-bonheur"
     SET CATEGORY "MARBLES"
 END
 
@@ -2360,7 +2360,7 @@ END
 
 REM : Which pasta should you make for the school potluck? (find pasta)
 CLONE DEED "FindCategory" "FindPotluckNoodle"
-    SET INSTRUCTIONS "Find the right noodle"
+    SET INSTRUCTIONS "Trouvez les bonnes pâtes"
     SET CATEGORY "NOODLE"
 END
 
@@ -2380,7 +2380,7 @@ END
 
 REM : Decide which old book you'll use to prop up a wobbly table (find book)
 CLONE DEED "FindCategory" "FindPropUpBook"
-    SET INSTRUCTIONS "Find the book"
+    SET INSTRUCTIONS "Trouvez le livre"
     SET CATEGORY "BOOK"
 END
 
@@ -2401,7 +2401,7 @@ END
 
 REM : You have to reach a high shelf. Which chair is strong enough to support your weight? (find chair)
 CLONE DEED "FindCategory" "FindSturdyChair"
-    SET INSTRUCTIONS "Find sturdy chair"
+    SET INSTRUCTIONS "Trouvez une chaise solide"
     SET CATEGORY "CHAIRS"
 END
 
@@ -2421,7 +2421,7 @@ END
 
 REM : Search for wallet
 CLONE DEED "SearchID" "SearchWallet"
-    SET INSTRUCTIONS "Search for parent's wallet"
+    SET INSTRUCTIONS "Cherchez le portefeuille de votre parent"
     SET CONTENT_ID "WALLET"
 END
 
@@ -2439,7 +2439,7 @@ END
 
 REM : Search for lip balm
 CLONE DEED "SearchID" "SearchLipBalm"
-    SET INSTRUCTIONS "Search for lost lip balm"
+    SET INSTRUCTIONS "Cherchez le baume à lèvres perdu"
     SET CONTENT_ID "LIPBALM"
 END
 
@@ -2457,7 +2457,7 @@ END
 
 REM : Search for insoles
 CLONE DEED "SearchID" "SearchInsoles"
-    SET INSTRUCTIONS "Search for parent's orthotic insoles"
+    SET INSTRUCTIONS "Cherchez les semelles orthopédiques de votre parent"
     SET CONTENT_ID "INSOLES"
 END
 
@@ -2475,7 +2475,7 @@ END
 
 REM : Search for promise ring
 CLONE DEED "SearchID" "SearchPromiseRing"
-    SET INSTRUCTIONS "Search for teen's promise ring"
+    SET INSTRUCTIONS "Cherchez la bague de promesse de l'ado"
     SET CONTENT_ID "PROMISERING"
 END
 
@@ -2493,7 +2493,7 @@ END
 
 REM : Search for birthday candles
 CLONE DEED "SearchID" "SearchBirthdayCandles"
-    SET INSTRUCTIONS "Search for birthday candles"
+    SET INSTRUCTIONS "Cherchez les bougies d'anniversaire"
     SET CONTENT_ID "CANDLES"
 END
 
@@ -2511,7 +2511,7 @@ END
 
 REM : Search for lucky rabbit's foot
 CLONE DEED "SearchID" "SearchRabbitFoot"
-    SET INSTRUCTIONS "Search for lucky rabbit's foot"
+    SET INSTRUCTIONS "Cherchez la patte de lapin porte-bonheur"
     SET CONTENT_ID "RABBITFOOT"
 END
 
@@ -2529,7 +2529,7 @@ END
 
 REM : Search for driver's license
 CLONE DEED "SearchID" "SearchDriversLicense"
-    SET INSTRUCTIONS "Search for driver's license"
+    SET INSTRUCTIONS "Cherchez le permis de conduire"
     SET CONTENT_ID "DRIVERSLICENSE"
 END
 
@@ -2547,7 +2547,7 @@ END
 
 REM : Search for student ID
 CLONE DEED "SearchID" "SearchStudentID"
-    SET INSTRUCTIONS "Search for student ID"
+    SET INSTRUCTIONS "Cherchez la carte d'étudiant"
     SET CONTENT_ID "STUDENTID"
 END
 
@@ -2566,7 +2566,7 @@ END
 
 REM : Search for hair tie
 CLONE DEED "SearchID" "SearchHairTie"
-    SET INSTRUCTIONS "Search for hair tie"
+    SET INSTRUCTIONS "Cherchez l'élastique à cheveux"
     SET CONTENT_ID "HAIRTIE"
 END
 
@@ -2584,7 +2584,7 @@ END
 
 REM : Search for lost baseball
 CLONE DEED "SearchID" "SearchBaseball"
-    SET INSTRUCTIONS "Search for lost baseball"
+    SET INSTRUCTIONS "Cherchez la balle de baseball perdue"
     SET CONTENT_ID "BASEBALL"
 END
 
@@ -2602,7 +2602,7 @@ END
 
 REM : Search for Grampa's dentures
 CLONE DEED "SearchID" "SearchDentures"
-    SET INSTRUCTIONS "Search for Grampa's dentures"
+    SET INSTRUCTIONS "Cherchez le dentier de papy"
     SET CONTENT_ID "DENTURES"
 END
 
@@ -2620,7 +2620,7 @@ END
 
 REM : Search for beeping
 CLONE DEED "SearchID" "SearchBeeping"
-    SET INSTRUCTIONS "Search for whatever's making that beeping noise"
+    SET INSTRUCTIONS "Cherchez ce qui fait ce bip"
     SET CONTENT_ID "BEEPING"
 END
 
@@ -2638,7 +2638,7 @@ END
 
 REM : Search for ink cartridge
 CLONE DEED "SearchID" "SearchInkCartridge"
-    SET INSTRUCTIONS "Search for cyan ink cartridge"
+    SET INSTRUCTIONS "Cherchez la cartouche d'encre cyan"
     SET CONTENT_ID "INKCARTRIDGE"
 END
 
@@ -2656,7 +2656,7 @@ END
 
 REM : Search for glass eye
 CLONE DEED "SearchID" "SearchGlassEye"
-    SET INSTRUCTIONS "Search for Grandma's glass eye"
+    SET INSTRUCTIONS "Cherchez l'œil de verre de mamie"
     SET CONTENT_ID "GLASSEYE"
 END
 
@@ -2674,7 +2674,7 @@ END
 
 REM : Search word jumble
 CLONE DEED "SearchID" "SearchWordJumble"
-    SET INSTRUCTIONS "Search for the word elephant in this word jumble"
+    SET INSTRUCTIONS "Cherchez le mot éléphant dans ce mélimélo de lettres"
     SET CONTENT_ID "WORDJUMBLE"
 END
 
@@ -2692,7 +2692,7 @@ END
 
 REM : Search for thumbtack
 CLONE DEED "SearchID" "SearchThumbTack"
-    SET INSTRUCTIONS "Search for dropped thumbtack"
+    SET INSTRUCTIONS "Cherchez la punaise tombée par terre"
     SET CONTENT_ID "THUMBTACK"
 END
 
@@ -2710,7 +2710,7 @@ END
 
 REM : Search for state quarter collection
 CLONE DEED "SearchID" "SearchQuarters"
-    SET INSTRUCTIONS "Search for state quarter collection"
+    SET INSTRUCTIONS "Cherchez la collection de pièces de 2 euros commémoratives"
     SET CONTENT_ID "QUARTERS"
 END
 
@@ -2728,7 +2728,7 @@ END
 
 REM : Search for the thingy we got to put on the keys so we wouldn't lose them
 CLONE DEED "SearchID" "SearchThingy"
-    SET INSTRUCTIONS "Search for the thingy we got to put on the keys so we wouldn't lose them"
+    SET INSTRUCTIONS "Cherchez le machin qu'on a acheté pour accrocher aux clés pour ne plus les perdre"
     SET CONTENT_ID "THINGY"
 END
 
@@ -2746,7 +2746,7 @@ END
 
 REM : Search for the 6th DVD from the special edition box set of "Time Mime"
 CLONE DEED "SearchID" "SearchTimeMime"
-    SET INSTRUCTIONS "Search for the 6th DVD from the special edition box set of 'Time Mime'"
+    SET INSTRUCTIONS "Cherchez le 6e DVD du coffret collector de « Time Mime »"
     SET CONTENT_ID "TIMEMIME"
 END
 
@@ -2764,7 +2764,7 @@ END
 
 REM : Search for embarrassing motivational note (it is VERY embarrassing!)
 CLONE DEED "SearchID" "SearchMotivationalNote"
-    SET INSTRUCTIONS "Search for embarrassing motivational note (it is VERY embarrassing!)"
+    SET INSTRUCTIONS "Cherchez le mot de motivation gênant (TRÈS gênant !)"
     SET CONTENT_ID "MOTIVATIONALNOTE"
 END
 
@@ -2782,7 +2782,7 @@ END
 
 REM : Search for a place to bury the ruined salad
 CLONE DEED "SearchID" "SearchRuinedSalad"
-    SET INSTRUCTIONS "Search for a place to bury the ruined salad"
+    SET INSTRUCTIONS "Cherchez un endroit où enterrer la salade ratée"
     SET CONTENT_ID "RUINEDSALAD"
 END
 
@@ -2800,7 +2800,7 @@ END
 
 REM : Travel groceries
 CLONE DEED "TravelCategory" "TravelGrocery"
-    SET INSTRUCTIONS "Go pick up groceries"
+    SET INSTRUCTIONS "Allez faire les courses"
     SET CATEGORY "GROCERY"
 END
 

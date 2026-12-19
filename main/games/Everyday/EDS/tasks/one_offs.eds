@@ -53,7 +53,7 @@ END
 
 DEF TASK "EatBreakfast"
     SET DURATION <5H>
-    SET NAME "Prener le petit-déjeuner avec tout le monde"
+    SET NAME "Prendre le petit-déjeuner avec tout le monde"
     SET THEME "FAMILY_TASK"
     SET CATEGORY "ULTRA"
 

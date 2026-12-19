@@ -1,24 +1,24 @@
 REM : Get in a social media fight
 
 CLONE DEED "SwipeBase" "SocialMediaFight1"
-    SET INSTRUCTIONS "Mr. Scram is disagreeing with you on YellBook! Scroll through the rant."
+    SET INSTRUCTIONS "M. Scram n'est pas d'accord avec vous sur YellBook ! Faites défiler son pavé."
     SET DIRECTION "UP,UP,UP"
 END
 
 CLONE DEED "QuickTap5" "SocialMediaFight2"
-    SET INSTRUCTIONS "Furiously type your response!"
+    SET INSTRUCTIONS "Tapez votre réponse avec rage !"
 END
 
 CLONE DEED "Hold5" "SocialMediaFight3"
-    SET INSTRUCTIONS "Attempt to be the bigger person"
+    SET INSTRUCTIONS "Essayez d'être le plus raisonnable"
 END
 
 CLONE DEED "Tap1" "SocialMediaFight4"
-    SET INSTRUCTIONS "Just kidding, post it everywhere"
+    SET INSTRUCTIONS "Je rigole, publiez-la partout"
 END
 
 DEF TASK "SocialMediaFight"
-    SET NAME "Get in a social media fight"
+    SET NAME "Se lancer dans une dispute sur les réseaux sociaux"
     SET CAPTAIN "MATURE"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -42,36 +42,36 @@ END
 REM : Take a nap
 
 CLONE DEED "SwipeDown" "TakeNap1"
-    SET INSTRUCTIONS "Close your eyes"
+    SET INSTRUCTIONS "Fermez les yeux"
 END
 
 CLONE DEED "Tap1" "TakeNap2"
-    SET INSTRUCTIONS "Stage One sleep"
+    SET INSTRUCTIONS "Sommeil, phase un"
 END
 
 CLONE DEED "Tap1" "TakeNap3"
-    SET INSTRUCTIONS "Stage Two sleep"
+    SET INSTRUCTIONS "Sommeil, phase deux"
 END
 
 CLONE DEED "Tap1" "TakeNap4"
-    SET INSTRUCTIONS "Stage Three sleep"
+    SET INSTRUCTIONS "Sommeil, phase trois"
 END
 
 CLONE DEED "Tap1" "TakeNap5"
-    SET INSTRUCTIONS "Ahhh, REM sleep at last"
+    SET INSTRUCTIONS "Ahhh, enfin le sommeil paradoxal"
 END
 
 CLONE DEED "HoldBase" "TakeNap6"
     SET DURATION 5S
-    SET INSTRUCTIONS "Vivid dream of a moose attacking your family"
+    SET INSTRUCTIONS "Vous rêvez qu'un élan attaque votre famille"
 END
 
 CLONE DEED "SwipeUp" "TakeNap7"
-    SET INSTRUCTIONS "Open eyes in panic"
+    SET INSTRUCTIONS "Ouvrez les yeux, paniqué"
 END
 
 DEF TASK "TakeNap"
-    SET NAME "Take a nap"
+    SET NAME "Faire une sieste"
     SET CAPTAIN "MATURE"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
@@ -100,27 +100,27 @@ END
 REM : Use your phone on the toilet
 
 CLONE DEED "SwipeDown" "ToiletPhone1"
-    SET INSTRUCTIONS "Sit on the porcelain throne"
+    SET INSTRUCTIONS "Asseyez-vous sur le trône de porcelaine"
 END
 
 CLONE DEED "Tap1" "ToiletPhone2"
-    SET INSTRUCTIONS "Open a social media app"
+    SET INSTRUCTIONS "Ouvrez un réseau social"
 END
 
 CLONE DEED "SwipeUp" "ToiletPhone3"
-    SET INSTRUCTIONS "Browse your timeline"
+    SET INSTRUCTIONS "Faites défiler votre fil"
 END
 
 CLONE DEED "QuickTap3" "ToiletPhone4"
-    SET INSTRUCTIONS "Post a comment"
+    SET INSTRUCTIONS "Postez un commentaire"
 END
 
 CLONE DEED "Nothing5" "ToiletPhone5"
-    SET INSTRUCTIONS "Ignore the frantic banging on the door"
+    SET INSTRUCTIONS "Ignorez les coups paniqués à la porte"
 END
 
 DEF TASK "ToiletPhone"
-    SET NAME "Use your phone on the toilet"
+    SET NAME "Utiliser son téléphone aux toilettes"
     SET CAPTAIN "MATURE"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"

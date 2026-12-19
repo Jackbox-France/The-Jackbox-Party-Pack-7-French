@@ -1,6 +1,6 @@
-MAIN(Pizza): Ici Pepper-Phonies Vegan Pizza. Quelle est votre commande ?
+MAIN(Pizza): Ici Pizza Végé'Teuf. Quelle est votre commande ?
 -WHEAT-> Champignons et boulettes de blé
--CANADIAN-> Sirop d'hérable
+-CANADIAN-> Sirop d'érable
 -CHEESE-> Quatre fromage
 -GROUNDBEET-> Betterave moulue
 

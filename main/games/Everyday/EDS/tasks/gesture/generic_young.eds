@@ -1,7 +1,7 @@
 REM : Take Out Trash
 
 CLONE DEED "Tap2" "CrushBags"
-    SET INSTRUCTIONS "Ecrasez les sacs"
+    SET INSTRUCTIONS "Écrasez les sacs"
 END
 
 CLONE DEED "SwipeDown" "Squash"

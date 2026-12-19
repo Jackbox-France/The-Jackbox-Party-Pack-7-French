@@ -214,7 +214,7 @@ END
 
 REM : Call student's parents
 CLONE DEED "DialogID" "CallExParents"
-    SET INSTRUCTIONS "Appelez 'Exchange student's parents'"
+    SET INSTRUCTIONS "Appelez les parents de l'élève étranger"
     SET CONTENT_ID "EXCHANGESTUDENT_PARENT"
 END
 

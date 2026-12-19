@@ -1,6 +1,6 @@
 DEF DEED "TravelBase"
     SET MECHANIC_ID "TRAVEL"
-    SET INSTRUCTIONS "Travel"
+    SET INSTRUCTIONS "Déplacez-vous"
 END
 
 CLONE DEED "TravelBase" "TravelCategory"

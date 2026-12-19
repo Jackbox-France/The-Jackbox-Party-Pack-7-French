@@ -1,10 +1,10 @@
-MAIN(Producer): Oui?
+MAIN(Producteur): Oui?
 -NORMAL-> Je voudrais solennellement demander une seconde audition.
--CRAZY-> Uh this is the director. I think we should reconsider that attractive devil for 'Cop #2'!
+-CRAZY-> Euh, ici le réalisateur. Je pense qu'on devrait reconsidérer ce séduisant démon pour « Flic n°2 » !
 -CRAZY-> JE SUIS 'POLICIER #2'! JE VIS ET RESPIRE COMME 'POLICIER N°2'!
 
-NORMAL(Producer): Je n'ai aucune idée de qui c'est. Au revoir.
+NORMAL(Producteur): Je n'ai aucune idée de qui c'est. Au revoir.
 -SUCCESS-> Si elle ne se souvient pas de moi, alors j'ai encore une chance !
 
-CRAZY(Producer): Supprimez ce numéro.
+CRAZY(Producteur): Supprimez ce numéro.
 -SUCCESS-> Je n'ai pas entendu 'non'!

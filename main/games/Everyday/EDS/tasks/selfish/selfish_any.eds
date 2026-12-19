@@ -13,7 +13,7 @@ CLONE DEED "Nothing5" "CoolFridgeStep3"
 END
 
 DEF TASK "CoolFridge"
-    SET NAME "Se raffraichir devant le frigo"
+    SET NAME "Se rafraîchir devant le frigo"
     SET THEME "SELFISH"
     SET CATEGORY "SELFISH"
     SET CANCELER "SelfishCanceler"

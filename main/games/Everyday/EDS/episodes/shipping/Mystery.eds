@@ -83,7 +83,7 @@ END
 REM : Set up ghost hutner equipment
 CLONE DEED "Gizmos3" "GhostHunterEquip"
     SET INSTRUCTIONS "Mettez en place l'équipement"
-    SET NAME "Spectral Locator"
+    SET NAME "Localisateur spectral"
 END
 
 DEF TASK "GhostHunterEquip"

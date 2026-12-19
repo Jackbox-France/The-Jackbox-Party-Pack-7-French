@@ -303,7 +303,7 @@ CLONE DEED "ScrubMedium" "Sunscreen1"
 END
 
 CLONE DEED "Hold2" "Sunscreen2"
-    SET INSTRUCTIONS "Flex!"
+    SET INSTRUCTIONS "Contractez !"
 END
 
 CLONE DEED "Nothing2" "Sunscreen3"
@@ -311,7 +311,7 @@ CLONE DEED "Nothing2" "Sunscreen3"
 END
 
 CLONE DEED "Hold2" "Sunscreen4"
-    SET INSTRUCTIONS "Flex!!!"
+    SET INSTRUCTIONS "Contractez !!!"
 END
 
 DEF TASK "Sunscreen"

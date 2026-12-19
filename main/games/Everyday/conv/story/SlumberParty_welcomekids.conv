@@ -1,18 +1,18 @@
-MAIN(Kids): On fait quoi ce soir ?!!!
+MAIN(Enfants): On fait quoi ce soir ?!!!
 -NOTHING-> Rien. Allez au lit!
 -SNACKS-> Concours de mangeurs de snacks
 -HAIR-> Maquillages et coupes de cheveux amateurs
 -MATCHES-> Qui a des allumettes!?
 
 
-NOTHING(Kids): Cassons des trucs !
+NOTHING(Enfants): Cassons des trucs !
 -SUCCESS-> ...on a peut-être besoin d'activités
 
-SNACKS(Kids): YAAYYY!!!!
+SNACKS(Enfants): OUAAAIS !!!!
 -SUCCESS-> Direction la cuisine!
 
-HAIR(Kids): YAAYYY!!!
+HAIR(Enfants): OUAAAIS !!!
 -SUCCESS-> Posons des serviettes!
 
-MATCHES(Kids): Tout le monde en a!!!
+MATCHES(Enfants): Tout le monde en a!!!
 -SUCCESS-> Direction la cachette secrète des feux d'artifice!

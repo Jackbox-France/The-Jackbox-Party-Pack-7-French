@@ -190,7 +190,7 @@ END
 REM : Run kitchen floor cleaner
 CLONE DEED "Gizmos3" "FloorCleaner"
     SET INSTRUCTIONS "Nettoyez le sol de la cuisine"
-    SET NAME "Floor Cleaner"
+    SET NAME "Nettoyeur de sol"
 END
 
 DEF TASK "FloorCleaner"

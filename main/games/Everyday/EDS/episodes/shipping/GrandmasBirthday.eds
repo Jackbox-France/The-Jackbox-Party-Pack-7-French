@@ -109,7 +109,7 @@ END
 REM : Call Friend
 
 CLONE DEED "PhoneID" "CallHecuba"
-    SET INSTRUCTIONS "Appelez Aunt Hecuba"
+    SET INSTRUCTIONS "Appelez Tante Hécube"
     SET CONTENT_ID "HECUBA"
 END
 
