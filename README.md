@@ -9,7 +9,7 @@ Ce repository contient les traductions de la communauté française pour le jeu 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | Quiplash 3  | ❌ | ❌ | ❌ | ❌ | ❌ | |
 | The Devils and the Details  | ✅ | ✅ | ✅ | ✅ | ✅ (IA) | [Alexis](https://github.com/AlexisL61) (Voix, textes, Fichiers internes, Site internet), MisterShaokahn (Textes), Pachat (Textes) |
-| Talking Points  | ✅ | ❌ | ❌ | ❌ | ❌ | [Alexis](https://github.com/AlexisL61) |
+| Talking Points  | ✅ | ❌ | ✅ | ❌ | ❌ | [Alexis](https://github.com/AlexisL61) |
 | Champ'd Up  | ✅ | ✅ | ✅ | ❌ | ❌ | CubicOtter |
 | Blather Round | ❌ | ❌ | ❌ | ❌ | ❌ | |
 
