@@ -8,7 +8,8 @@
   {
    "t": "A",
    "v": "contest",
-   "n": "ContestAudio"
+   "n": "ContestAudio",
+   "s": "Le Champion du Soft Rock"
   },
   {
    "t": "S",
@@ -28,7 +29,8 @@
   {
    "t": "A",
    "v": "response",
-   "n": "ResponseAudio"
+   "n": "ResponseAudio",
+   "s": "J'appelle ce mouvement le Fleetwood Smack !"
   },
   {
    "t": "S",

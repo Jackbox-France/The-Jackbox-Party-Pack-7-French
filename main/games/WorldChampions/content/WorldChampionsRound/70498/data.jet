@@ -8,7 +8,8 @@
   {
    "t": "A",
    "v": "contest",
-   "n": "ContestAudio"
+   "n": "ContestAudio",
+   "s": "Le Champion des Motels Bon Marché"
   },
   {
    "t": "S",
@@ -28,7 +29,8 @@
   {
    "t": "A",
    "v": "response",
-   "n": "ResponseAudio"
+   "n": "ResponseAudio",
+   "s": "Vous ne voulez pas voir ça sous une lumière noire !"
   },
   {
    "t": "S",

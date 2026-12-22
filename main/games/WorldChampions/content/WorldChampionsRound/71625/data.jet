@@ -8,7 +8,8 @@
   {
    "t": "A",
    "v": "contest",
-   "n": "ContestAudio"
+   "n": "ContestAudio",
+   "s": "Le Champion de Repousser les limites"
   },
   {
    "t": "S",
@@ -28,7 +29,8 @@
   {
    "t": "A",
    "v": "response",
-   "n": "ResponseAudio"
+   "n": "ResponseAudio",
+   "s": "Les limites ne l'ont pas vu venir !"
   },
   {
    "t": "S",

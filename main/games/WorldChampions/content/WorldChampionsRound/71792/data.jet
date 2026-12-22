@@ -8,7 +8,8 @@
   {
    "t": "A",
    "v": "contest",
-   "n": "ContestAudio"
+   "n": "ContestAudio",
+   "s": "Le Champion d'Être Ignoré Par Ses Collègues En Public"
   },
   {
    "t": "S",
@@ -28,7 +29,8 @@
   {
    "t": "A",
    "v": "response",
-   "n": "ResponseAudio"
+   "n": "ResponseAudio",
+   "s": "Oh, salut, je ne t'avais pas vu."
   },
   {
    "t": "S",

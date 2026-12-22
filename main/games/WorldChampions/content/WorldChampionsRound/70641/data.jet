@@ -8,7 +8,8 @@
   {
    "t": "A",
    "v": "contest",
-   "n": "ContestAudio"
+   "n": "ContestAudio",
+   "s": "Le Champion du Funk"
   },
   {
    "t": "S",
@@ -28,7 +29,8 @@
   {
    "t": "A",
    "v": "response",
-   "n": "ResponseAudio"
+   "n": "ResponseAudio",
+   "s": "Carrément !"
   },
   {
    "t": "S",
