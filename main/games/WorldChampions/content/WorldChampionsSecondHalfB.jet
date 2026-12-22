@@ -1521,8 +1521,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion des Collectionneur de Poupées ",
-      "gameText": "des Collectionneur de Poupées",
+      "contest": "Le Champion des Collectionneurs de Poupées ",
+      "gameText": "des Collectionneurs de Poupées",
       "id": "74708",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1782,8 +1782,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion des péter les plombs en publique",
-      "gameText": "des péter les plombs en publique",
+      "contest": "Le Champion du Pétage de Plombs en Public",
+      "gameText": "du Pétage de Plombs en Public",
       "id": "74965",
       "includesPlayerName": false,
       "linkedPrompts": [],

@@ -343,8 +343,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion des Drama",
-      "gameText": "des Drama",
+      "contest": "Le Champion des Dramas",
+      "gameText": "des Dramas",
       "id": "69263",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -361,8 +361,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion des vrai potes",
-      "gameText": "des vrai potes",
+      "contest": "Le Champion des vrais potes",
+      "gameText": "des vrais potes",
       "id": "69279",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -814,8 +814,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion des Célibataire ",
-      "gameText": "des Célibataire",
+      "contest": "Le Champion des Célibataires ",
+      "gameText": "des Célibataires",
       "id": "70295",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1804,8 +1804,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion des Enfant secret de <ANYPLAYER>",
-      "gameText": "des Enfant secret de <ANYPLAYER>",
+      "contest": "Le Champion des Enfants secrets de <ANYPLAYER>",
+      "gameText": "des Enfants secrets de <ANYPLAYER>",
       "id": "74794",
       "includesPlayerName": true,
       "linkedPrompts": [],
@@ -1849,8 +1849,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion des Obsession bizarre de <ANYPLAYER>",
-      "gameText": "des Obsession bizarre de <ANYPLAYER>",
+      "contest": "Le Champion des Obsessions bizarres de <ANYPLAYER>",
+      "gameText": "des Obsessions bizarres de <ANYPLAYER>",
       "id": "74804",
       "includesPlayerName": true,
       "linkedPrompts": [],

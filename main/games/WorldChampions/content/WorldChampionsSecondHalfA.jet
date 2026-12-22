@@ -1607,8 +1607,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion des Suspect Numéro Un",
-      "gameText": "des Suspect Numéro Un",
+      "contest": "Le Champion des Suspects Numéro Un",
+      "gameText": "des Suspects Numéro Un",
       "id": "74657",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2300,8 +2300,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion des Crises de Panique en publique",
-      "gameText": "des Crises de Panique en publique",
+      "contest": "Le Champion des Crises de Panique en Public",
+      "gameText": "des Crises de Panique en Public",
       "id": "76014",
       "includesPlayerName": false,
       "linkedPrompts": [
