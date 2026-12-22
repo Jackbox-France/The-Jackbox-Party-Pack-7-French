@@ -243,8 +243,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion de la Relax",
-      "gameText": "de la Relax",
+      "contest": "Le Champion de la Relaxation",
+      "gameText": "de la Relaxation",
       "id": "71842",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -463,8 +463,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion de Pas Ce Gars Encore",
-      "gameText": "de Pas Ce Gars Encore",
+      "contest": "Le Champion du \"Oh Non, Pas Encore Lui\"",
+      "gameText": "du \"Oh Non, Pas Encore Lui\"",
       "id": "71989",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -474,8 +474,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion de Sait Faire Une Entrée",
-      "gameText": "de Sait Faire Une Entrée",
+      "contest": "Le Champion des Entrées Remarquées",
+      "gameText": "des Entrées Remarquées",
       "id": "72007",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -848,8 +848,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion de Seul pour Toujours",
-      "gameText": "de Seul pour Toujours",
+      "contest": "Le Champion de la Solitude Éternelle",
+      "gameText": "de la Solitude Éternelle",
       "id": "72467",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -969,8 +969,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion des Grottes d'Hommes",
-      "gameText": "des Grottes d'Hommes",
+      "contest": "Le Champion des Tanières de Mecs",
+      "gameText": "des Tanières de Mecs",
       "id": "72692",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1321,8 +1321,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion du Tiroir à Ordures",
-      "gameText": "du Tiroir à Ordures",
+      "contest": "Le Champion du Tiroir Fourre-Tout",
+      "gameText": "du Tiroir Fourre-Tout",
       "id": "73992",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1563,8 +1563,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion de C'est Ça ou Rien ",
-      "gameText": "de C'est Ça ou Rien",
+      "contest": "Le Champion du \"C'est Ça ou Rien\"",
+      "gameText": "du \"C'est Ça ou Rien\"",
       "id": "74649",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1739,8 +1739,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion de \" Bénissez leur cœur\" ",
-      "gameText": "de \" Bénissez leur cœur\"",
+      "contest": "Le Champion du \"Le Pauvre, Il Fait ce Qu'il Peut\"",
+      "gameText": "du \"Le Pauvre, Il Fait ce Qu'il Peut\"",
       "id": "74681",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1761,8 +1761,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion pour Être un peu un Gros Problème ",
-      "gameText": "pour Être un peu un Gros Problème",
+      "contest": "Le Champion pour Être Quelqu'un d'Assez Important",
+      "gameText": "pour Être Quelqu'un d'Assez Important",
       "id": "74685",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -1827,8 +1827,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion des Tombeurs de Jupons ",
-      "gameText": "des Tombeurs de Jupons",
+      "contest": "Le Champion des Coureurs de Jupons",
+      "gameText": "des Coureurs de Jupons",
       "id": "74703",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2080,8 +2080,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion d'Avoir l'Air Perdue ",
-      "gameText": "d'Avoir l'Air Perdue",
+      "contest": "Le Champion d'Avoir l'Air Perdu",
+      "gameText": "d'Avoir l'Air Perdu",
       "id": "74834",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2366,8 +2366,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion des Chanteurs Principaux",
-      "gameText": "des Chanteurs Principaux",
+      "contest": "Le Champion des Chanteurs de Groupe",
+      "gameText": "des Chanteurs de Groupe",
       "id": "76028",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2377,8 +2377,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion des Courtes Durées d'Attention",
-      "gameText": "des Courtes Durées d'Attention",
+      "contest": "Le Champion du Manque de Concentration",
+      "gameText": "du Manque de Concentration",
       "id": "76030",
       "includesPlayerName": false,
       "linkedPrompts": [

@@ -82,8 +82,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion de Pas de Pitié",
-      "gameText": "de Pas de Pitié",
+      "contest": "Le Champion du Pas de Pitié",
+      "gameText": "du Pas de Pitié",
       "id": "70371",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -109,8 +109,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion d'Essayer Trop Fort",
-      "gameText": "d'Essayer Trop Fort",
+      "contest": "Le Champion d'En Faire des Tonnes",
+      "gameText": "d'En Faire des Tonnes",
       "id": "71291",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -118,8 +118,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion de \"Abonne Toi Met La Cloche\"",
-      "gameText": "de \"Abonne Toi Met La Cloche\"",
+      "contest": "Le Champion du \"Abonne-Toi et Mets la Cloche\"",
+      "gameText": "du \"Abonne-Toi et Mets la Cloche\"",
       "id": "71336",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -136,8 +136,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion de Chou Chou Voici le Train!",
-      "gameText": "de Chou Chou Voici le Train!",
+      "contest": "Le Champion du \"Tchou Tchou, Voilà le Train !\"",
+      "gameText": "du \"Tchou Tchou, Voilà le Train !\"",
       "id": "71623",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -273,8 +273,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion de Je Veux Parler A Votre Manager",
-      "gameText": "de Je Veux Parler A Votre Manager",
+      "contest": "Le Champion du \"Je Veux Parler à Votre Responsable\"",
+      "gameText": "du \"Je Veux Parler à Votre Responsable\"",
       "id": "71877",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -372,8 +372,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion des Pièges à Soif",
-      "gameText": "des Pièges à Soif",
+      "contest": "Le Champion des Selfies Aguicheurs",
+      "gameText": "des Selfies Aguicheurs",
       "id": "71978",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -588,8 +588,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion de Tout le monde te juge",
-      "gameText": "de Tout le monde te juge",
+      "contest": "Le Champion du \"Tout le Monde te Juge\"",
+      "gameText": "du \"Tout le Monde te Juge\"",
       "id": "72299",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -633,8 +633,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion de Le Bon Coin",
-      "gameText": "de Le Bon Coin",
+      "contest": "Le Champion du Bon Coin",
+      "gameText": "du Bon Coin",
       "id": "72331",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -660,8 +660,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion des Futures Majors du Théâtre",
-      "gameText": "des Futures Majors du Théâtre",
+      "contest": "Le Champion des Futurs Étudiants en Théâtre",
+      "gameText": "des Futurs Étudiants en Théâtre",
       "id": "72342",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -714,8 +714,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion pour Mettre des Choses en Feu",
-      "gameText": "pour Mettre des Choses en Feu",
+      "contest": "Le Champion pour Mettre le Feu à Tout",
+      "gameText": "pour Mettre le Feu à Tout",
       "id": "72519",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -824,8 +824,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion pour Se Faire Annuler ",
-      "gameText": "pour Se Faire Annuler",
+      "contest": "Le Champion pour Se Faire Cancel",
+      "gameText": "pour Se Faire Cancel",
       "id": "72892",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1042,8 +1042,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion des Problèmes de Colère",
-      "gameText": "des Problèmes de Colère",
+      "contest": "Le Champion des Problèmes de Gestion de la Colère",
+      "gameText": "des Problèmes de Gestion de la Colère",
       "id": "73939",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1150,8 +1150,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion de l'hébergement d'une Infopublicité pour les Prêts Hypothécaires inversés ",
-      "gameText": "de l'hébergement d'une Infopublicité pour les Prêts Hypothécaires inversés",
+      "contest": "Le Champion pour Présenter un Téléachat sur les Viagers",
+      "gameText": "pour Présenter un Téléachat sur les Viagers",
       "id": "74118",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1368,8 +1368,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion pour Être Dans le Besoin",
-      "gameText": "pour Être Dans le Besoin",
+      "contest": "Le Champion pour Être en Manque d'Affection",
+      "gameText": "pour Être en Manque d'Affection",
       "id": "74668",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1458,8 +1458,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion de Pipi dans la piscine ",
-      "gameText": "de Pipi dans la piscine",
+      "contest": "Le Champion du Pipi dans la Piscine",
+      "gameText": "du Pipi dans la Piscine",
       "id": "74688",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1494,8 +1494,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion des Têtes Brulées",
-      "gameText": "des Têtes Brulées",
+      "contest": "Le Champion des Têtes Brûlées",
+      "gameText": "des Têtes Brûlées",
       "id": "74702",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1611,8 +1611,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion de la Collocation",
-      "gameText": "de la Collocation",
+      "contest": "Le Champion de la Colocation",
+      "gameText": "de la Colocation",
       "id": "74735",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1827,8 +1827,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion de Mériter Leur Propre Figurine Pop ",
-      "gameText": "de Mériter Leur Propre Figurine Pop",
+      "contest": "Le Champion pour Mériter Sa Propre Figurine Pop",
+      "gameText": "pour Mériter Sa Propre Figurine Pop",
       "id": "75620",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1899,8 +1899,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion d'Appeler Leur Mère Par Son Prénom",
-      "gameText": "d'Appeler Leur Mère Par Son Prénom",
+      "contest": "Le Champion d'Appeler Sa Mère Par Son Prénom",
+      "gameText": "d'Appeler Sa Mère Par Son Prénom",
       "id": "76015",
       "includesPlayerName": false,
       "linkedPrompts": [],

@@ -298,8 +298,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion de \" Eh bien, en fait...\"",
-      "gameText": "de \" Eh bien, en fait...\"",
+      "contest": "Le Champion du \"Eh Bien, en Fait...\"",
+      "gameText": "du \"Eh Bien, en Fait...\"",
       "id": "69051",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -352,8 +352,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion d'En Avoir Rien à Faire",
-      "gameText": "d'En Avoir Rien à Faire",
+      "contest": "Le Champion de N'En Avoir Rien à Faire",
+      "gameText": "de N'En Avoir Rien à Faire",
       "id": "69278",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -415,8 +415,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion du Broyage",
-      "gameText": "du Broyage",
+      "contest": "Le Champion du Turbin",
+      "gameText": "du Turbin",
       "id": "69348",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -550,8 +550,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion de relax",
-      "gameText": "de relax",
+      "contest": "Le Champion du Mode Relax",
+      "gameText": "du Mode Relax",
       "id": "69961",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -595,8 +595,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion de la Débrouillardise . .",
-      "gameText": "de la Débrouillardise . .",
+      "contest": "Le Champion de la Débrouillardise",
+      "gameText": "de la Débrouillardise",
       "id": "70095",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -658,8 +658,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion des Larges et en charge",
-      "gameText": "des Larges et en charge",
+      "contest": "Le Champion des Grands Gabarits",
+      "gameText": "des Grands Gabarits",
       "id": "70126",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -694,8 +694,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion du mode Dément",
-      "gameText": "du mode Dément",
+      "contest": "Le Champion du Mode Bestial",
+      "gameText": "du Mode Bestial",
       "id": "70181",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -703,8 +703,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion de la Confiance Non acquise",
-      "gameText": "de la Confiance Non acquise",
+      "contest": "Le Champion de la Confiance Injustifiée",
+      "gameText": "de la Confiance Injustifiée",
       "id": "70198",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -895,8 +895,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion de \" Je Ne Suis Pas Là Pour Me Faire Des Amis\"",
-      "gameText": "de \" Je Ne Suis Pas Là Pour Me Faire Des Amis\"",
+      "contest": "Le Champion du \"Je Ne Suis Pas Là Pour Me Faire Des Amis\"",
+      "gameText": "du \"Je Ne Suis Pas Là Pour Me Faire Des Amis\"",
       "id": "70450",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1003,8 +1003,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion du Regardez Moi",
-      "gameText": "du Regardez Moi",
+      "contest": "Le Champion du Regardez-Moi",
+      "gameText": "du Regardez-Moi",
       "id": "70563",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1012,8 +1012,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion de bling bling",
-      "gameText": "de bling bling",
+      "contest": "Le Champion du Bling-Bling",
+      "gameText": "du Bling-Bling",
       "id": "70566",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1183,8 +1183,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion des Enfants du Fonds Fiduciaire",
-      "gameText": "des Enfants du Fonds Fiduciaire",
+      "contest": "Le Champion des Fils à Papa",
+      "gameText": "des Fils à Papa",
       "id": "71029",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1228,8 +1228,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion du Pas-de-calais",
-      "gameText": "du Pas-de-calais",
+      "contest": "Le Champion du Pas-de-Calais",
+      "gameText": "du Pas-de-Calais",
       "id": "71097",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1417,8 +1417,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion de l'Abandon de Leur Famille",
-      "gameText": "de l'Abandon de Leur Famille",
+      "contest": "Le Champion de l'Abandon de Famille",
+      "gameText": "de l'Abandon de Famille",
       "id": "71262",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1426,8 +1426,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion de La Découverte Ils Étaient Beaux En Fait",
-      "gameText": "de La Découverte Ils Étaient Beaux En Fait",
+      "contest": "Le Champion des Moches Qui Étaient Beaux en Fait",
+      "gameText": "des Moches Qui Étaient Beaux en Fait",
       "id": "71264",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1489,8 +1489,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion des Personnes à Chiens",
-      "gameText": "des Personnes à Chiens",
+      "contest": "Le Champion des Amoureux des Chiens",
+      "gameText": "des Amoureux des Chiens",
       "id": "71297",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1669,8 +1669,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion des Chefs de Culte",
-      "gameText": "des Chefs de Culte",
+      "contest": "Le Champion des Gourous",
+      "gameText": "des Gourous",
       "id": "71738",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1696,8 +1696,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion des Alphas Mâle Débiles",
-      "gameText": "des Alphas Mâle Débiles",
+      "contest": "Le Champion des Mâles Alpha Débiles",
+      "gameText": "des Mâles Alpha Débiles",
       "id": "71762",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1723,8 +1723,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion du Quebec ",
-      "gameText": "du Quebec",
+      "contest": "Le Champion du Québec",
+      "gameText": "du Québec",
       "id": "74745",
       "includesPlayerName": false,
       "linkedPrompts": [],
