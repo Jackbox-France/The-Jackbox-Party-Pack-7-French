@@ -8,16 +8,17 @@
   {
    "t": "A",
    "v": "contest",
-   "n": "ContestAudio"
+   "n": "ContestAudio",
+   "s": "Le Champion des Foldingues"
   },
   {
    "t": "S",
-   "v": "Le Champion des Cinglés",
+   "v": "Le Champion des Foldingues",
    "n": "ContestText"
   },
   {
    "t": "S",
-   "v": "des Cinglés",
+   "v": "des Foldingues",
    "n": "GameText"
   },
   {

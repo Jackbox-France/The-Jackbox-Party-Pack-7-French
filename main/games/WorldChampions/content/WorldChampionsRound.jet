@@ -1174,8 +1174,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion des Sadiques",
-      "gameText": "des Sadiques",
+      "contest": "Le Champion des Sans-Cœur",
+      "gameText": "des Sans-Cœur",
       "id": "71023",
       "includesPlayerName": false,
       "linkedPrompts": [],
@@ -1696,8 +1696,8 @@
       "x": true
     },
     {
-      "contest": "Le Champion des Mâles Alpha Débiles",
-      "gameText": "des Mâles Alpha Débiles",
+      "contest": "Le Champion des Gros Machos",
+      "gameText": "des Gros Machos",
       "id": "71762",
       "includesPlayerName": false,
       "linkedPrompts": [],

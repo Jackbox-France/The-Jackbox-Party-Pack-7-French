@@ -8,7 +8,8 @@
   {
    "t": "A",
    "v": "contest",
-   "n": "ContestAudio"
+   "n": "ContestAudio",
+   "s": "Le Champion du Pas-de-Calais"
   },
   {
    "t": "S",
@@ -28,11 +29,12 @@
   {
    "t": "A",
    "v": "response",
-   "n": "ResponseAudio"
+   "n": "ResponseAudio",
+   "s": "Quelle classe, ch'ti gars !"
   },
   {
    "t": "S",
-   "v": "Quelle classe, biloute !",
+   "v": "Quelle classe, ch'ti gars !",
    "n": "ResponseText"
   }
  ]

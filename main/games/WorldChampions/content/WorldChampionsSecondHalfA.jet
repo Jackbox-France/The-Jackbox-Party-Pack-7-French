@@ -1772,8 +1772,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion pour Traiter les Gens de \"Moutons\" ",
-      "gameText": "pour Traiter les Gens de \"Moutons\"",
+      "contest": "Le Champion pour Crier \"Réveillez-Vous !\"",
+      "gameText": "pour Crier \"Réveillez-Vous !\"",
       "id": "74687",
       "includesPlayerName": false,
       "linkedPrompts": [
@@ -2201,8 +2201,8 @@
       "x": false
     },
     {
-      "contest": "Le Champion des Cinglés",
-      "gameText": "des Cinglés",
+      "contest": "Le Champion des Foldingues",
+      "gameText": "des Foldingues",
       "id": "75617",
       "includesPlayerName": false,
       "linkedPrompts": [

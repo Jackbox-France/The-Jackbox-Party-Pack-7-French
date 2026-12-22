@@ -8,16 +8,17 @@
   {
    "t": "A",
    "v": "contest",
-   "n": "ContestAudio"
+   "n": "ContestAudio",
+   "s": "Le Champion des Gros Machos"
   },
   {
    "t": "S",
-   "v": "Le Champion des Mâles Alpha Débiles",
+   "v": "Le Champion des Gros Machos",
    "n": "ContestText"
   },
   {
    "t": "S",
-   "v": "des Mâles Alpha Débiles",
+   "v": "des Gros Machos",
    "n": "GameText"
   },
   {
@@ -28,7 +29,8 @@
   {
    "t": "A",
    "v": "response",
-   "n": "ResponseAudio"
+   "n": "ResponseAudio",
+   "s": "Si fort, mais si bête !"
   },
   {
    "t": "S",

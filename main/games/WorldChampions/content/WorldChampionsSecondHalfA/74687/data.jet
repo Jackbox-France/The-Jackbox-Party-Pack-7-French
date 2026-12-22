@@ -8,16 +8,17 @@
   {
    "t": "A",
    "v": "contest",
-   "n": "ContestAudio"
+   "n": "ContestAudio",
+   "s": "Le Champion pour Crier \"Réveillez-Vous !\""
   },
   {
    "t": "S",
-   "v": "Le Champion pour Traiter les Gens de \"Moutons\" ",
+   "v": "Le Champion pour Crier \"Réveillez-Vous !\"",
    "n": "ContestText"
   },
   {
    "t": "S",
-   "v": "pour Traiter les Gens de \"Moutons\"",
+   "v": "pour Crier \"Réveillez-Vous !\"",
    "n": "GameText"
   },
   {
